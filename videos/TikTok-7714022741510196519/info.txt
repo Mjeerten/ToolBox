@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thequantbuilder/video/7714022741510196519?_r=1&_t=ZG-9BqjOoAEF67
+uploader: thequantbuilder (7673208874096722967)
+date: 2026-11-30
+duration_s: 79
+views: 19700  likes: 1304  comments: 116
+frames: 80, one every 1 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 21 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+We ranked every popular trading strategy from S to F using 7 years of real Nasdaq data. 📊 The famous ones you see everywhere? Most of them didn't make it out of the bottom tier… #tradingstrategy #daytrading #ict #nasdaq #trader

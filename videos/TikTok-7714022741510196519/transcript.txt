@@ -1,0 +1,12 @@
+language: en (100%)
+[   0.0-   6.5] Every popular trading strategy, ranked by real data, seven years of NASDAQ, F-tier,
+[   6.5-  15.8] inverse fair value gaps, over 16,000 trades, minus 1,963 R, order blocks, minus 740,
+[  15.8-  22.7] Fibonacci 0.618, minus 710. Follow for more tests like this, C-tier,
+[  22.7-  33.0] double top, minus 97 R, the 200 EMA, minus 162, SMT divergence, minus 240, not as bad,
+[  33.0-  41.6] still losing, B-tier, coin flips, VWAP bounce, plus 16 R after 2,573 trades,
+[  41.6-  49.6] Judas swing, plus 32, basically 0, A-tier, the ICT silver bullet, but only from 10 to 11 AM,
+[  49.6-  56.6] plus 33 R, better than 94% of random entries, the London and afternoon windows, both lose,
+[  56.6-  64.9] S-tier, two strategies, the 30 minute opening range breakout, plus 137 R and not one random run beat it,
+[  64.9-  71.8] and our own momentum system, one candle, one decision a day, plus 160 R. Notice something?
+[  71.8-  76.0] Everything with a fancy name sits at the bottom, the simple ones are at the top.
+[  76.0-  78.0] Which strategy should we rank next?
