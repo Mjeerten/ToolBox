@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@kaan.to.japan/video/7695084154731416863
+uploader: kaan.to.japan (6669582680446205957)
+date: 2026-10-10
+duration_s: 61
+views: 476100  likes: 70800  comments: 126
+frames: 31, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 31 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+The famous postcard at Katsoji Temple in Osaka! I’ve done it twice, and I recommend it to anyone who has the time to visit! #Japan #katsuoji #stamp #japantravel #traveltips

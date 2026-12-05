@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@tyler.travelssmart/video/7696936928465243424
+uploader: tyler.travelssmart (7676586101293532192)
+date: 2026-10-15
+duration_s: 41
+views: 208200  likes: 17500  comments: 41
+frames: 21, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 21 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Japan train tips reveal cheaper Tokyo subway tickets and smart local train hacks. Save big traveling Tokyo, Osaka, and Kyoto with insider Shinkansen and JR Pass advice for budget-friendly trips. #Travel #TravelHacks #Japan #TrainTips #BudgetTravel

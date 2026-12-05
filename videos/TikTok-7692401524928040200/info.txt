@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@asukunavi.tokyo_food/video/7692401524928040200
+uploader: asukunavi.tokyo_food (7560646645572453394)
+date: 2026-10-03
+duration_s: 69
+views: 308500  likes: 22100  comments: 76
+frames: 35, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 35 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+📍 Location Yakiniku Miyabi Roppongi / Azabu-Juban area, Tokyo 🕒 Hours Mon-Fri 11:30-14:30 / 17:30-23:00 Sat 12:00-14:30 / 17:30-23:00 Sun & Holidays 17:30-23:00 💰Budget Dinner  ¥4,700+ ($30+)/person 🥢Price Special Set (12 rare cuts of A5 Wagyu)　 ¥5,300 ($34) *Reservations available through Tabelog *Prices include tax #tokyo #a5wagyu #yakiniku #wagyu #japanfood

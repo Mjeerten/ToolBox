@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jesseogn/video/7706929227257466132
+uploader: jesseogn (6821428415205000197)
+date: 2026-11-11
+duration_s: 38
+views: 448600  likes: 30900  comments: 81
+frames: 19, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 19 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Traveling around Japan with a big suitcase can be a hassle. Instead, send your luggage ahead with Bounce through Yamato Transport and explore Japan hands-free. You can even find convenient luggage storage locations along the way. Save this tip for your next Japan trip and use my code JESSEBOUNCE with Bounce! #japan

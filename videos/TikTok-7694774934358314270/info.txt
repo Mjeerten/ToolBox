@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@kaan.to.japan/video/7694774934358314270
+uploader: kaan.to.japan (6669582680446205957)
+date: 2026-10-09
+duration_s: 69
+views: 188500  likes: 11300  comments: 150
+frames: 35, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 35 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Starting November 1, Japan is changing its tax-free laws. Comment on if you like this system more or less than before! #japan #taxfree #shopping #japantravel #traveltips

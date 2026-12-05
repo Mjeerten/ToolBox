@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@kaan.to.japan/video/7690297626817809694
+uploader: kaan.to.japan (6669582680446205957)
+date: 2026-09-27
+duration_s: 70
+views: 32200  likes: 1720  comments: 25
+frames: 35, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 35 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+My biggest tips for packing for your Japan trip, don’t make these mistakes! #japan #japantravel #packing #traveltips #creatorsearchinsights

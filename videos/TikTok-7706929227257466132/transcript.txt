@@ -1,0 +1,11 @@
+language: en (97%)
+[   0.0-   2.0] This is how you're gonna ship your luggage around Japan.
+[   2.0-   8.5] With the new luggage rules on the Shinkansen, carrying a big suitcase between Tokyo, Kyoto, and Osaka is more inconvenient and costly than ever.
+[   8.5-  12.0] And if you ever tried taking a big suitcase on a train here, you know how annoying it is.
+[  12.0-  16.0] It's honestly best to travel hands-free in crowded metros and stations with endless stairs.
+[  16.0-  17.5] So here's what you can do instead.
+[  17.5-  21.0] You can use Bounce to send your luggage ahead through its partnership with Yamato Transport.
+[  21.0-  27.5] You can book through the app, find a convenient drop-off location, and scan a QR code instead of dealing with traditional Japanese delivery forms.
+[  27.5-  32.0] You can also find luggage storage locations if you just need somewhere to leave your bags for a few hours.
+[  32.0-  35.5] So you can actually enjoy your last day in Japan instead of worrying about your suitcases.
+[  35.5-  38.5] Save this tip for your next trip and use my code with Bounce.

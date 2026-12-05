@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@mattjhannan/video/7713985291853253896
+uploader: mattjhannan (7454705729984152594)
+date: 2026-11-30
+duration_s: 63
+views: 34100  likes: 3212  comments: 8
+frames: 32, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 32 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+kamisama-tier tokyo budget night out #japan #japantrip #japantravel #tokyo

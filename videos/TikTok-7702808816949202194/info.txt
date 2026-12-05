@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@asukunavi.osaka_food/video/7702808816949202194
+uploader: asukunavi.osaka_food (7462573668686758919)
+date: 2026-10-31
+duration_s: 72
+views: 183600  likes: 11000  comments: 20
+frames: 36, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 36 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+📍 Location Yakiniku no Watami Namba Namba, Osaka 🕒 Hours 11:00–00:00 💰Budget Lunch ¥1,000+ ($6+)  Dinner ¥3,000+ ($18+)  🥩Price All-you-can-eat Wagyu Course: ¥5,480 ($34.4) All-you-can-drink with beer (90 min): ¥1,628 ($10.2) *Reservations available through Tabelog #osaka #namba #yakiniku #japanesebbq #osakafood

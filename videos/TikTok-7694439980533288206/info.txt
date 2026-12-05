@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@mealswithmin/video/7694439980533288206
+uploader: mealswithmin (7207271530492609578)
+date: 2026-10-08
+duration_s: 64
+views: 120400  likes: 6592  comments: 40
+frames: 32, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 32 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+One of the best all-you-can-eat Wagyu deals we found in Tokyo! Away from all the tourist traps that are on TikTok! Multiple locations and only $38 for premium Wagyu! 📍 Nikuya no Daidokoro Ueno #wagyu #japan #tokyo #a5wagyu #yakiniku

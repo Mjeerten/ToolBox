@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@eatswithclaire/video/7693678860918869255
+uploader: eatswithclaire (6677092451104080902)
+date: 2026-10-06
+duration_s: 33
+views: 244100  likes: 12500  comments: 38
+frames: 17, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 17 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Your sign to get a custom engraved everyday kitchen knife from Japan as a souvenir 🇯🇵  And yes you can bring it back home as long as it goes in your checked bag 🏷️ #zakuknife #kappabashi #tokyosouvenir #japantravel #japaneseknife

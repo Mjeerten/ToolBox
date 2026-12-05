@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@kendallbeckwashere/video/7701714509076958478
+uploader: kendallbeckwashere (7288343372251595822)
+date: 2026-10-28
+duration_s: 92
+views: 792700  likes: 87900  comments: 281
+frames: 46, one every 2 s (frames/0001.jpg = second 0); sheets: 4 (12 frames each; 46 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Wait until you see how much it costs #travel #japan #japantravel

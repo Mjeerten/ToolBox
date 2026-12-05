@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@amyleslie1/video/7715756026028477718
+uploader: amyleslie1 (6769668945593435141)
+date: 2026-12-05
+duration_s: 60
+views: 15100  likes: 687  comments: 6
+frames: 0, one every 2 s (frames/0001.jpg = second 0); sheets: 0 (12 frames each; 0 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+#japan #japantravel

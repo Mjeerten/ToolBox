@@ -1,0 +1,23 @@
+language: en (99%)
+[   0.0-   3.0] Listen, I can honestly say that I've been to Japan way more times than I can count.
+[   3.0-   7.0] And after so many years of travel in this haps, I think I've finally made the perfect Japan travel guide.
+[   7.0-   8.0] So here are my top 5 tips.
+[   8.0-  11.6] Firstly, Japanese locals don't use Google Refuse, but they use an app called Taberu Go.
+[  11.6-  15.6] You get access to way more restaurants in the area, and even though the ratings out of 5 make some kind of low,
+[  15.6-  18.3] anything above 3.5 is considered very good, trust me.
+[  18.3-  21.1] Secondly, for translations, I use Kurokuri instead of Google Translate.
+[  21.1-  25.2] Not only do I find it more accurate, but I find that it translates handwritten Japanese much better as well.
+[  25.2-  28.0] Apple also has a really cool feature where you click on the translation,
+[  28.0-  30.4] to give you an explanation of what the translation means.
+[  30.4-  33.4] So for example, like local Japanese dishes, like draikima curry.
+[  33.4-  36.9] I also used it a lot at the Junji Ito Exhibition, where almost everything was handwritten.
+[  36.9-  41.3] After I used Apple Maps outside of Japan, I exclusively used Google Maps inside of Japan.
+[  41.3-  45.6] I had it much easier to understand, especially when it comes to like trains and figuring out which exit to use.
+[  45.6-  47.9] They'll tell you which platform signage and color to look out for.
+[  47.9-  49.9] Fourth tip will be to use GoTaxi instead of Uber.
+[  49.9-  52.7] People in Japan don't generally use Uber as much as they use GoTaxi.
+[  52.7-  54.4] Now, also find the prices to be cheaper sometimes.
+[  54.4-  57.8] And last tip will be to add your possible Suka card to your Apple Wall.
+[  57.8-  60.8] It just makes your life easier, and you just use Apple Pay to top it up directly.
+[  60.8-  63.8] It's good because I wasn't scavenging my bag every time I wanted to use the trains in Japan.
+[  63.8-  67.8] And yes, both PASMO and Suka will work just the same in most major cities in Japan.

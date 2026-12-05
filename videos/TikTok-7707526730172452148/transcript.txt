@@ -1,0 +1,5 @@
+language: en (98%)
+[   0.0-   5.0] Every time I'm in Osaka, I come back for this $10 A5 Wagyu Rice Bowl.
+[   6.0-  11.0] Here you can enjoy a delicious A5 Wagyu Rice Bowl for just around $10.
+[  11.0-  16.0] Tender, juicy Wagyu beef is served over a bowl of rice packed with rich flavor in everybody.
+[  16.0-  21.0] And if that's not enough meat for you, they also offer a triple meat version for just $18.

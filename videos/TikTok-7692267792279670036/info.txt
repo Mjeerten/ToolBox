@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@japan_tourism.1/video/7692267792279670036
+uploader: japan_tourism.1 (7256799151999288321)
+date: 2026-10-03
+duration_s: 31
+views: 1600000  likes: 111100  comments: 274
+frames: 16, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 16 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+OSAKA【my neighbor】 @my_neighbor_coffee  📍 1-13-33 Nishihonmachi, Nishi-ku, Osaka-shi, Osaka 550-0005, Japan ⏰9:00〜15:00 This is a highly recommended sandwich shop in Osaka! It is a perfect place to go for breakfast or for lunch! #japanesefood #Japan #Osakafood #osakafoodie #osakajapan

@@ -1,0 +1,17 @@
+language: en (100%)
+[   0.0-   2.4] The do's and don'ts to save hundreds of dollars in Japan.
+[   2.4-   4.0] Train and Shinkansen edition.
+[   4.0-   5.8] Do not use your Suika card in Tokyo.
+[   5.8-   8.5] Instead, get the 72 hour Tokyo subway ticket.
+[   8.5-  11.6] You get unlimited travel on the Tokyo Metro and Toei subway line,
+[  11.6-  14.3] which covers all the main areas and attractions in Tokyo.
+[  14.3-  17.4] This ticket is worth it if you're taking the train more than three times a day
+[  17.4-  19.3] and the savings stack up the more trips you take.
+[  19.3-  22.1] Avoid taking the Shinkansen between Osaka and Kyoto.
+[  22.1-  24.7] Instead, take a local train, which is five times cheaper.
+[  24.7-  27.0] The travel time is only 15 to 20 minutes longer
+[  27.0-  29.9] and these trains come every 15 minutes, so no bookings required.
+[  29.9-  33.4] Never get the JR pass if you're only doing Tokyo, Osaka and Kyoto.
+[  33.4-  36.3] Instead, get a one-way Shinkansen ticket, which is way cheaper.
+[  36.3-  37.9] If you're traveling beyond the Golden Route,
+[  37.9-  41.2] use the JR pass calculator to see if it's actually worth it for your trip.
