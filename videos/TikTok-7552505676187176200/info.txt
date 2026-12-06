@@ -1,9 +1,9 @@
-url: https://www.tiktok.com/@omotenashi.wisata/video/7552505676187176200
+url: https://www.tiktok.com/@omotenashi.wisata/photo/7552505676187176200
 uploader: omotenashi.wisata (7530644071473153042)
 date: 2025-09-21
-duration_s: 181
-views: 915500  likes: 65300  comments: 122
-frames: 0, one every 2 s (frames/0001.jpg = second 0); sheets: 0 (12 frames each; 0 frames where the picture changes, at least one every 4 s; all frames in frames/)
+type: slideshow (photo post)
+views: 915548  likes: 65295  comments: 122
+slides: 11 of 11 (frames/NNNN.jpg = slide N, full size; all on the sheets; ocr.txt has each slide's text)
 
 title/caption:
 9 Free Things To Di in Kyoto ✨Traveling di Jepang ga selalu mahal lhoo, ada banyak tempat yang bisa kalian nikmati dengan gratis. Inilah beberapa kuil, taman, dan hidden gem yang kalian bisa kunjungi ketika berada di Kyoto. 👘 Kimono Forest 🍣 Nishiki Market 🎮 Nintendo Museum 🎑 Kiyomizu-dera 🏛️ Yasaka Pagoda ⛩️Fushimi Inari 🌸 Philosopher's Path 🕹️ Pokemon Center 🪭 Tsuzura-ori Path

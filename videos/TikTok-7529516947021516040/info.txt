@@ -1,9 +1,9 @@
-url: https://www.tiktok.com/@higisolutions/video/7529516947021516040
+url: https://www.tiktok.com/@higisolutions/photo/7529516947021516040
 uploader: higisolutions (7215263495112246278)
 date: 2025-07-21
-duration_s: 60
-views: 270600  likes: 22800  comments: 70
-frames: 0, one every 2 s (frames/0001.jpg = second 0); sheets: 0 (12 frames each; 0 frames where the picture changes, at least one every 4 s; all frames in frames/)
+type: slideshow (photo post)
+views: 270653  likes: 22759  comments: 70
+slides: 7 of 7 (frames/NNNN.jpg = slide N, full size; all on the sheets; ocr.txt has each slide's text)
 
 title/caption:
 Tokyo doesn’t have to be expensive – these cost less than ¥1000 👇🇯🇵 #japan #tokyo #tokyotips #travel #japanese #traveltiktok #foryou #fyp

@@ -1,9 +1,9 @@
-url: https://www.tiktok.com/@busra.doga/video/7686941359265172758
+url: https://www.tiktok.com/@busra.doga/photo/7686941359265172758
 uploader: busra.doga (6901021304167023622)
 date: 2026-09-18
-duration_s: 33
-views: 533200  likes: 59600  comments: 129
-frames: 0, one every 2 s (frames/0001.jpg = second 0); sheets: 0 (12 frames each; 0 frames where the picture changes, at least one every 4 s; all frames in frames/)
+type: slideshow (photo post)
+views: 535351  likes: 59819  comments: 129
+slides: 14 of 14 (frames/NNNN.jpg = slide N, full size; all on the sheets; ocr.txt has each slide's text)
 
 title/caption:
 bring me back to kyoto 🥹 #japanguide #japantrip #japantravel #kyoto #arashiyama
