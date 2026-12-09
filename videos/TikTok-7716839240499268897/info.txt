@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thequantbuilder/video/7716839240499268897?_r=1&_t=ZG-9C60GwIHj8b
+uploader: thequantbuilder (7673208874096722967)
+date: 2026-12-08
+duration_s: 63
+views: 7556  likes: 321  comments: 10
+frames: 64, one every 1 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 23 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+This S&P 500 strategy looks incredible on paper 📈 Value area edge, limit order, target the point of control. We tested it on every trading day since 2019. Then we added real trading fees, and one detail changed everything. Do you know your trading costs? 👇 #trading #daytrading #sp500 #trader #stocks

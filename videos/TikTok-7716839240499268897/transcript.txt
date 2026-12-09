@@ -1,0 +1,12 @@
+language: en (100%)
+[   0.0-   7.9] This S&P 500 strategy made plus 342% in seven years. It's the value area trade. Every day,
+[   7.9-  12.3] the market shows you where most of the volume traded. Price touches the edge of that area,
+[  12.3-  16.9] you place a limit order, and target the point of control, the price with the most volume of the
+[  16.9-  24.2] day. We tested it on every trading day since 2019, over 3,000 trades, with 1% risk per trade,
+[  24.2-  31.3] plus 342%. We also ran 200 random strategies with the same stops, only one did better.
+[  31.3-  36.6] But there's one catch, the stop is tight, one and a half points beyond the level. That's usually just
+[  36.6-  41.4] two to three points of risk on the S&P, and every trade costs you about half a point in
+[  41.4-  46.6] spread and fees. That's almost a fifth of your risk, gone before the trade even starts. Over
+[  46.6-  53.0] 3,000 trades, that adds up. After fees, the edge is gone. So the idea works, the tight stop
+[  53.0-  58.0] doesn't. If you trade this, give it room and know your costs. This strategy came from one of our
+[  58.0-  68.9] viewers. Want yours tested with real fees too? Join our Telegram, link in bio.
