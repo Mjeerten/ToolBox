@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@oneblogram/video/7705205567698095366
+uploader: oneblogram (7570635953019700241)
+date: 2026-11-06
+duration_s: 50
+views: 378000  likes: 29100  comments: 77
+frames: 51, one every 1 s (frames/0001.jpg = second 0); sheets: 5 (12 frames each; 51 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+📍 Ichiryu Manpuku, Shinjuku Gyoen 1F Solaris Shinjuku Gyoen, 1-12-5 Shinjuku, Shinjuku City, Tokyo 🕒 8:00 AM–5:00 PM Menu •Onigiri from ¥350 / Double filling +¥100•Two-onigiri set from ¥1,040 •Three-onigiri set from ¥1,330 ✅Dine-in and takeout available #onigiri #japanesefood

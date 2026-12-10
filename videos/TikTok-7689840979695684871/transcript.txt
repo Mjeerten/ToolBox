@@ -1,0 +1,24 @@
+language: en (97%)
+[   0.0-   2.0] Are you coming to Osaka?
+[   2.0-   5.0] I will show you 4 things you should do in Osaka
+[   5.0-   9.0] Especially the last one, you will forget you were in Osaka
+[   9.0-  14.0] I know you guys wanna go to Dotonbori, Namba, USJ, Osaka Castle
+[  14.0-  18.0] I know they're great but I will deep down so you can enjoy Osaka more
+[  18.0-  21.0] 1. Explore Nakazaki-cho
+[  21.0-  26.0] It's walkable from Osaka city center but it's completely different vibes
+[  26.0-  31.0] You'll find old wooden houses or tiny cafes or vintage shops
+[  31.0-  34.0] And little local stores hidden between the streets
+[  34.0-  36.0] It's one of my favorite areas
+[  36.0-  40.0] 2. Visit Katsu-Oji Temple
+[  40.0-  44.0] This mountain temple is famous for thousands of red daruma dolls
+[  44.0-  47.0] The word Katsu means to win
+[  47.0-  52.0] So people visit to wish for success and to overcome their challenges
+[  52.0-  57.0] 3. Walk through Tenjinbashi Sushi Shopping Streets
+[  57.0-  62.0] It's about 2.6km long, making it one of Japan's longest shopping streets
+[  62.0-  70.0] Instead of big tourist shops, you'll find local restaurants, smoky vests, and cheap street food
+[  70.0-  74.0] Grab a croquette or takoyaki and just explore
+[  74.0-  78.0] 4. Take a trip to Mino Falls
+[  78.0-  83.0] It's a beautiful waterfall surrounded by forest just outside the central Osaka
+[  83.0-  87.0] The walk there is peaceful and there's one unusual snack you should try
+[  87.0-  91.0] Momiji tempura, deep fried maple leaves
+[  91.0-  94.0] Check this video for your next trip in Osaka

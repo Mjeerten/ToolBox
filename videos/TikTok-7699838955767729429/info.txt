@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@oneblogram/video/7699838955767729429
+uploader: oneblogram (7570635953019700241)
+date: 2026-10-23
+duration_s: 40
+views: 152200  likes: 11300  comments: 33
+frames: 40, one every 1 s (frames/0001.jpg = second 0); sheets: 4 (12 frames each; 40 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+📍 TOKYO Yakiniku Go 2-52 Senju, Adachi City, Tokyo 4–5 min from Kitasenju Station • Chochin Roast ¥3,280 • Red Cliff ¥3,828 #yakiniku #wagyu #tokyofood

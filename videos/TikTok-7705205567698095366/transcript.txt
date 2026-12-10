@@ -1,0 +1,20 @@
+language: en (61%)
+[   0.0-   3.0] Don't leave Japan without visiting this onigiri shop.
+[   3.0-   5.3] The secret is in how they make each one.
+[   5.3-   9.7] This is Ichiryu Manpuku, where every onigiri is made fresh right in front of you.
+[   9.7-  11.5] It draws lines even on weekdays.
+[  11.5-  16.8] They use almost no pressure, keeping every grain fluffy and intact with over 20 fillings.
+[  16.8-  19.1] You can combine any two in one onigiri.
+[  19.1-  21.0] Here are my top three combinations.
+[  21.0-  22.4] First, salmon and ikura.
+[  22.4-  26.0] Rich fatty salmon pairs perfectly with salty burst of ikura,
+[  26.0-  28.8] giving you layers of seafood flavor in every bite.
+[  28.8-  30.8] Next, shrimp mayo and mentaiko.
+[  30.8-  32.4] Plump shrimp, creamy mayo,
+[  32.4-  35.8] and a spicy kick from the mentaiko come together in perfect balance.
+[  35.8-  38.9] But my unexpected favorite were the tantan egg yolks.
+[  38.9-  41.9] Spicy means chicken pairs with the silky marinated egg yolk.
+[  41.9-  43.8] Adding cream in it that mellows out the heat.
+[  43.8-  45.0] It was so addictive.
+[  45.0-  47.2] Onigiri here start at around $2.
+[  47.2-  50.4] This is your sign to grab your perfect onigiri combo.

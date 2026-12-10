@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@ailislee97/video/7694914557763915030
+uploader: ailislee97 (6779321648413672454)
+date: 2026-10-10
+duration_s: 19
+views: 425600  likes: 25800  comments: 80
+frames: 0, one every 1 s (frames/0001.jpg = second 0); sheets: 0 (12 frames each; 0 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+This food deserved its own TikTok🍜 #japan #japanfood #tokyofood #kyotofood #osakafood

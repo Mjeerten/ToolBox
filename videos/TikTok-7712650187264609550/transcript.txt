@@ -1,0 +1,15 @@
+language: en (100%)
+[   0.0-   4.3] The new Japan tax-free system isn't that complicated. Most people just miss it at
+[   4.3-   9.1] shortcut at the airport. To get tax-free, first at the shop, show your passport, pay the full price,
+[   9.1-  14.6] then the shops will hand you a QR code for their refund company. This is where you register your
+[  14.6-  19.6] purchase and you can pay a cash or card. Two, until you fly, you're able to unbox and wear
+[  19.6-  23.8] all the clothes you want, but make sure consumables like food, drinks, skincare,
+[  23.8-  28.7] and medicine stay unused and keep all the items with you for step three. At the airport,
+[  28.7-  34.0] before you check your bag, use this shortcut instead of the kiosk line. Open Visit Japan Web,
+[  34.0-  39.5] join the customs, Wi-Fi, and tap refund procedures and confirm. Then you're going to get a green
+[  39.5-  44.9] completed or non-complete, which means Custom wants to take a look at your stuff before you
+[  44.9-  49.4] check your bag. If you can't use Visit Japan Web, just use the kiosk. It does the same thing.
+[  49.4-  53.5] If your refund method is card, it lands after you leave. Sometimes a few days later,
+[  53.5-  57.8] just check the app you registered with to make sure. Pick cash, it's at the refund counter,
+[  57.8-  62.5] usually pass immigration, or you can skip all of it and just pay the normal price.
+[  62.5-  73.8] For small purchases, I personally wouldn't wait in line and sweat the tax-free process.

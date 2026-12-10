@@ -1,0 +1,14 @@
+language: en (85%)
+[   0.0-   3.9] I'm Japanese. I don't buy Onigiri at the convenience store.
+[   3.9-   6.6] There's not enough fillings compared to the rice.
+[   6.6-   9.6] Instead, I go to Onigirigori-chan.
+[   9.6-  14.7] Okay, so I know how you guys love the Tuna Maya Onigiri from the convenience store,
+[  14.7-  18.7] but this massive fluffy homemade Onigiri is the type of Onigiri
+[  18.7-  23.0] us Japanese people would love. They have the perfect balance of the
+[  23.0-  28.0] filling and the rice, and you can choose the flavor from more than 50 options.
+[  28.0-  33.0] This place is Onigirigori-chan, which is an Osaka near the Kuromon market.
+[  33.0-  36.9] So, rather than trying the tourist trap food in Kuromon market,
+[  36.9-  42.5] honestly, I want you guys to try this spot. This pair of the salted salmon raw with salmon
+[  42.5-  47.4] was my favorite, but this marinated fatty tuna Onigiri was hard to let it go to.
+[  48.1-  52.5] Please, please, please. Rather than getting the basic convenience store Onigiri,
+[  52.5-  56.6] please take a stop here and taste what the real Japanese Onigiri is like.

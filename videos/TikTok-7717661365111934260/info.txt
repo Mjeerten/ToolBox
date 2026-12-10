@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@aii.japan/video/7717661365111934260
+uploader: aii.japan (7679490932325221384)
+date: 2026-12-10
+duration_s: 79
+views: 10900  likes: 1051  comments: 12
+frames: 79, one every 1 s (frames/0001.jpg = second 0); sheets: 7 (12 frames each; 79 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+At @yakiniku_no_gansan in Pontocho, Kyoto, you can enjoy premium Matsusaka beef, one of Japan’s most prestigious Wagyu brands! 👀🤌 🧡 Exclusively from female cattle that have never given birth! 🧡 Naturally sweet marbling & incredibly tender, melt-in-your-mouth texture! 🧡 Rich flavor without the fat feeling too heavy! 🧡 Premium-quality Matsusaka beef at surprisingly affordable prices, thanks to their exclusive sourcing network! 📍 GANSAN – Pontocho, Kyoto 137-11 Wakamatsucho, Nakagyo Ward, Kyoto, 604-8011 #kyotofood #kyotogourmet #japan #wagyu #japantravel
