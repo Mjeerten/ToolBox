@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thequantbuilder/video/7718476063193582881?_r=1&_t=ZG-9CAogh8bqSH
+uploader: thequantbuilder (7673208874096722967)
+date: 2026-12-12
+duration_s: 87
+views: 2090  likes: 90  comments: 1
+frames: 88, one every 1 s (frames/0001.jpg = second 0); sheets: 4 (12 frames each; 43 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+A viewer sent us his gold strategy and it beat every random trader we tested it against 👀 Then we checked the years his backtest didn't show. Would you still trade it? 👇 #trading #daytrading #gold #forex #trader

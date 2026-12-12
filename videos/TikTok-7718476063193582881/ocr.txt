@@ -1,0 +1,80 @@
+[    0s] BEAT 1,000 | RANDOM | Would
+[    1s] 000 | GOLD | RANDC | TRADERS | strategy that beat 1,000 random
+[    2s] ) RANDC
+[    3s] TRADERS? | ders’ | gti
+[    4s] A VIEWER'S | A viewer sent us his
+[    5s] SYSTEM.
+[    6s] Gold and Bitcoin.
+[    7s] Every morning, the overnight | THE OVERNIGHT
+[    8s] Han f | RANCE | range forms.
+[    9s] Aly, | If it points with th | RANGE | ety | fh set
+[   10s] Mtl | TREND? | WITH THE | hay | trend, you trade the breakout.
+[   11s] BREAKOUT. | TRADE THE
+[   12s] 01 RANGE 00:00-05:55 | 02 OPEN AT 06:00 | 03 CANDLE = DIRECTION | 04 61-DAY TREND | 05 BODY 0.30+ | 06 RANGE <3.4« | 12 EXACT | Twelve exact rules.
+[   13s] 61-DAY TREND | BODY 0.30+ | CANDLE = DIRECTION | LOCK AT +2 | OPEN AT 06:00 | RANGE 00:00-05:55 | RANGE < 3.4 | RULES. | SCORE i+ | SLO.75R | STILL INSIDE | STOP ORDER | TP 3x RISK
+[   14s] 41S NUMBERS | HIS RESULTS: | His results: 2024 to 2026.
+[   15s] 2024 - 2026.
+[   17s] BACKTEST. | GOLD | Gold: profit factor 2.4. | HIS | HIS NUMBERS, AS SENT TO US | PROFIT FACTOR
+[   19s] Bitcoin: 2.4.
+[   20s] 11S NUMBERS, AS S| | BITCOIN | TOU:
+[   21s] 41S NU | EVERY YEAR | Every year green.
+[   23s] So we rebuilt it. | WE REBUILT IT. | asd - 05:55 UTC - OVERNIGHT RANGE
+[   24s] Har | RULE BY RULE | Rule by rule. | ie i
+[   25s] 00:00 - 05:55 ui oveanettr: RANGE | GOLD | Matt | SAME CANDLES. | Same candles, same spreads.
+[   26s] "ety ifat | 00:00 - 05:55 UTC - OVERNIG! | IGE | SAME CANDLES | SAME SPREADS | Same candles, same spreads | al yf | iter vf
+[   27s] Abell! | And he's right | HE'S | Mh iffhaat afl A tn
+[   28s] HIS TRADE. | His example trades show up | ty, ri Pe ial
+[   29s] 00:00 - 05:55 UTC - OVERNIGHT RANGE | 2025 | GoLo | MIN - MAY 5, | Wadnoon eee | on the exact same days. | wee
+[   30s] GOLD | MAY | SAME DAY. | eeeeescs | ware
+[   31s] Gold since 2024 | SINCE 2024:
+[   32s] Gold since 2024:
+[   33s] +/8.4R | plus 79 R.
+[   34s] Not one of 1,000 random | RANDOM TRADERS
+[   35s] 0 OF 1,000
+[   36s] DID BETTER: | traders did better.
+[   37s] AN 202: | BUIL | GOLD | Looks like the perfect strategy. | Nov | THE PERFECT
+[   38s] Looks like the perfect stra’ | SINCE 2024 ONLY | STRATEGY?
+[   39s] But his test starts in | HIS TEST | ~=[=->SEe
+[   40s] 2020 || 20214 || 2022 || 2023 | 2024. | EIRIE | HIS TES | STARTS IN 2024.
+[   41s] So we went back further. | WE WENT
+[   42s] BACK FURTHER. | OUR TEST | Soe
+[   43s] SAME RULES. | Same rules. | Sooo
+[   44s] & 0.82 | --= EEE | 20.30 | | @ 3.4x | NOTHING CHANGED. | Not a single number changed.
+[   46s] GOLD 2020-2023: | Gold, 2020 to 2023.
+[   47s] pot
+[   48s] +5.4R | Plus 6 R. | pret
+[   49s] +3.5R | 2020 | 2227 | FOUR YEARS. | Four years. | GOLD
+[   50s] +6.4 R. | In 2023 alone:
+[   52s] -17.9 R. | 2023 ALONE: | BGa- | minus 18.
+[   53s] GOLD - 2020 - 2023 | RANDOM TRADERS THAT DID BETTER | RULES | SAME | UP TO6 OF 10 | Up to 6 out of 10 random traders | WHITE
+[   54s] OLD | RANDOM TRADERS | SAME RULES | THAT DID BETT | UP TO 6 OF 10
+[   55s] 2023 | GOLD - 2020 | RANDOM TRADERS THAT DID BETTER | RULE | SAME | VES | did better. | nay
+[   56s] +59.4R | 2021 - 2023 | 2024 - 2026 | BITCOIN? | Bitcoin?
+[   57s] +15.5R | SAME STORY. | Same story.
+[   58s] HAPPENED? | SO WHAT
+[   59s] HIS RULES. | LOOK AT | k at h
+[   60s] 0.30 | A 0.30 body fil | BODY FILTER
+[   61s] A 0.30 body filter.
+[   62s] 3.4x | mes the typical rang
+[   63s] 3.4 times the typical range. | TYPICAL RANGE
+[   65s] 0.30 || 3.4x | 0.82 | 0.82 for the position. | POSITION | TYPICAL RANGE
+[   66s] 0.30 | 3.4x
+[   67s] 0.30 || 3.4x | 61 days for th | POSITION
+[   68s] ) | 3.4x | 1 on! | YPICAL RANGE | nico hu
+[   69s] NUMBERS | Numbers that precise usually | THAT PRECISE...
+[   70s] Sead | mean one thing:
+[   71s] 2552--- | the rules were tuned to
+[   72s] TUNED TO THE | YEARS HE | the years he tested.
+[   73s] 2020 || 2021 || 2022 | 2023 | TESTED.
+[   74s] OVEREITTING | THAT'S CALLED | That's called overfitting.
+[   75s] And it's the most common | PERFECT
+[   76s] reason a perfect backtest fails
+[   77s] BACKTEST. | rfect b:
+[   78s] FAILS LIVE.
+[   79s] 2020 | 2021 | 2022 | 2023 | 2024 | BEFORE YOU | So before you trust any
+[   80s] STRATEGY... | TRUST ANY
+[   82s] WHAT HAPPENED | what happened before the test
+[   83s] =EEEEEE | BEFORE | THE TEST?
+[   84s] Bey | WOULD YOU | Would you still trade it?
+[   85s] SWS | ual
+[   86s] FOLLOW | FOR MORE.

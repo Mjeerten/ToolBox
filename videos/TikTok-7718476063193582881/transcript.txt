@@ -1,0 +1,17 @@
+language: en (100%)
+[   0.0-   3.9] Would you trade a gold strategy that beat 1,000 random traders?
+[   3.9-   9.3] A viewer sent us his system. Gold and Bitcoin. Every morning, the overnight range forms.
+[   9.3-  12.0] If it points with the trend, you trade the breakout.
+[  12.0-  22.5] 12 exact rules. His results. 2024 to 2026. Gold. Profit factor 2.4. Bitcoin 2.4. Every year green.
+[  22.5-  27.8] So we rebuilt it. Rule by rule. Same candles, same spreads. And he's right.
+[  27.8-  34.8] His example trades show up on the exact same days. Gold since 2024 plus 79R. Not one of
+[  34.8-  38.7] 1,000 random traders did better. Looks like the perfect strategy.
+[  38.7-  45.4] But his test starts in 2024. So we went back further. Same rules. Not a single number changed.
+[  45.4-  53.2] Gold. 2020 to 2023 plus 6R. Four years. In 2023 alone minus 18.
+[  53.2-  58.8] Up to 6 out of 10 random traders did better. Bitcoin. Same story. So what happened?
+[  58.8-  66.7] Look at his rules. A 0.30 body filter. 3.4 times the typical range. 0.82 for the position.
+[  66.7-  71.2] 61 days for the trend. Numbers that precise usually mean one thing.
+[  71.2-  75.3] The rules were tuned to the years he tested. That's called overfitting.
+[  75.3-  78.7] And it's the most common reason a perfect backtest fails live.
+[  78.7-  84.2] So before you trust any strategy ask one question. What happened before the test started?
+[  84.2-  87.0] Would you still trade it? Follow for more.
