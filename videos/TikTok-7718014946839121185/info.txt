@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thequantbuilder/video/7718014946839121185
+uploader: thequantbuilder (7673208874096722967)
+date: 2026-12-11
+duration_s: 69
+views: 11100  likes: 471  comments: 18
+frames: 69, one every 1 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 34 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Have you ever tried Rayner Teo's strategy? 👀 We took his exact rules and tested them on three markets. Two made money. One bad trade ruined the third. Which YouTuber should we test next? 👇 #trading #daytrading #stocks #investing #trader

@@ -1,0 +1,12 @@
+language: en (100%)
+[   0.0-   5.2] Have you ever tried Raina Tio's strategy? He's one of the biggest trading YouTubers in the world,
+[   5.2-  11.6] and in his own test, this one won 88% of the time. Three rules. Price is above the 200-day
+[  11.6-  18.0] average. The 10-period RSI drops below 30. You buy the next morning. You sell when the RSI is
+[  18.0-  25.1] back above 40 or after 10 days. But his test ends in 2019, so we ran everything after that.
+[  25.1-  31.0] First, his own market. The S&P 500. 8 out of 12 trades won. Small profit.
+[  31.0-  38.6] Then the NASDAQ. Even better. 13 out of 17. 76%. And clearly in profit after costs.
+[  38.6-  43.9] Then we tried the German DAX. 80% winners. And it still lost money. Here's why.
+[  43.9-  50.1] The only stop in those rules is time. February 2020. The RSI drops. You buy the dip.
+[  50.1-  57.0] Then COVID hits. Minus 19%. In one trade. Eight winners. And one trade ate all of them.
+[  57.0-  63.4] So does it work? On the NASDAQ, yes. But 17 trades in almost 8 years means patience.
+[  63.4-  68.0] And a plan for the one that goes wrong. Which YouTuber should we test next? Follow for more.

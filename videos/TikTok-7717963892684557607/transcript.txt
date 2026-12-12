@@ -1,0 +1,10 @@
+language: en (100%)
+[   0.0-   6.9] The laziest forex strategy I've ever tested made $56,000. The rules are that simple.
+[   6.9-  14.2] Every weekday at 8amutc you sell Eurodollar. No stop-loss, no take profit. At 12, you close.
+[  14.2-  21.6] That's it. We tested every single trading day since 2015. Over 3,000 trades, one lot each.
+[  21.6-  28.4] Plus $56,000. 11 out of 12 years in profit. But there's something nobody tells you.
+[  28.5-  35.5] That's without costs. Add a normal spread, less than one pit per trade, and $24,000 are gone.
+[  35.5-  46.1] Plus $32,000. Still good, right? Now look at the last three years. 2024. Red. 2025. Red. Since 2023,
+[  46.1-  51.4] this strategy has made nothing. A strategy that worked for 10 years can stop working,
+[  51.4-  55.6] and you'd only notice when it's already costing you. If you want to see what actually
+[  55.6-  60.9] still works today, check the link in my bio. Would you still trade this? Tell me in the comments.

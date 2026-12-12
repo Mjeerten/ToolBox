@@ -1,0 +1,19 @@
+language: en (100%)
+[   0.0-   2.4] Pick a number from 1 to 10. Remember it.
+[   3.6-   7.0] Check the link in my bio. It gets you into our free trading community.
+[   7.2-  10.0] Every number is a day you could have started our strategy.
+[  10.2-  12.8] Real trades, 12 months. Got your number?
+[  13.0-  15.2] Let's see. 1 plus 3 percent.
+[  15.4-  18.8] 2 plus 44. 3 plus 62.
+[  19.0-  22.2] 4 plus 58. 5 plus 10.
+[  22.4-  25.8] 6 plus 14. 8 plus 19.
+[  26.0-  29.6] 9 plus 87. 10 plus 53.
+[  29.8-  31.2] 9 out of 10 in the green.
+[  31.4-  36.8] But number 7 minus 16 percent started right in the middle of the worst slump.
+[  37.0-  40.0] Whoever just kept going plus 108 percent.
+[  40.2-  45.8] And number 1 kept going until September 2026 plus 505 percent.
+[  46.0-  48.0] We checked every possible start week.
+[  48.2-  51.0] 352 of them after 12 months.
+[  51.2-  55.8] 304 were in the green and everyone who stayed in all 352.
+[  56.0-  58.0] Your start day matters less than you think.
+[  58.0-  60.0] Staying in is what matters.
