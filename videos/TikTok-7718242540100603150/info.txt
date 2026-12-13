@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jesse.rutkowski/video/7718242540100603150?_r=1&_t=ZG-9CBB0oElcON
+uploader: jesse.rutkowski (7576475872632570893)
+date: 2026-12-12
+duration_s: 180
+views: 20300  likes: 1742  comments: 34
+frames: 180, one every 1 s (frames/0001.jpg = second 0); sheets: 15 (12 frames each; 180 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+I gave my Ai trader a way to pull up relevant past trades before it decides what to buy. Here’s how I’m using vector embeddings to build that memory.

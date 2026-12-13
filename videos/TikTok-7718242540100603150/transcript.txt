@@ -1,0 +1,55 @@
+language: en (100%)
+[   0.0-   4.2] I've been building an AI trader in public for the past two months and recently he's been
+[   4.2-   6.0] hitting some bangers.
+[   6.0-  10.8] So to break it down to you, I gave ChachiBT thousands of dollars and I have him now trading
+[  10.8-  15.6] for me in the crypto trenches, meaning he's buying small crypto coins and selling them
+[  15.6-  17.9] hopefully for a profit, right?
+[  17.9-  21.2] And what I did today was I changed the way that he's working.
+[  21.2-  24.8] I gave him the closest thing I possibly could to a human brain.
+[  24.8-  26.7] It looks a little bit like this.
+[  26.7-  30.7] And this is what I want to share with you guys because if you're making your own AI trader,
+[  30.7-  35.1] which obviously you should be, everyone else is doing it and the entire global economy and
+[  35.1-  39.7] all the markets are going to be trading through AI agents moving forward because they don't
+[  39.7-  40.7] have to sleep.
+[  40.7-  44.0] Me and you miss opportunities when we go to sleep, they don't have to sleep, right?
+[  44.0-  45.0] It's obvious.
+[  45.0-  48.4] But anyway, if you're building it and you want to make, you want to give it something
+[  48.4-  52.9] that's more close to a human brain so that it can think back to successful memories
+[  52.9-  58.0] and use that in the current moment to make a decision whether or not it should buy a coin,
+[  58.0-  63.0] then you should use what's called vector database or vector embeddings, okay?
+[  63.0-  68.4] So what that does is I can now go take thousands of successful crypto trades from the past.
+[  68.4-  70.1] I've been trading for about two years.
+[  70.1-  74.2] My boss has been trading for over eight years, but you don't even need all that experience
+[  74.2-  75.2] to get all the data.
+[  75.2-  79.8] You can literally say, have your AI go out and just scan successful crypto projects
+[  79.8-  82.6] in the past and see what they did.
+[  82.6-  85.6] And you can also connect what's called an X API key.
+[  85.6-  87.0] So it's literally scanning Twitter.
+[  87.0-  92.2] If you didn't know, most of these coins have most of their research published or their
+[  92.2-  93.8] details published on Twitter.
+[  93.8-  96.0] I don't know why that's just the norm.
+[  96.0- 101.0] So if you connect an X API key, you can tell your agent, go make me a massive database
+[ 101.0- 106.6] filled with hundreds and thousands of successful crypto stories and your AI can go and
+[ 106.6- 109.0] he can say this is what it looked like.
+[ 109.0- 112.6] When the coin first started, then this green flag popped up.
+[ 112.6- 114.8] Then the founder came out and doxed himself.
+[ 114.8- 119.0] All these things came up and then the price followed.
+[ 119.0- 124.9] So now whenever my auto trader looks at a coin, he can call that he can take that coin,
+[ 124.9- 129.9] put all of its context in our system and compare it to the past thousands of trades
+[ 129.9- 131.7] that were actually successful.
+[ 131.7- 136.6] And now he can make a more educated decision because if you don't use vector indexing,
+[ 136.6- 141.7] which basically puts every single word to a math number, it's super complicated.
+[ 141.7- 145.3] But it gives every single word a math number and then checks those math numbers against the
+[ 145.3- 149.0] math numbers inside of the brain with all the other words, with all the other trades
+[ 149.0- 150.0] and stuff like that.
+[ 150.0- 152.8] If you don't do that, you're going to overload your agent.
+[ 152.8- 156.9] He's not going to have enough memory to hold every single one of those memories and
+[ 156.9- 158.4] you don't even want him to.
+[ 158.4- 162.1] You just want him to be able to pull the relatable memories to what matters right
+[ 162.1- 164.1] now and what he's doing.
+[ 164.1- 169.2] So all you need is an X API key and AI subscription and you also have to build your execution layer
+[ 169.2- 172.4] unless you're at coin picks, you get the execution layer there.
+[ 172.4- 177.2] But that's how I built my AI trader and this is what I'm doing to take him to the
+[ 177.2- 178.2] next level.
+[ 178.2- 179.2] So stay tuned.
+[ 179.2- 180.4] I will update you guys with how it goes.
