@@ -1,0 +1,99 @@
+language: en (100%)
+[   0.0-   3.7] Last time I showed you guys the $37 million bet on the AI
+[   3.7-   6.3] flippening to crypto, the wealth transfer that's happening.
+[   6.4-  10.6] I just found another $85 million and another $40 million backing
+[  10.6-  13.3] that as well by the same Wall Street firm.
+[  13.7-  16.5] I didn't even realize it at the time, but November 17th,
+[  16.5-  21.1] they started earlier, $85 million in NVIDIA sold bought
+[  21.1-  22.3] $40 million in crypto.
+[  22.3-  25.2] This is where Bitcoin's price was on November 17th,
+[  25.2-  27.3] $60,000 after a massive crash.
+[  27.3-  28.9] Here's the details in total.
+[  28.9-  32.6] They bought crypto stock, crypto stock, Bitcoin itself,
+[  32.6-  36.0] $40 million, Cloudflare sold, Palantir sold, Crowdstrike,
+[  36.2-  36.9] $40 million.
+[  36.9-  38.5] If you're new around here, let me take you back.
+[  38.5-  40.1] Anthropic announced its IPO.
+[  40.1-  41.7] This is Bitcoin's price chart.
+[  41.8-  46.3] Bitcoin drops 47% and all of a sudden we have this.
+[  46.5-  50.0] Anthropic announced an internal investigation before they
+[  50.0-  53.7] tried to IPO, basically trying to get the AI models and
+[  53.7-  56.6] quantum computing to see if it can damage crypto.
+[  56.7-  58.9] Then they shared their research with experts.
+[  59.0-  62.3] Coincidentally, two days before their IPO, we've covered
+[  62.3-  65.9] this before 11 days later after their IPO, the researchers
+[  65.9-  69.5] respond and say, hey, Anthropic, cryptography is all good.
+[  69.5-  70.9] Crypto is under control.
+[  71.0-  73.6] Quantum computing and AI models cannot yet break it
+[  73.6-  76.0] because it's not even real yet.
+[  76.2-  78.8] Then we have Cloudflare confirming exactly what those
+[  78.8-  79.6] experts said.
+[  79.6-  80.9] So all should be good.
+[  81.0-  86.0] But then on December 2nd, we see the NSA and Cloudflare
+[  86.0-  90.0] and Anthropic and every single other major AI company,
+[  90.0-  93.3] including Google, who partook in Anthropic's private
+[  93.3-  94.8] placement before their IPO.
+[  95.0-  97.8] Come out and say a warning about quantum computing.
+[  98.0- 101.0] We covered before that quantum computing warning is bogus.
+[ 101.3- 103.7] I showed you guys the document for yourselves, does
+[ 103.7- 106.8] not present an immediate widespread threat to cryptography.
+[ 106.8- 108.8] This is from all of those companies that we just
+[ 108.8- 110.5] talked about and the United States government.
+[ 110.6- 112.3] And I'm going to show you how dirty it gets.
+[ 112.6- 115.4] See what happened when Cloudflare, they assured
+[ 115.4- 117.4] the experts assessment, basically the experts said,
+[ 117.4- 119.6] hey, crypto safe, quantum is not a problem.
+[ 119.8- 121.2] Cloudflare then confirms it.
+[ 121.4- 124.4] Literally, this is their report from Cloudflare themselves.
+[ 124.4- 125.9] You can go on their blog right here.
+[ 126.1- 129.2] You could see post quantum cryptography is still safe.
+[ 129.4- 132.7] And they even say this research is purely theoretical
+[ 132.7- 136.5] and does not impact the security of deployed crypto systems.
+[ 136.5- 139.6] First, they say the hardware doesn't exist.
+[ 139.7- 144.1] Then they say the computational runtime is difficult to fathom.
+[ 144.2- 145.2] This is what we talked about.
+[ 145.2- 148.4] It's not only non-existent, but it's physically impossible
+[ 148.4- 151.9] to run it because it needs too many resources for it to be worth it.
+[ 152.0- 155.3] I'm not going to put his name, but this is the CEO of Cloudflare
+[ 155.3- 157.4] saying, do not ignore this.
+[ 157.6- 158.9] This is big.
+[ 158.9- 160.2] Do not underestimate it.
+[ 160.3- 164.4] Literally, basically trying to make a post on the social media
+[ 164.4- 167.7] platform that a majority of crypto holders use, which
+[ 167.7- 169.3] by the way caused a lot of fear.
+[ 169.3- 169.5] Okay.
+[ 169.5- 172.4] This post went viral caused a ton of fear and I would assume
+[ 172.4- 174.2] probably cause some people to sell their crypto.
+[ 174.3- 179.8] But the report from his company said the exact opposite thing.
+[ 179.8- 182.0] As I was looking this up, this guy's a boss.
+[ 182.0- 185.3] Cameron Waco boss said we migrated their entire, by the way,
+[ 185.3- 190.0] it's a fund from Cloudflare to AWS because your CEO keeps
+[ 190.0- 191.2] doomposting for cloud.
+[ 191.2- 191.8] Oh my gosh.
+[ 191.8- 192.9] Do the research.
+[ 192.9- 194.6] You can see what's happening.
+[ 194.7- 198.4] You can see the DTCC or the global stock market,
+[ 198.4- 201.6] United States stock market and the New York Stock Exchange
+[ 201.7- 203.5] building on crypto rails.
+[ 203.5- 204.1] Why?
+[ 204.2- 207.7] Because in order to use AI with money, money has to be
+[ 207.7- 208.6] programmable.
+[ 208.9- 209.3] Okay.
+[ 209.8- 215.0] For this reason, you know now why we've been going all in with
+[ 215.0- 218.8] all of the money we have as my personal self, as the company
+[ 218.8- 219.5] that I work for.
+[ 219.5- 222.2] I work as a crypto researcher for this company and I can
+[ 222.2- 224.5] tell you we're leveraged to the gills.
+[ 224.6- 227.0] We bought big during this tip.
+[ 227.2- 230.1] So I encourage you don't go all in when I say leverage
+[ 230.1- 230.5] to the gills.
+[ 230.5- 231.7] We're doing it in a smart way.
+[ 231.7- 232.6] We're professionals.
+[ 232.9- 235.5] But I encourage you do it in a safe way.
+[ 235.6- 236.1] Okay.
+[ 236.2- 240.3] Start to do your research back up your buying with research.
+[ 240.3- 242.6] You have AI tools that you can do.
+[ 242.7- 244.7] You can use to research these coins.
+[ 244.9- 247.0] So you can see exactly what I'm seeing and you don't have
+[ 247.0- 247.9] to take my word for it.
+[ 248.0- 249.4] You can go to the research yourself.

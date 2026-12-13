@@ -1,0 +1,85 @@
+language: en (100%)
+[   0.0-   2.4] I said, God, how are you gonna make J.P. Morgan
+[   2.4-   4.7] and the rest of the financial elite buy crypto?
+[   4.7-   7.1] Then I started looking at secret files online
+[   7.1-   8.2] and I just found it.
+[   8.2-  11.8] This means that even a private chain
+[  11.8-  15.9] run by the DTCC who's tokenizing the whole stock market,
+[  15.9-  18.3] we're gonna see 4.7 quadrillion dollars
+[  18.3-  20.0] of transaction volume.
+[  20.0-  23.6] That private chain now burns the
+[  23.6-  25.1] the token.
+[  25.1-  26.6] Let me take y'all back, man.
+[  26.6-  29.9] DTCC, Depository Trust and Clearing Corporation
+[  29.9-  31.0] if you didn't know,
+[  31.0-  33.7] they hold the entire US stock market
+[  33.7-  35.6] inside of their company, okay?
+[  35.6-  38.8] 114 trillion dollars in securities under management
+[  38.8-  43.6] and 4.7 quadrillion dollars in annual transaction volume.
+[  43.6-  45.6] This is literally the plumbing
+[  45.6-  48.3] of the entire global stock market.
+[  48.3-  50.4] They made a secret little announcement the other day,
+[  50.4-  53.8] News Flash, they're tokenizing the entire stock market.
+[  53.8-  57.2] DTCC using Canton Network,
+[  57.2-  59.4] DTCC using Solana.
+[  59.4-  60.6] So I started digging through
+[  60.6-  62.5] the Canton Network internal meetings.
+[  62.5-  64.9] Basically where all the leaders of the Canton Network
+[  64.9-  66.5] get together and they make a vote
+[  66.5-  68.7] on how to do whatever they wanna do with their chain
+[  68.7-  70.9] and they just approved something
+[  70.9-  72.6] that changes everything.
+[  72.6-  75.6] This was in November, but it changes everything.
+[  75.6-  77.1] When people first saw this,
+[  77.1-  79.6] the whole discrepancy was like, okay,
+[  79.6-  81.7] there's a token and the DTCC
+[  81.7-  84.1] is going to tokenize the whole stock market on it
+[  84.1-  86.2] but the token's not connected
+[  86.2-  88.1] because with Canton Network,
+[  88.1-  90.2] companies can come in like the DTCC
+[  90.2-  92.4] and they can make their own private chain
+[  92.4-  94.1] with Canton Network technology.
+[  94.1-  97.5] Before hand, that put no demand on the token, right?
+[  97.5- 100.6] Because if you use Canton Network's public chain,
+[ 100.6- 104.2] then every single transaction burns the token.
+[ 104.2- 107.3] So if you burn a token, you're taking the supply out,
+[ 107.3- 108.1] right?
+[ 108.1- 109.6] That would obviously make the price go up.
+[ 109.6- 112.0] But everyone was saying, well, this doesn't connect
+[ 112.0- 114.2] because the DTCC is making their own private chain
+[ 114.2- 115.6] using Canton technology.
+[ 115.6- 120.4] This vote right here approved burning of the token
+[ 120.4- 124.7] universally, universal burn of the token.
+[ 124.7- 128.4] This means that even a private chain
+[ 128.4- 132.5] run by the DTCC who's tokenizing the whole stock market,
+[ 132.5- 136.6] we're gonna see $4.7 quadrillion of transaction volume.
+[ 136.6- 141.6] That private chain now burns the Canton Network token.
+[ 141.8- 142.6] Look at this.
+[ 142.6- 145.2] Traffic on Canton Mainnet has paid in two different ways
+[ 145.2- 146.8] on the global synchronizers,
+[ 146.8- 149.7] users burn Canton Network for traffic
+[ 149.7- 152.7] and apps and validators earn rewards, blah, blah, blah.
+[ 152.7- 155.1] But traffic on dedicated synchronizers
+[ 155.1- 156.5] doesn't burn anything.
+[ 156.5- 160.7] Historically, it has been paid for through license fees.
+[ 160.7- 164.0] But this proposes universal burn.
+[ 164.0- 166.7] Every synchronizer running production workloads
+[ 166.7- 168.8] burns Canton Network coin.
+[ 168.8- 172.4] This is the same exact coin that's right there.
+[ 172.4- 174.6] Yes, this actually got approved.
+[ 174.6- 175.8] It's already approved.
+[ 175.8- 177.5] This is what I'm trying to tell you guys.
+[ 177.5- 181.0] The future of the global economy is running on crypto rails
+[ 181.0- 183.2] and the coins that are gonna be impacted
+[ 183.2- 185.3] are available to buy now.
+[ 185.3- 186.9] I'm not telling you to go ship your house
+[ 186.9- 188.3] on Canton Network coin.
+[ 188.3- 190.2] It's one of a couple that I bought along
+[ 190.2- 191.8] with Solana and some other ones.
+[ 191.8- 194.6] But the point is go do research.
+[ 194.6- 196.2] You can find this stuff too.
+[ 196.2- 198.0] I'm sharing this with the community always
+[ 198.0- 200.0] but you can go find this yourself.
+[ 200.0- 203.3] Use AI, say go find something that makes me look crazy
+[ 203.3- 205.1] online but will make me a ton of money
+[ 205.1- 207.7] and you'll probably start finding things like this.

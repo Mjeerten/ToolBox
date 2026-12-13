@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jesse.rutkowski/video/7718465397409811725
+uploader: jesse.rutkowski (7576475872632570893)
+date: 2026-12-12
+duration_s: 153
+views: 1151  likes: 103  comments: 57
+frames: 153, one every 1 s (frames/0001.jpg = second 0); sheets: 13 (12 frames each; 152 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Why my Ai trader bought a robot dog meme coin. Biscotti ran as the beta play to the viral robot narrative and the Ai bought near the low.

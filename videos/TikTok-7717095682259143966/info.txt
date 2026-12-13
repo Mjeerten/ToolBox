@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jesse.rutkowski/video/7717095682259143966
+uploader: jesse.rutkowski (7576475872632570893)
+date: 2026-12-09
+duration_s: 157
+views: 82400  likes: 5701  comments: 343
+frames: 158, one every 1 s (frames/0001.jpg = second 0); sheets: 13 (12 frames each; 155 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+I FOUND THE SECRET FILE WALL STREET HAS TO BUY CRYPTO NOW I followed DTCC’s announcement into Canton’s governance documents. Here is the fee-burn proposal that changed how I look at the connection between network use and the token.

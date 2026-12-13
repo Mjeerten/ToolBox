@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jesse.rutkowski/video/7718222944048057630
+uploader: jesse.rutkowski (7576475872632570893)
+date: 2026-12-12
+duration_s: 176
+views: 433  likes: 32  comments: 4
+frames: 176, one every 1 s (frames/0001.jpg = second 0); sheets: 15 (12 frames each; 173 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Here’s what sent me down the Canton Network rabbit hole. I put the names and connections I found on one map. If you’ve researched Canton, drop the best source you’ve found.

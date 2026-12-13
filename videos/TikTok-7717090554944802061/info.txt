@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jesse.rutkowski/video/7717090554944802061
+uploader: jesse.rutkowski (7576475872632570893)
+date: 2026-12-09
+duration_s: 207
+views: 20400  likes: 1812  comments: 80
+frames: 207, one every 1 s (frames/0001.jpg = second 0); sheets: 18 (12 frames each; 205 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+The Secret File: Proving Wall Street Has to Buy Crypto Now. I followed DTCC’s announcements into the meeting notes. Here’s the fee-burn change that caught my attention, and why I’m watching network use and token demand.

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jesse.rutkowski/video/7717094033255845133
+uploader: jesse.rutkowski (7576475872632570893)
+date: 2026-12-09
+duration_s: 249
+views: 11300  likes: 1074  comments: 58
+frames: 249, one every 1 s (frames/0001.jpg = second 0); sheets: 21 (12 frames each; 248 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+I Found Their Secret I went back through the reports, the dates, and the public statements. Here is what caught my attention, and why I keep telling you to do the research for yourself.

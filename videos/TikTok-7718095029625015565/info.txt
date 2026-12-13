@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jesse.rutkowski/video/7718095029625015565
+uploader: jesse.rutkowski (7576475872632570893)
+date: 2026-12-11
+duration_s: 54
+views: 2138  likes: 188  comments: 10
+frames: 55, one every 1 s (frames/0001.jpg = second 0); sheets: 5 (12 frames each; 55 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+My Ai trader finally turned profitable. I walk through the open positions and what changed. This is the November 27 performance snapshot, not today's portfolio.

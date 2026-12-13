@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jesse.rutkowski/video/7717495886141541646
+uploader: jesse.rutkowski (7576475872632570893)
+date: 2026-12-10
+duration_s: 106
+views: 4257  likes: 366  comments: 30
+frames: 106, one every 1 s (frames/0001.jpg = second 0); sheets: 9 (12 frames each; 106 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Why ai needs crypto. AI still hallucinates, and it's decades away from being able to never make a mistake. And you can't afford to attach an AI to your money or your bank accounts when it can make mistakes. That's why you need to be able to program the money itself, not just the AI agent. So when the AI agent tries to hallucinate with your money, it literally can't spend that money outside of the places that you hardcoded the money to be able to be spent at. Drop your questions below. What other questions do you have about why this wealth transfer from AI to crypto is happening, and why AI needs crypto?

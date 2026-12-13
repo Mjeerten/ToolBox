@@ -1,0 +1,63 @@
+language: en (100%)
+[   0.0-   3.3] I just found out why all of Wall Street, JP Morgan,
+[   3.3-   4.7] Goldman Sachs, you name it,
+[   4.7-   6.2] they're all gonna be buying crypto.
+[   6.2-   8.0] And I actually found the proof.
+[   8.0-   9.8] I was digging through secret files online.
+[   9.8-  12.1] It's an approval that just got passed
+[  12.1-  14.2] within the cryptocurrency project
+[  14.2-  18.1] that just got adopted by the DTCC themselves.
+[  18.1-  20.0] The DTCC, if you guys don't know,
+[  20.0-  22.9] is the largest clearing house in the entire world.
+[  22.9-  26.3] They are literally owned by JP Morgan, Goldman Sachs,
+[  26.3-  28.4] BlackRock, every single Wall Street giant
+[  28.4-  32.4] or banking giant is a co-owner of the DTCC.
+[  32.4-  34.4] They all came together as their little group
+[  34.4-  35.7] and they did it, okay?
+[  35.7-  38.7] Then the DTCC announces that they're gonna be putting
+[  38.7-  42.2] all of the entire stock market in America on chain.
+[  42.2-  45.2] Then they said that they're gonna be using canton network.
+[  45.2-  46.7] You can see it here on CoinGecko.
+[  46.7-  47.9] And I started looking into it.
+[  47.9-  49.8] And like most people, I missed it.
+[  49.8-  51.3] I didn't understand what I was looking at
+[  51.3-  54.8] because what the DTCC said was that
+[  54.8-  57.5] they're going to be making their own private blockchain
+[  57.5-  59.7] using canton network's technology.
+[  59.7-  61.4] And if you're familiar with this,
+[  61.4-  62.6] if you looked into it all,
+[  62.6-  65.9] you know that the canton network private chains
+[  65.9-  70.2] hadn't previously put demand on the canton network token,
+[  70.2-  73.4] meaning it doesn't matter what the DTCC is doing,
+[  73.4-  74.9] they have nothing to do with this token
+[  74.9-  76.5] because they were building their own private chain
+[  76.5-  78.0] with canton's technology.
+[  78.0-  83.0] What I just found online literally changes all of that.
+[  83.1-  85.3] And I'm not surprised that it's getting approved now
+[  85.3-  87.7] because they basically got the entire stock market
+[  87.7-  89.4] of the world to buy along first.
+[  89.4-  93.1] Then they all got together and voted to flip on the fee switch
+[  93.1-  94.3] to now get money from it.
+[  94.3-  95.8] If you scroll all the way to the bottom,
+[  95.8-  98.8] you click on number 129,
+[  98.8- 102.1] you'll see this already got approved by the way
+[ 102.1- 105.1] in November 23rd, nobody even talked about it.
+[ 105.1- 108.4] They are now universally burning the token.
+[ 108.4- 109.6] I'll tell you what that means.
+[ 109.6- 111.7] Traffic on canton mainnet
+[ 111.7- 113.3] is paid for in two different ways.
+[ 113.3- 116.8] On the global synchronizer, users burn canton network,
+[ 116.8- 120.0] but traffic on dedicated synchronizers,
+[ 120.0- 122.8] AKA the private ones that the stock exchange
+[ 122.8- 126.4] the DTCC is gonna be using, doesn't burn anything.
+[ 126.4- 128.8] Historically, it has been paid for
+[ 128.8- 132.1] through licenses to digital assets.
+[ 132.1- 135.9] This CIP proposes universal burn.
+[ 135.9- 139.8] Every synchronizer, meaning the global and the private ones
+[ 139.9- 144.0] running production workloads burn CC for its traffic.
+[ 144.0- 146.0] Look at this, it got approved.
+[ 146.0- 148.6] This is literally the thing.
+[ 148.6- 150.1] This is what you look for.
+[ 150.1- 152.4] This is like a goldmine that you look for
+[ 152.4- 156.5] when looking for actual adoption, actual money
+[ 156.5- 157.9] going into token.

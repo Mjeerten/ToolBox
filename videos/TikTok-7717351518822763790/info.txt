@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jesse.rutkowski/video/7717351518822763790
+uploader: jesse.rutkowski (7576475872632570893)
+date: 2026-12-09
+duration_s: 148
+views: 3942  likes: 287  comments: 55
+frames: 148, one every 1 s (frames/0001.jpg = second 0); sheets: 13 (12 frames each; 148 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Why I'm treating this crypto panic as a buying opportunity. My take on Ai stocks, liquidity, and the research behind my conviction. Recorded December 3.

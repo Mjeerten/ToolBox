@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jesse.rutkowski/video/7717723685276175629
+uploader: jesse.rutkowski (7576475872632570893)
+date: 2026-12-10
+duration_s: 185
+views: 18300  likes: 1620  comments: 68
+frames: 185, one every 1 s (frames/0001.jpg = second 0); sheets: 16 (12 frames each; 181 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+This crypto selloff made me look harder at the research behind the headlines. Here's why it made me more bullish. Recorded December 4.
