@@ -1,0 +1,35 @@
+language: en (100%)
+[   0.0-   1.9] ChatGPT vs Claude
+[   1.9-   4.4] Which AI builds the better trading strategy?
+[   4.4-   8.8] We ask ChatGPT for one profitable day trading strategy for the NASDAQ.
+[   8.8-  12.2] 18 seconds later, wait for the first 5 minute candle.
+[  12.2-  13.5] Green, you buy.
+[  13.5-  14.7] Red, you short.
+[  14.7-  16.6] Stop at the other end of the candle.
+[  16.6-  18.5] Target, 10 times your risk.
+[  18.5-  21.9] Our strategy was built with Claude, not in 18 seconds.
+[  21.9-  26.7] Thousands of strategies tested, most of them thrown away until one rule was left.
+[  26.7-  29.1] By the way, we automated Claude's strategy.
+[  29.1-  31.2] Check the link in my bio to get it for free.
+[  31.2-  33.5] So, we tested ChatGPT's rules.
+[  33.5-  36.7] Every trading day since 2020, real costs.
+[  36.7-  39.2] 1,692 trades.
+[  39.2-  41.0] Only one in four was a winner.
+[  41.0-  44.6] But the winners run 10 times the risk, every single year.
+[  44.6-  48.3] Green, plus 491% at 1% risk.
+[  48.3-  53.2] Ours, in MetaTrader 5 since 2019, plus 505%.
+[  53.2-  54.2] Almost the same.
+[  54.2-  55.1] And here's why.
+[  55.1-  58.5] ChatGPT's strategy and ours are built on the same idea.
+[  58.5-  60.8] The first candle after the New York Open.
+[  60.8-  62.8] Two AIs, same answer.
+[  62.8-  64.2] So, the rule is free.
+[  64.2-  66.0] Anyone can ask ChatGPT.
+[  66.0-  68.3] But three out of four trades lose.
+[  68.3-  71.3] Could you take that loss every single morning, for years,
+[  71.3-  72.5] without skipping a day?
+[  72.5-  74.3] Most people quit in the first week.
+[  74.3-  76.7] That's why the bot takes every trade for you.
+[  76.7-  77.8] No emotions.
+[  77.8-  79.4] Which AIs should we test next?
+[  79.4-  81.4] Follow for more.

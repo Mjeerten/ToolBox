@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thequantbuilder/video/7718832435802230055?_r=1&_t=ZG-9CDFocOsiYb
+uploader: thequantbuilder (7673208874096722967)
+date: 2026-12-13
+duration_s: 81
+views: 9485  likes: 428  comments: 23
+frames: 82, one every 1 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 35 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+We asked ChatGPT for a profitable trading strategy and compared it with the one we built with Claude 🤖 The result surprised us more than we expected. Which AI should we test next? 👇 #trading #daytrading #nasdaq #ai #trader
