@@ -1,0 +1,10 @@
+language: en (100%)
+[   0.0-   1.7] Are you visiting Tokyo this month?
+[   1.7-   5.7] Make sure to swing by one of the city's biggest festivals, the Sanjyamatsuri, taking
+[   5.7-  10.3] place between May 13th and 15th at the famous Sensoji Shrine in Asakusa.
+[  10.3-  13.7] While it does take place across three days, it's really Saturday and Sunday which are
+[  13.7-  14.7] most lively.
+[  14.7-  19.4] Around Sensoji Shrine you will be able to find food stalls and a nice lively festival atmosphere
+[  19.4-  22.5] while the party continues in the many side alleys of Asakusa.
+[  22.5-  26.0] Make sure to add this festival to your May Tokyo itinerary and feel free to follow
+[  26.0-  27.6] for more Japan travel content.

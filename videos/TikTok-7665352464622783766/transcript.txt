@@ -1,0 +1,14 @@
+language: en (100%)
+[   0.0-   3.8] If you ever find yourself outside of Shinjuku station and you want to have some breakfast
+[   3.8-   7.7] that isn't just a usual kombini slob like a tamago sandwich, I have the place for you
+[   7.7-   9.8] and it's only going to cost you 500 yen.
+[   9.8-  13.3] This spot is located at just a 10 minute walk from Shinjuku station and while offering
+[  13.3-  17.4] delicious ramen throughout the day, it's really the morning deal which is unbeatable.
+[  17.4-  22.6] From 7am you can order a delicious bowl of Itachi or shoyu ramen for just 500 yen,
+[  22.6-  23.6] crazy value.
+[  23.6-  27.5] There is little meat in a bowl but the soup was super delicious with an aroma of clam
+[  27.5-  29.5] and the noodles were cooked just right.
+[  29.5-  34.4] I found the portion size perfect but you can upgrade to a bigger size for just 100 yen extra.
+[  34.4-  38.5] And best of all, the morning offer is valid until 11am so you can make this a nice visit
+[  38.5-  39.5] for brunch.
+[  39.5-  40.6] So make sure to check this spot out.

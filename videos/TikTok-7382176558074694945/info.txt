@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7382176558074694945
+uploader: thattravelguy_ (7187525638683952134)
+date: 2024-06-19
+duration_s: 103
+views: 5769  likes: 113  comments: 7
+frames: 52, one every 2 s (frames/0001.jpg = second 0); sheets: 5 (12 frames each; 50 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Here’s what to know if you plan on visiting a concert in Japan during your next trip 🇯🇵🙏🎸👀 #japan #travel #concert

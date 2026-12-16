@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7626389182960782614
+uploader: thattravelguy_ (7187525638683952134)
+date: 2026-04-08
+duration_s: 7
+views: 2182  likes: 91  comments: 1
+frames: 4, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 4 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Still haven’t caught up with S2 😭 #frieren #himmel

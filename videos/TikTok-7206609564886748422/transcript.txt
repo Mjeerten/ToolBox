@@ -1,0 +1,7 @@
+language: en (97%)
+[   0.0-   2.6] Take the Shinkansen to Osaka with me.
+[   3.8-   6.6] Tickets one-way cost around 13,000 yen.
+[   9.7-  12.8] Always buy a delicious akabin box beforehand.
+[  14.3-  17.4] It takes around two, five hours to Osaka.
+[  18.6-  21.8] Red snapper, rice and seasonal veggies.
+[  21.8-  28.4] We sit on the right when going from Tokyo to Osaka-Pokyoto.

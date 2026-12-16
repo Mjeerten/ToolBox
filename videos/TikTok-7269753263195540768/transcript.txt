@@ -1,0 +1,7 @@
+language: en (86%)
+[   0.0-   3.0] The perfect restaurant in Japan for solo travelers.
+[   3.0-   5.6] A portable menu in multiple languages.
+[   7.1-   8.9] Grilled to your own liking.
+[   8.9-  12.1] Tons of sauces and condiments available.
+[  12.1-  13.1] Godang.
+[  14.8-  17.6] Yakiniku like all over Japan.

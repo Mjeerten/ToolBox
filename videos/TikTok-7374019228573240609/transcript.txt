@@ -1,0 +1,4 @@
+language: en (84%)
+[   0.0-   8.0] Restaurant recommendation in Tokyo. Located 15 minutes walking from Nakano. Amazing value tempura at lunchtime.
+[   8.0-  16.9] Everything is freshly made and served. Mix of fish, meat and vegetables.
+[  16.9-  20.9] Tempura and Waino Shio.

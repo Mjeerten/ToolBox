@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7665352464622783766
+uploader: thattravelguy_ (7187525638683952134)
+date: 2026-07-22
+duration_s: 40
+views: 9031  likes: 120  comments: 4
+frames: 20, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 20 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Tired of Konbini Onigiri for breakfast in Japan? Don’t worry, I gochu 😏🍜 📍Saru-Suberi is located just 10 minutes walking from shinjuku station and offers delicious ramen for an unbeatable price of just 500 Yen between 7 and 11AM. With how expensive the city is, it’s crazy to find an amazing deal like this! Make sure to check this spot out if you are looking for an alternative breakfast spot in shinjuku 🙏

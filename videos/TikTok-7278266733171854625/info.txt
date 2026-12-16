@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7278266733171854625
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-09-13
+duration_s: 24
+views: 30200  likes: 1327  comments: 3
+frames: 12, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 12 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Coming to Tokyo and looking for something sweet? Look no further 👀 #japan #travel #japantravel #pokemon #shopping #japantok #japantiktok #tokyo

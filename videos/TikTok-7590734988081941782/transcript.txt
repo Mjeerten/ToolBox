@@ -1,0 +1,20 @@
+language: en (99%)
+[   0.0-   2.0] Today, I got humbled in Tokyo.
+[   2.0-   5.6] As someone who has been travelling to Japan for 10 years, I thought I had seen everything
+[   5.6-   9.8] the city has to offer, but my friend Shunpei, who is also a local guide at Tomogo, showed
+[   9.8-  14.6] me I haven't even scratched the surface by taking me on a secret tour of Koenji.
+[  14.6-  19.0] Our first stop was a typical Japanese shōtengai shopping street, probably one of the best places
+[  19.0-  20.9] in the city for second-hand clothing.
+[  20.9-  24.4] But it's not just clothing that Koenji is famous for, as I soon learned.
+[  24.4-  29.9] Satekau-shō, and soup shopping, and our odori.
+[  29.9-  36.0] For lunch, we had to try a local gem at Tensuke, a tempura shop with a super energetic owner
+[  36.0-  38.5] and fresh tempura made and served counter-side.
+[  38.5-  42.6] With a full stomach, it was time to uncover a hidden secret of Koenji, a bet even most
+[  42.6-  45.0] people who live in the area do not know about.
+[  45.0-  46.8] We are in Koenji Temple.
+[  46.8-  54.8] This temple is founded from 1555, in this area called Koenji because of this Koenji temple.
+[  54.8-  58.2] And you cannot leave Koenji without sampling some of the delicious coffee that they brewed
+[  58.2-  62.5] up here, and one of the best places to do so is an incredible coffee, the first coffee
+[  62.5-  65.2] I ever saw that had a silver YouTube play button.
+[  65.2-  68.8] So thank you again to Shunpei from Tomogo for showing me around Koenji, and allowing
+[  68.8-  71.6] me to see a new part of Tokyo I didn't know about before.

@@ -1,0 +1,8 @@
+language: en (91%)
+[   0.0-   2.8] Free things to do in Tokyo.
+[   3.8-   7.2] Located ten minutes, walking from Tokyo Station,
+[   7.2-  11.0] part of the Imperial Palace, where Japan's Emperor lives,
+[  11.0-  15.6] vocal expansive gardens, with tons of places to explore,
+[  15.6-  21.4] mix of modern and traditions,
+[  21.4-  25.8] remains of Ido Castle,
+[  25.8-  29.2] each gardens of the Imperial Palace.

@@ -1,0 +1,3 @@
+language: en (85%)
+[   0.0-   4.4] How a foreigner dresses for a midnight combini run versus
+[   4.4-   7.6] How a Japanese local dresses

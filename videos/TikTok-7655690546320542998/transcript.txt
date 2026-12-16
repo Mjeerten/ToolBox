@@ -1,0 +1,11 @@
+language: en (99%)
+[   0.0-   5.4] Shhh. Let me show you something that's going to take your Japan trip from 0 to 100 right away.
+[   5.4-   8.2] Finding great food in Japan can actually feel overwhelming,
+[   8.2-  12.3] not because there is so little of it, quite the opposite. There are thousands of incredible
+[  12.3-  16.9] places to find in every city and without a good way of finding them you might end up in the same
+[  16.9-  21.0] five tourist spots everybody else goes to. So, if you want to eat where the locals eat,
+[  21.0-  25.5] be like me and download Tabelok, an app that many locals use to find the right restaurant,
+[  25.5-  29.4] and you should too. And even me as a Japan travel creator, I often visit many new
+[  29.4-  34.3] cities in the country and Tabelok is really my absolute go-to to quickly find places that focus
+[  34.3-  39.0] on local specialties and unique dishes. So make sure to get Tabelok ahead of your next Japan trip
+[  39.0-  43.6] and to make it even easier for you, just leave a comment and I will send you a download link right away.

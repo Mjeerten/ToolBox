@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7427454057154874656
+uploader: thattravelguy_ (7187525638683952134)
+date: 2024-10-19
+duration_s: 150
+views: 11200  likes: 340  comments: 5
+frames: 75, one every 2 s (frames/0001.jpg = second 0); sheets: 5 (12 frames each; 59 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Replying to @What Looking to go off the beaten path in Tokyo? Heres where to check out 🙏🇯🇵 #japan #travel #japantravel #traveltips #tokyo #tokyotravel #offthebeatenpath

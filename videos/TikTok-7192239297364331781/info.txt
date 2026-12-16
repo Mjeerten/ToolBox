@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7192239297364331781
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-01-24
+duration_s: 12
+views: 5401  likes: 218  comments: 2
+frames: 6, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 6 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Replying to @_pressftopayrespect_ By popular demand. #japan #meme #filthyfrank #funny #tiktokmademedoit

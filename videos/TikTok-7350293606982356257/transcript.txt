@@ -1,0 +1,6 @@
+language: en (99%)
+[   0.0-   4.6] Did you know about this convenience store in Tokyo that has no employees, nobody to check you?
+[   4.6-   9.6] This is located inside Takanawa Gateway Station and it is a convenience store that is completely automated.
+[   9.6-  16.0] You pick out your items, you go to the register and it will already know what exactly you picked based on cameras in the store.
+[  16.0-  21.1] You can only pay cashless and once you do, the door opens and you are free to go.
+[  21.1-  25.1] Does something like this exist where you live? Let me know in the comments below.

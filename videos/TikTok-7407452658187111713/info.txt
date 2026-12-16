@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7407452658187111713
+uploader: thattravelguy_ (7187525638683952134)
+date: 2024-08-26
+duration_s: 200
+views: 81000  likes: 3513  comments: 67
+frames: 100, one every 2 s (frames/0001.jpg = second 0); sheets: 9 (12 frames each; 99 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+One of the best travel hacks I’ve found for travelling in Japan 🇯🇵🙏 #japan #travel #travelhacks #japanhacks #luggage

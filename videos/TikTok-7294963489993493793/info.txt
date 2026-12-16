@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7294963489993493793
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-10-28
+duration_s: 143
+views: 29200  likes: 851  comments: 60
+frames: 72, one every 2 s (frames/0001.jpg = second 0); sheets: 6 (12 frames each; 72 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+The news we have all been dreading: The Japan Rail Pass price increase. Here is what happened and what you need to know going forward. #japan #travel #japantravel #japantiktok #japantok #japanhacks #railpass

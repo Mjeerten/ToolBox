@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7509097123686944022
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-05-27
+duration_s: 42
+views: 38400  likes: 1583  comments: 17
+frames: 21, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 21 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+You wanna be fast for this spot; only a month left to visit 🙏 Such a cool experience 🍙🍵

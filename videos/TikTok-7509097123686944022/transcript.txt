@@ -1,0 +1,14 @@
+language: en (100%)
+[   0.0-   3.2] You wanna be fast because this spot will be gone soon.
+[   3.2-   7.4] If you wander through the streets of Shibuya and you feel a little bit hungry and thirsty,
+[   7.4-  11.6] until the end of June you can enjoy a special pop-up store that most people miss.
+[  11.6-  16.5] Onigiri Shokudo Ayatakaya is a pop-up featuring scrumptious onigiri that come with a free
+[  16.5-  17.5] bottle of green tea.
+[  17.5-  22.1] They have the usual type like tuna mayo but also changing seasonal onigiri each week
+[  22.1-  24.2] which was unfortunately sold out on this day.
+[  24.2-  28.2] After paying you can take your onigiri and free green tea upstairs and enjoy it
+[  28.2-  29.7] in this minimalist space.
+[  29.7-  33.8] They also have a nice promotion where you can scan up your R-code and post it on stories
+[  33.8-  38.4] to get a free onigiri tote bag which honestly for just 250 yen is a steal.
+[  38.4-  41.5] So yeah, if you come to Tokyo soon make sure to check this one out.
+[  41.5-  42.0] But...

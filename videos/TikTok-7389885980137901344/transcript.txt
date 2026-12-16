@@ -1,0 +1,7 @@
+language: en (90%)
+[   0.0-   3.0] Places in Japan foreigners don't know about.
+[   3.0-   6.0] A abandoned apartment building in central Tokyo.
+[   6.0-  10.0] All empty apartments turned into art galleries.
+[  10.0-  14.0] One of the few manual elevators in Japan.
+[  14.0-  17.0] Perfect mix of old and new.
+[  17.0-  25.4] Great example of revitalizing old building.

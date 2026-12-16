@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7238929771520855323
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-05-30
+duration_s: 17
+views: 628100  likes: 94100  comments: 237
+frames: 9, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 8 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+This one is one of Tokyos best hidden secrets 👀 #japan #travel #japantravel #japantiktok #offthebeatenpath #tokyo

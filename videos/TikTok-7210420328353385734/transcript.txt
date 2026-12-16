@@ -1,0 +1,16 @@
+language: en (99%)
+[   0.0-   3.9] Here are 7 cities to visit in Japan besides Tokyo, Osaka and Kyoto.
+[   3.9-   8.3] Fukuoka, the biggest city in Kyushu, has some cool vibes, great food and is a transportation
+[   8.3-   9.9] up to see the rest of Kyushu.
+[   9.9-  13.4] Number 2, Nagasaki, where we're visiting here are the atomic bomb museum as well as
+[  13.4-  16.0] this beautiful night view and the foreign quarters.
+[  16.0-  19.7] Kagoshima is Kyushu's southernmost city, it has some really cool laid-back vibes
+[  19.7-  23.7] and also has this volcano, which erupts very often and it's a cool thing to see.
+[  23.7-  27.6] Number 4, Kurashiki is this really beautiful ancient town and they also have these
+[  27.6-  30.0] canals where you can take a beautiful canal tour.
+[  30.0-  34.4] Next up is Aomori, which has some really cool foreign, especially Russian influences.
+[  34.4-  38.6] It has some amazing seafood and also Japan's biggest festival, the Nebuta Matsuri.
+[  38.6-  42.4] Oji is in southern Shikoku, it has some amazing nightlife, surprisingly,
+[  42.4-  44.8] and also some amazing bonito tuna cuisine.
+[  44.8-  47.8] And last but not least, Matsuya, which has this really cool castle,
+[  47.8-  50.6] canal boat tours and one of Japan's most beautiful lakes.

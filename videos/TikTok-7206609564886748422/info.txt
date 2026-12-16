@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7206609564886748422
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-03-04
+duration_s: 38
+views: 127200  likes: 3386  comments: 116
+frames: 19, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 19 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Tokyo to Osaka by bullet train is one of my favorite train journeys in Japan! Watching the beautiful countryside as it zips by at high speed is magical 🇯🇵✨#japan #travel #traveltiktok #japantiktok #traveladvice #shinkansen #bullettrain

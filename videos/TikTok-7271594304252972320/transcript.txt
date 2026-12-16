@@ -1,0 +1,7 @@
+language: en (93%)
+[   0.0-   2.8] Unique date idea in Tokyo for couples.
+[   2.8-   6.2] DIY perfume making experience in Asakusa.
+[   6.2-   9.4] Choose from over 100 smell combinations.
+[   9.4-  12.8] Let an expert create the perfect ratio for you.
+[  12.8-  15.4] It smells so great in here.
+[  15.4-  18.2] Oh, finished unique perfume.

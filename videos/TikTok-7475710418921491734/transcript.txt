@@ -1,0 +1,37 @@
+language: en (100%)
+[   0.0-   3.2] Ginza is more than just high-scale shopping for tourists.
+[   3.2-   8.0] In fact, as someone who has traveled to Japan for the past 10 plus years, I always keep finding
+[   8.0-  10.7] something new to explore in this amazing area.
+[  10.7-  13.5] Here are 5 spots not to miss when visiting Ginza.
+[  13.5-  17.8] Aagesan is one of the few viral food spots in Tokyo that is worth it in my opinion.
+[  17.8-  22.0] Fried sandwiches with a range of savory and sweet feelings, the most popular is the
+[  22.0-  25.9] whipped cream one at just 100 yen around 70 US dollars.
+[  25.9-  29.2] Sometimes there are very long lines but also at times when I got the sandwich in
+[  29.3-  31.1] just 5 minutes so it really depends.
+[  31.1-  32.7] Try to avoid going on a weekend.
+[  32.7-  36.5] Next up we have the Okuno building which is an abandoned former apartment building
+[  36.5-  39.1] turned into an art gallery slash boutique store.
+[  39.1-  43.9] While that in itself is really interesting, the main draw for many people here are the elevators
+[  43.9-  48.1] because these are some of the very few manually operated elevators in Japan
+[  48.1-  51.1] where you have to step inside and actually manually close the door.
+[  51.1-  54.1] For a great lunch spot head over to this sushi restaurant
+[  54.1-  57.1] which opens at 12 p.m. and only has 8 counter seats.
+[  57.1-  60.2] What makes this place special is that it's really cheap at lunch time
+[  60.2-  63.9] with sets starting at 1500 yen around 10 US dollars.
+[  63.9-  65.2] They come with miso soup as well.
+[  65.2-  69.4] It's only 7 nikiri but they do pace them out really nicely
+[  69.4-  72.1] and it is really filling and you can always get some more
+[  72.1-  74.8] or a proper omakase at also affordable price.
+[  74.8-  78.6] 3 stores are almost always check out when I'm in Ginza are Uniclo
+[  78.6-  81.6] which is the biggest Uniclo in Japan and probably the world
+[  81.6-  84.0] which has 9 stores as well as Mugi
+[  84.0-  87.7] which again the same biggest Mugi in Japan or the world
+[  87.7-  92.9] also houses a massive hotel and loft which also is split across 7 floors.
+[  92.9-  94.9] And last but not least we have Ginza 6
+[  94.9-  96.9] which is located on the main strip of Ginza
+[  96.9-  99.8] which is a high-scale mall which is not really interesting
+[  99.8- 101.9] but it does have a free rooftop garden
+[ 101.9- 103.9] where you have some amazing views out on Tokyo
+[ 103.9- 106.9] they have a lot of seating opportunities so you can have a nice picnic
+[ 106.9- 110.8] and if you are in the Ginza area it's a nice little relief spot to chill out.
+[ 110.8- 114.7] So if you come to Tokyo make sure to come here because

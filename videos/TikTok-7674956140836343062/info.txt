@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7674956140836343062
+uploader: thattravelguy_ (7187525638683952134)
+date: 2026-08-17
+duration_s: 51
+views: 41900  likes: 1857  comments: 62
+frames: 26, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 25 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+This one is for the runners out there 👀 📍Asics Run Station is located just a stone’s throw away from Tokyo station and is the perfect spot if you want to get a run in during your Japan Trip. For under $15, you can rent a whole running fit, including the latest Asics running shoes, store your stuff in a locker and even take a shower after your run. With its location around the Imperial Palace, it’s also the perfect starting point for a run around the imperial palace moat, a classic 5km loop that’s popular with runners. Definitely make sure to add this spot to your list if you are coming to Tokyo!

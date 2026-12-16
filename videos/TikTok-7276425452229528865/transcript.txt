@@ -1,0 +1,10 @@
+language: en (99%)
+[   0.1-   3.1] Is this super hyped restaurant in Tokyo worth it?
+[   3.1-   8.3] This place is called Kyukatsu Motomura and they specialize in this deep-fried Kyukatsu set
+[   8.3-  14.1] They have three options depending on how much meat you want and this is kind of how the interior looks like very minimalist
+[  14.1-  18.5] Also, I heard horror stories about people lining up for two hours, but I was able to get in right away
+[  18.5-  24.0] So when you order the meat comes actually rare and you're supposed to grill it to your own liking at your table
+[  24.0-  27.5] It also comes with miso soup and yeah, honestly the taste was pretty good
+[  27.5-  30.5] I would say definitely very soft very tender
+[  30.5-  35.5] So do I think it is worth it if you don't have to line up like I did definitely for 2000 yen
+[  35.5-  38.8] You can get a delicious piece of meat anywhere in Tokyo

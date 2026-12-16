@@ -1,0 +1,16 @@
+language: en (100%)
+[   0.0-   5.0] If you are planning on traveling to Japan and want to save some money, I have 3 tips for you, how you can do it.
+[   5.0-   7.0] Tip number 1 is to skip the company.
+[   7.0-  16.0] I know they are magical, I know the accent which is great, but the truth is that company items are often marked up 10-20% from the same thing that you can buy in a supermarket.
+[  16.0-  23.0] So if you have the option, go to a supermarket instead, popular brands that you can find in Tokyo include MyBasket, Aeon as well as Live.
+[  23.0-  29.0] Now that you know that you should go to supermarkets, the best time to actually go is just a couple of hours before they close down
+[  29.0-  33.0] because all of the items that they didn't sell, they will mark down up to 50%.
+[  33.0-  36.0] For example, this wagyu steak only costs $8.
+[  36.0-  43.0] But even if you don't have access to a kitchen, a lot of ready-made food, bentos and sushi is also sold at a hard price.
+[  43.0-  45.0] The last tip is to shop like a local.
+[  45.0-  48.0] In Japan, people rarely ever buy full-price train tickets.
+[  48.0-  54.0] They will instead go to one of these ticket resale shops that have a discount of 10-20% of almost anything.
+[  54.0-  59.0] This includes things like tickets for attractions, tickets for restaurants and a lot of other things.
+[  59.0-  61.0] You can buy these tickets even if you do not speak Japanese.
+[  61.0-  65.0] Prices are clearly marked and you can just point and say, quote it and they will hand it to you.
+[  65.0-  72.0] These shops are all over Japan, but a good place to find them in Tokyo is right next to Moide Yokocho at the west exit of Shinjuku.

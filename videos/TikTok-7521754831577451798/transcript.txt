@@ -1,0 +1,14 @@
+language: en (100%)
+[   0.0-   2.5] Do not fly out of Japan without seeing this.
+[   2.5-   6.6] If you are leaving Japan from the country's biggest airport, Narita, don't be like everyone
+[   6.6-   9.8] else and spend hours waiting at the airport glued to your phone.
+[   9.8-  13.9] Instead, get out a little bit earlier and explore Narita City, the town that gave the airport
+[  13.9-  14.9] its name.
+[  14.9-  18.7] The main highlight here is certainly Narita Shrine, a massive historical shrine complex
+[  18.7-  23.3] that can be entered 24-7 and features many shrine buildings, a beautiful landscape
+[  23.3-  27.3] garden, especially in fall, and best of all, dozens of cute cats.
+[  27.3-  31.6] Outside of Narita Shrine is Narita-san Omotesando, a traditional Japanese shopping street selling
+[  31.6-  34.9] foods, souvenirs, and the local delicacy, eel.
+[  34.9-  38.5] Wandering through these streets gives you the perfect last opportunity to save us some
+[  38.5-  41.9] Japan before you break down crying at the airport because you are leaving.
+[  41.9-  42.3] You're welcome.

@@ -1,0 +1,25 @@
+language: en (100%)
+[   0.0-   2.5] This is what life is like in a Japanese college town.
+[   2.5-   7.0] I have been living in this place just 10 minutes away from a massive college campus for the past
+[   7.0-   9.7] two years and I have to say it's really quite nice.
+[   9.7-  14.0] Despite living around an hour away from Shinjuku by train, at least it's a direct one, the
+[  14.0-  18.4] town feels very lively compared to many of the other neighboring towns that suffer from
+[  18.4-  19.8] an aging population.
+[  19.8-  23.0] Thanks to the thousands of college students that commute or live here.
+[  23.0-  25.6] Another thing that I love about this area are the prices.
+[  25.6-  29.5] Not only are restaurants and stores catering to college students, making cheap
+[  29.5-  33.2] meals and shopping, but property prices are also ridiculously low because they
+[  33.2-  34.8] again cater to students.
+[  34.8-  39.6] Simple one-room apartments can be found for as little as, I'm not kidding, $80 per month
+[  39.6-  43.8] and even two or three bedroom apartments can be found for as little as $300 within
+[  43.8-  45.4] 10 minutes walking from the station.
+[  45.4-  49.8] And if you want to buy a house, well secondhand homes can go for as low as $50,000 to
+[  49.8-  52.4] $100,000 to maybe another $20,000 for renovation.
+[  52.4-  55.2] But what I probably love most is the college campus itself.
+[  55.2-  59.3] There's festivals going on, bookstores, countless restaurants and dining halls that
+[  59.3-  62.2] are open to the public and just a bunch of places to chill out.
+[  62.2-  65.3] And I especially love it during fall when the autumn colors are in full swing.
+[  65.3-  66.3] So beautiful.
+[  66.3-  69.6] So yeah, if you are considering moving to Japan, definitely do consider moving into
+[  69.6-  72.7] a college town, you save some money and be able to experience a
+[  72.7-  74.4] youthful, cooler side of Japan.

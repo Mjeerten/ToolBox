@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7578489011979734294
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-11-30
+duration_s: 74
+views: 4349  likes: 182  comments: 4
+frames: 37, one every 2 s (frames/0001.jpg = second 0); sheets: 4 (12 frames each; 37 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+This is what life is like in a Japanese college town 👀

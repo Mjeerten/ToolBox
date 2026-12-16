@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7217482519174728987
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-04-02
+duration_s: 63
+views: 22300  likes: 886  comments: 9
+frames: 32, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 25 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+If Tokyo, a city of 37 millions feels too much for you, here is a list of places to escape and unwind. #hiking #japan #travel #tokyo

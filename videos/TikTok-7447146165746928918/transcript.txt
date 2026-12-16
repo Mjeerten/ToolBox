@@ -1,0 +1,10 @@
+language: en (85%)
+[   0.0-   3.0] Places in Japan foreigners don't know about.
+[   3.0-   7.0] Mubu famous old school area in Tokyo.
+[   7.0-  11.0] Beautiful shopping street with many street food stalls.
+[  11.0-  13.0] Old school Japan vibes.
+[  13.0-  16.0] Studying temple grounds with Japanese landscape garden.
+[  16.0-  19.0] This must be so pretty in autumn.
+[  19.0-  23.0] Go to the river to take Tokyo's last traditional boat crossing.
+[  23.0-  25.0] Would you like to visit?
+[  25.0-  28.0] Shiba Mata, stay safe and follow for more.

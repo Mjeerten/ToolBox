@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7447146165746928918
+uploader: thattravelguy_ (7187525638683952134)
+date: 2024-12-11
+duration_s: 28
+views: 36900  likes: 1285  comments: 8
+frames: 14, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 14 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+This hidden old school area is right in Tokyo?! 👀🇯🇵 #japan #travel #tokyo #offthebeatenpath #japantravel

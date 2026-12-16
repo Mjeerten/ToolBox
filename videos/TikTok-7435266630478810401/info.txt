@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7435266630478810401
+uploader: thattravelguy_ (7187525638683952134)
+date: 2024-11-09
+duration_s: 39
+views: 5520  likes: 68  comments: 14
+frames: 20, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 20 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Grocery shopping in Japan is crazy cheap! You gotta see these prices 👀🛒🇯🇵 #japan #groceries #shopping #travel

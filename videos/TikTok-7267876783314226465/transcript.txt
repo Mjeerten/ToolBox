@@ -1,0 +1,6 @@
+language: en (92%)
+[   0.0-   2.0] Only in Japan.
+[   2.0-  10.2] Let's see if it's still there when I come back.
+[  10.2-  14.2] Nobody even looks at it.
+[  14.2-  16.2] Still there.
+[  16.2-  18.2] Would this be possible where you are from?

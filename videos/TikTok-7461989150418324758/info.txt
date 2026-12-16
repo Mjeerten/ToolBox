@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7461989150418324758
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-01-20
+duration_s: 12
+views: 289300  likes: 11200  comments: 51
+frames: 6, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 6 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+This incredible photo spot in Tokyo has been making the rounds on social media recently; here’s where you can actually find it 👉📸🇯🇵 #japan #photography #travel #tokyo #japantravel

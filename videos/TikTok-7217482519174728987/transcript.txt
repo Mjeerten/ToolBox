@@ -1,0 +1,14 @@
+language: en (99%)
+[   0.0-   5.2] Do you feel overwhelmed by the crowds in Tokyo? Well, maybe it's time for you to get out
+[   6.1-  11.1] Here is a list of five of my favorite hikes from Tokyo that you can easily do as a day trip
+[  11.5-  15.7] Number one Mount Tsukuba easily accessible from Tokyo via the Tsukuba Express
+[  15.7-  22.1] Also has a ropeway to the top and offers 360 degree panoramic views from the top all the way to Tokyo on a clear day
+[  22.1-  27.5] Shogasaki Coast down in Shizuoka prefecture, beautiful coastal hike with great view and very few people
+[  27.5-  33.9] Number three Mount Onoyama in Kanagawa prefecture fairly easy hike but beautiful views of Mount Fuji and the ocean from the top
+[  33.9-  37.8] Especially nice in winter when you have this really beautiful winter grass growing all around
+[  38.2-  40.5] Mount Mitaka is a quintessential Tokyo hike
+[  40.5-  44.2] It has some really beautiful forest hikes and there is also a cable car to the top
+[  44.2-  48.3] It's especially nice in summer when you have the lush forest as well as this really cool waterfall
+[  48.3-  50.3] Last but not least Mount Nogokiriyama
+[  50.3-  53.0] Beautiful mountain in Tsukuba prefecture with the famous Hell's view
+[  53.0-  59.9] Take it self to the top is really cool because your hike through this kind of abandoned old stone quarry and also on the top is Japan's biggest stone Buddha

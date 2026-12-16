@@ -1,0 +1,43 @@
+language: en (99%)
+[   0.0-   4.9] So here's everything you need to know about taking trains in Tokyo first up because I get this question asked a lot
+[   4.9-   8.0] No, you don't need a japan rail pass to get on trains
+[   8.0-  11.3] Although you can use it on trains of one company more on that in a second
+[  11.3-  14.8] But you don't really want to use it within just traveled within bigger cities
+[  14.9-  17.3] Especially with the price increase coming in October
+[  17.3-  22.2] It only really makes sense to use it for travel between bigger cities using the bullet train
+[  22.2-  26.0] Shinkansen like Tokyo to Osaka or to Hiroshima or to Aomori
+[  26.3-  29.0] With that out of the way here's how the train system works
+[  29.0-  34.8] So if you are from Europe you might be used to one national train provider having all trains across the country
+[  34.8-  39.5] But it's a bit different in Japan because they privatized their train network in the last century
+[  39.5-  44.9] And that means there are a lot of different private train companies like OdaQ, Seibu, Keikyu, etc
+[  44.9-  48.1] The biggest of them all is JR, Japan Railways
+[  48.1-  53.0] Which used to be actually the national provider and is again split into different sub companies
+[  53.0-  58.2] But let's just play focused on Tokyo. In Tokyo they run famous train lines such as the Yamanote loop line
+[  58.2-  60.5] Or the Juro line which runs through Tokyo
+[  60.5-  64.2] And these are the trains that you can get on with a Japan rail pass
+[  64.2-  67.9] Now having all of these different companies means that there isn't really a
+[  68.3-  74.0] Time pass as you would have it in Europe like one day pass or something to get on all trains across the city with
+[  74.0-  75.8] One exception which I'll get to in a second
+[  75.9-  81.0] But they all instead adapted this different standard of getting on trains
+[  81.0-  83.7] These are the IC cards either Suica or Pasmo
+[  83.7-  87.1] You can top them up at machines at every train station in Japan
+[  87.1-  89.6] You just put in the money if the instructions are in English
+[  89.6-  92.8] It's pretty simple to use. One you want to get into the train area
+[  92.8-  97.2] You just tap them on the ticket gate get inside and once you exit you tap again
+[  97.2- 101.4] And the fare will be automatically deducted from the card. If you ever do not have enough money
+[ 101.5- 105.5] There are ticket recharging machines again inside the train station
+[ 105.5- 107.5] Just be aware that they only take cash
+[ 107.5- 111.3] Now the exception that I talked about which does have a daily pass available
+[ 111.3- 114.7] Is the Tokyo metro which is run by the Tokyo city government
+[ 114.7- 117.7] This one does have one day two day or three day passes
+[ 117.7- 119.6] Starting at around 800 yen
+[ 119.6- 124.0] It covers lines such as the Kinza line, the Hibirai line or the Maru Onoji subway line
+[ 124.0- 126.6] So if your hotel is located somewhere near a metro exit
+[ 126.6- 129.5] Or most of the places you want to see are near a metro
+[ 129.5- 133.8] Then it might be worth getting the one day pass if you're traveling around a lot
+[ 133.8- 137.7] But you can also of course just use the IC cards to still get on the metro
+[ 137.7- 141.4] So to summarize only get a Japan rail pass if you're traveling cross-country
+[ 141.4- 144.8] And then still see if it actually makes sense money-wise
+[ 144.8- 149.9] Use get an IC card either a suikara pass mark for everyday train travel within cities
+[ 149.9- 154.1] And you can get a metro pass if it makes sense where your hotel is near a metro
+[ 154.1- 157.5] Or most of the attractions that you want to see are near a metro exit

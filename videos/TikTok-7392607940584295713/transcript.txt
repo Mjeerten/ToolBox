@@ -1,0 +1,6 @@
+language: en (76%)
+[   0.7-   6.5] I think I'll take my whiskey lead
+[   6.5-  10.6] My coffee black and my bed at three
+[  10.6-  18.7] You're too sweet for me, too sweet for me
+[  18.7-  27.5] I'll take my coffee black and my bed at three
+[  27.5-  34.1] You're too sweet for me, you're too sweet for me
