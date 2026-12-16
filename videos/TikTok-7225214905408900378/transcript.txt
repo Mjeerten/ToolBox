@@ -1,0 +1,7 @@
+language: en (96%)
+[   0.0-   2.0] My favorite walks in Tokyo.
+[   2.0-   5.0] Part 1, Ieno to Asakusa.
+[   5.0-  13.5] Contrastive new and traditional buildings.
+[  14.5-  17.5] Saganji, aka Kappa Temple.
+[  19.5-  23.5] Kappa Basi, Quality Nights and other kitchen gadgets.
+[  23.5-  25.5] And whatever this is.

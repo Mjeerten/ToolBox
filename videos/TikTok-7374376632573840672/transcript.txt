@@ -1,0 +1,8 @@
+language: en (90%)
+[   0.0-   2.4] Free things to do in Tokyo.
+[   2.4-   5.6] Explore a hidden shrine next to Tokyo Tower.
+[   5.6-   8.6] Someone climbed these steps on a horse.
+[   8.6-  11.3] Your boy's sweating.
+[  11.3-  15.1] But once you make it to the top, it's worth it.
+[  15.1-  19.6] Shrine Cats 3
+[  19.6-  21.6] Otago Shrine, Tokyo

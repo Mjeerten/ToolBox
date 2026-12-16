@@ -1,0 +1,6 @@
+language: en (98%)
+[   0.0-   2.8] My favorite photo spots in Tokyo
+[   2.8-   9.0] Made it to the spot and I wasn't the only one
+[   9.0-  12.0] Great for the boats leaving to Odaiba and
+[  12.0-  14.0] Get this shot!
+[  14.0-  16.0] Aitai Bridge, Tokyo

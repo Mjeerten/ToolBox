@@ -1,0 +1,29 @@
+language: en (100%)
+[   0.0-   3.2] Today, I got scammed in Tokyo, but I'm happy I did.
+[   3.2-   7.9] We are at Sadinkan, one of the OG Tokyo-style pizza spots in the city.
+[   7.9-  12.2] Inside the decoration is very steampunk-y with tons of Beatles decor and their songs
+[  12.2-  14.4] blasting from speakers for some reason.
+[  14.4-  16.8] Menu-wise, less is definitely more here.
+[  16.8-  20.8] For pizzas, you only get the choice of either Margarita or Marinara, a sign of
+[  20.8-  22.8] their confidence in their product.
+[  22.8-  26.5] After around 10 minutes of waiting, it was finally time for the real star of the
+[  26.5-  27.5] show.
+[  27.5-  32.2] Let's go Margarita by, and let me tell you, as someone who loves pizza, this was one
+[  32.2-  33.6] of the best I ever had.
+[  33.6-  36.6] The dough was perfectly fluffy and delicious on its own.
+[  36.6-  40.9] The toppings were all extremely flavorful and created a perfect balance that sent you
+[  40.9-  42.8] to heaven with each bite.
+[  42.8-  44.5] Okay, but where was the scam?
+[  44.5-  48.8] Well, when I checked the website of the spot, the prices were around half of what I actually
+[  48.8-  49.8] ended up paying.
+[  49.8-  53.8] They did mention that they had to increase prices due to ingredients costing more,
+[  53.8-  58.4] but a 100% increase that isn't mentioned on the website did catch me a bit off-guard.
+[  58.4-  60.3] But overall, would I say it was worth it?
+[  60.3-  65.2] Well, for a total of 3600 yen, for a drink and pizza, it was certainly one of the
+[  65.2-  69.7] priciest pizzas I've ever had and certainly much more expensive than many other spots
+[  69.7-  70.7] in Tokyo.
+[  70.7-  75.0] But for being able to taste a piece of history and the flavor being actually that great,
+[  75.0-  77.5] I would say it was worth the one time I went there.
+[  77.5-  81.2] If you wanna try it for yourself, Sadinkan is located around 10 minutes walking from
+[  81.2-  82.5] Nakamiguro station.
+[  82.5-  83.0] So yeah.

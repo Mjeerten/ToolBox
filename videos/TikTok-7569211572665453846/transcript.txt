@@ -1,0 +1,8 @@
+language: en (100%)
+[   0.0-   6.4] If you are coming to Tokyo this month, you have the opportunity to see one of the city's coolest festivals, not once, but twice.
+[   6.4-  10.3] With changing dates each year, with this year being November 12th and 24th,
+[  10.3-  16.9] this festival takes place across all of Tokyo for 24 hours on these two days, continuing a tradition from the Edo period.
+[  16.9-  23.6] You can expect a very lively atmosphere, especially in the most famous spot for the festival, Hanazono Shrine, close to Shinjuku Station.
+[  23.6-  27.0] There's food stalls, games, and all the usual festival fanfare.
+[  27.0-  30.9] So yeah, if you're in Tokyo on either of those two dates, November 12th or 24th,
+[  30.9-  34.3] make sure to not miss out on one of the city's most unique festivals.

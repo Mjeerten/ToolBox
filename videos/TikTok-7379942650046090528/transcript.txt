@@ -1,0 +1,8 @@
+language: en (88%)
+[   0.0-   3.3] What six dollars gets you at a Japanese thrift store?
+[   3.3-   6.3] Tons of choice and discounted items.
+[   6.3-  10.7] Pants for two dollars and fifty cents for one dollar.
+[  10.7-  12.9] Just need a t-shirt.
+[  12.9-  17.3] Total, one thousand ninety yen six dollars and ninety cents.
+[  17.3-  18.0] Big check!
+[  18.0-  19.6] How much would this be in your...

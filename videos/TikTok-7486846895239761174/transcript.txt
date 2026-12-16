@@ -1,0 +1,33 @@
+language: en (100%)
+[   0.0-   5.0] If this is you and you are stuck at the airport in Tokyo overnight, do not despair.
+[   5.0-   9.9] I'm here to show you 5 things you can do at Haneda Airport if you are landing in the middle of the night.
+[   9.9-  13.8] Just like me. Why do you even need to do this? Why don't you just get into the city?
+[  13.8-  18.4] Well, the problem is trains stop running at midnight in Japan and unless you are staying
+[  18.4-  22.7] somewhere really central in Tokyo and travel with many people, getting a taxi from the airport
+[  22.7-  27.4] to your home is very expensive. Most people who arrive will up to stay at the airport
+[  27.4-  32.3] for a couple of hours until the first trains or buses are running at around 5-6 am.
+[  32.3-  35.4] That's also what we did for our 2 am flight arrival this week.
+[  35.4-  38.3] So here's what you can do if you arrive late as well.
+[  38.3-  41.8] After a long flight with bad airplane food or no food at all,
+[  41.8-  45.4] getting a meal is probably your number one priority to make it through the night.
+[  45.4-  50.5] Thankfully Haneda Airport has a 24-7 Lawson convenience store connected to a terminal
+[  50.5-  55.2] free. You can get snacks, drinks and even warm food through Planish Your Energy after a
+[  55.2-  59.3] long flight for normal company prices. If you want a more proper meal,
+[  59.3-  63.8] there's a couple of restaurants that are open 24-7 on the 4th floor of Terminal 3,
+[  63.8-  68.2] above the departure hall. The cheapest option is Yoshinoya, a famous cute-on-chain in Japan,
+[  68.2-  72.0] but there's also Masburger which is open 24-7 on weekends only though.
+[  72.0-  75.2] Other options include ramen, sushi and a couple of other spots,
+[  75.2-  78.1] all of which are fairly reasonably priced for an airport.
+[  78.1-  82.3] If you want to refresh after a long flight, a hot bath might be just for you.
+[  82.3-  86.2] Thankfully there is an option for an on-sen ride inside Haneda Airport
+[  86.2-  90.6] with great views as well. It is fairly pricey at 4000 yen for the use during the night,
+[  90.6-  94.4] but hey, where else can you say that you took a hot spring bath inside an airport?
+[  94.4-  98.6] For a more budget-friendly activity, you can check out the free observatory on the 5th floor
+[  98.6- 102.9] of Terminal 3. There you can watch airplanes take off and land, although frankly there's
+[ 102.9- 106.8] not too many at this time of the day, or just chill and take in some fresh air,
+[ 106.8- 109.7] or even eat those snacks that you got at the convenience store earlier.
+[ 109.7- 114.7] And lastly on the 4th floor of Terminal 3, above the departures again, is the Edo Market,
+[ 114.7- 120.2] which boasts typical Edo architecture, housing shops, restaurants and even a massive arched
+[ 120.2- 123.7] wooden bridge. While most stores will be closed around this time of the day,
+[ 123.7- 127.8] it's still fun to walk around and explore around the area and take in your first taste
+[ 127.8- 133.5] of Japan before you make it out of the airport in the morning. So yeah, do not despair and remember.

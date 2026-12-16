@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7499464295835602199
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-05-01
+duration_s: 26
+views: 48600  likes: 2703  comments: 20
+frames: 13, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 13 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Going off the beaten path in Japan sometimes leads you to discover magical places like this one 🙏🇯🇵

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7466423950160006422
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-02-01
+duration_s: 8
+views: 58000  likes: 2218  comments: 16
+frames: 4, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 4 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Running a marathon in Japan can come with some obstacles every now and then 👀 #deer #meme #japan #nara #travel

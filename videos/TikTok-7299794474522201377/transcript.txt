@@ -1,0 +1,8 @@
+language: en (81%)
+[   0.0-   2.4] Taste your way across Japan and Tokyo.
+[   2.4-   6.5] Located inside Tokyo Station, is this special store?
+[   8.2-  11.5] Akeben are bento boxes sold only in stations.
+[  12.5-  15.5] Akeben from all across Japan, freshly made.
+[  16.3-  17.3] Got mine.
+[  18.3-  20.1] Perfect, picnic spot.
+[  22.8-  24.9] Akeben Matsuri, Tokyo Station.

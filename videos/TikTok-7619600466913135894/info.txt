@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7619600466913135894
+uploader: thattravelguy_ (7187525638683952134)
+date: 2026-03-21
+duration_s: 60
+views: 17000  likes: 595  comments: 17
+frames: 0, one every 2 s (frames/0001.jpg = second 0); sheets: 0 (12 frames each; 0 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Travelling across Japan for the past 10 years, I’ve come to see many places of natural beauty within the country; some better, some worse (according to my personal opinion). Here’s how I would rate them 👇

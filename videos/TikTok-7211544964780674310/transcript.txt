@@ -1,0 +1,7 @@
+language: en (86%)
+[   0.1-   3.3] Eyes blue or brown can't remember
+[   3.3-   4.9] A lot of time has passed
+[   4.9-   7.0] Instead of this shambles
+[   7.0-  19.2] We can't remember
+[  19.2-  22.2] Sway better
+[  22.2-  23.2] Yeah, can't roll

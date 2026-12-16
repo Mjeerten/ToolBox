@@ -1,0 +1,7 @@
+language: en (81%)
+[   0.0-   2.0] Great thing to do in Tokyo!
+[   2.0-   3.0] Part 1
+[   3.0-   6.0] 15 minutes from Sinyaku Station
+[   9.0-  11.0] Open until 10pm for night view
+[  12.0-  13.0] Wow
+[  15.3-  17.3] Great entry all day!

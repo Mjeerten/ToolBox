@@ -1,0 +1,5 @@
+language: en (91%)
+[   3.1-   8.1] Stay out late until the sunset's past date
+[   8.1-  11.1] And the cotton candy haze
+[  11.1-  28.0] Mirrors the warmth of York
+[  28.0-  31.0] For summer is for falling

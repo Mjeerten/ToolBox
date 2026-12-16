@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7579210299757169942
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-12-02
+duration_s: 89
+views: 1285  likes: 56  comments: 5
+frames: 45, one every 2 s (frames/0001.jpg = second 0); sheets: 4 (12 frames each; 44 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+This is what $10 gets you at Tokyo’s biggest flea market 🙏🤑💴

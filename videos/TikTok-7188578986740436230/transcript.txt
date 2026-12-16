@@ -1,0 +1,5 @@
+language: en (80%)
+[   0.0-   2.0] Good evening ladies and gentlemen,
+[   2.0-   4.0] I hope you all have a nice welcome here on the board of the Ohio Aircrafts,
+[   4.0-   6.0] where you'll try my other way,
+[   6.0-   9.0] and your wings are going to ring around.

@@ -1,0 +1,13 @@
+language: en (99%)
+[   0.0-   2.7] Did you know there's a Shirakawa Go right in Tokyo?
+[   2.7-   7.7] This incredible open-air architecture museum with original straw buildings brought over from
+[   7.7-  12.4] Shirakawa Go and other parts of Japan is only 30 minutes away from Shinjuku station and yet
+[  12.4-  17.1] there's almost nobody here. No tourists and not even many locals, considering I went there on
+[  17.1-  21.6] a Saturday during peak autumn colors. This is a true hidden gem in Tokyo. With more than
+[  21.6-  25.8] 30 different buildings, almost all of which you can enter, you can easily spend the whole
+[  25.9-  29.6] day here and explore to your heart's content. Especially during fall colors,
+[  29.6-  34.6] the many hues of red, orange and yellow provide the perfect backdrop for amazing photos and you
+[  34.6-  38.1] don't have to fight with people getting in the frame. Again, because there's nobody here.
+[  38.1-  42.0] If you want to visit this amazing place, it's called Nihon Minka-en and you can reach it
+[  42.0-  46.8] within around 20 minutes walking from Makuo Gaoko UN station on the order queue line which you
+[  46.8-  49.4] can get to from Shinjuku station but

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7305729694853336353
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-11-26
+duration_s: 145
+views: 462500  likes: 25700  comments: 309
+frames: 73, one every 2 s (frames/0001.jpg = second 0); sheets: 6 (12 frames each; 65 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Replying to @Michelle Dominique Coming to Japan for one or two weeks? Here’s where you should visit and how to split your time between Tokyo, Kyoto, Osaka etc 🇯🇵👆 #japan #travel #japantok #japantiktok #japanlife #japanhacks #japantravel #firsttimeinjapan

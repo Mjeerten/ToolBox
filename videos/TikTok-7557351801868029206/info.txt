@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7557351801868029206
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-10-04
+duration_s: 13
+views: 13000  likes: 152  comments: 1
+frames: 7, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 7 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+What is going on in Japan here? 😳🇯🇵

@@ -1,0 +1,9 @@
+language: en (96%)
+[   0.0-   4.4] Explore the new Nikola flagship store in Tokyo, W. Me.
+[   4.4-  11.1] Located five minutes walking from Shinjuku East Exit is the newly opened Shinjuku Nikola flagship store.
+[  11.1-  18.6] Three massive floors of everything you Nikola you could ever want, custom orders and customization available.
+[  18.6-  22.6] Shinjuku exclusive designs are fire.
+[  22.6-  26.9] I could spend all day in here but my wallet would cry.
+[  26.9-  29.7] Finish your shopping with a stop at your Nikola coffee.
+[  29.7-  33.2] 200 yen for decent iced coffee. Pretty good.
+[  33.2-  35.2] Would you like to visit?

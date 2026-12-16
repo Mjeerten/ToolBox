@@ -1,0 +1,8 @@
+language: en (96%)
+[   0.0-   3.0] Let's try $20 coffee in Tokyo.
+[   4.2-   7.0] Located 15 minutes from Karemi station.
+[   7.0-  12.0] In an unassuming shop is Tokyo's most expensive cup of coffee.
+[  12.0-  14.0] Stylish interior.
+[  14.0-  17.0] Each cup hand brewed and tasted before serving.
+[  17.0-  21.0] Panama geisha, 2800 yen per cup.
+[  22.0-  24.0] Leafs coffee roasters.

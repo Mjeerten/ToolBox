@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7225214905408900378
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-04-23
+duration_s: 35
+views: 33700  likes: 1530  comments: 26
+frames: 18, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 18 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Tokyo is known for its amazing public transportation system, but hoenstly you’re missing out on so much beauty if youre just zipping by with trains. So put those crocs into sport mode, and start exploring! #japan #japantiktok #japanhacks #traveltipsandhacks #tokyo

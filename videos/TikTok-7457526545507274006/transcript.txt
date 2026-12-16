@@ -1,0 +1,10 @@
+language: en (99%)
+[   0.0-   2.0] They say nothing in life is free.
+[   2.0-   7.0] Well, they obviously have never been to Tokyo, the city with a million of free things to do.
+[   7.0-   8.5] And I'm here to find them all.
+[   8.5-  13.0] Today's quest is a special museum located in the heart of the city's business district.
+[  13.0-  19.5] The Hoi Ocha Museum is a tiny but informative museum that teaches you all about Japan's favorite drink, green tea.
+[  19.5-  25.5] Within the free section you have a lot of different exhibitions about the history as well as the culture around drinking green tea.
+[  25.5-  29.0] And while the free section of the museum is already worth checking out on its own,
+[  29.0-  32.5] you can also pay just 500 yen to brew green tea in a workshop.
+[  32.5-  35.5] Highly recommended to check this out if you're in Tokyo and love green tea.

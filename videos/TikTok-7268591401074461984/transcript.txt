@@ -1,0 +1,6 @@
+language: en (95%)
+[   0.0-   6.0] This is the cheapest sushi in Tokyo. Located in the district of Kabukicho.
+[   7.0-  10.0] Small bar vibe standing only.
+[  10.0-  13.0] Wide range of different sushi available.
+[  13.0-  18.0] Tukans on this day for 10 yen. Tastes is a solid 7 out of 10.
+[  19.0-  21.0] Let's and follow for more.
