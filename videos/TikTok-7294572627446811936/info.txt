@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7294572627446811936
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-10-27
+duration_s: 179
+views: 27000  likes: 884  comments: 27
+frames: 90, one every 2 s (frames/0001.jpg = second 0); sheets: 8 (12 frames each; 87 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Did you know that you can travel across all of Japan by train for less than 20$? Here’s what the experience is like 👀👇🇯🇵 #japan #travel #train #japantravel #japantiktok #japanhacks #publictransportation

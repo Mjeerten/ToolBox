@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7187871636819954950
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-01-12
+duration_s: 7
+views: 2541  likes: 65  comments: 0
+frames: 4, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 4 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+How to edit a street travel photo, before & after. #photography #editing #travel #trending #cinematic #japan #streetphotography #photomagic #tokyo #neon #cyberpunk

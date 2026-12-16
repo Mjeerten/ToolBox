@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7258230161659743514
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-07-21
+duration_s: 369
+views: 53100  likes: 1581  comments: 145
+frames: 185, one every 2 s (frames/0001.jpg = second 0); sheets: 16 (12 frames each; 181 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Going to Japan soon and cofused about the Rail Pass news? Here’s everything you need to know: Is the JR Rail Pass still worth it? What are the alternatives? #japan #travel #japantravel #traveladvice #japanhacks #wheretogoinjapan #railpass #japanrailpass

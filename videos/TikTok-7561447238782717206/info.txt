@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7561447238782717206
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-10-15
+duration_s: 52
+views: 2791  likes: 138  comments: 2
+frames: 26, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 26 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+What’s your favorite season to visit Japan in? 😭

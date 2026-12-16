@@ -1,0 +1,12 @@
+language: en (100%)
+[   0.0-   4.1] One thing that might surprise you about Tokyo is how late things start in the city, like
+[   4.1-   9.2] for example Shinjuku, a faint nightlife area that goes hard until the early morning hours.
+[   9.2-  12.8] If you visit in the morning, the city looks like after a zombie apocalypse with nothing
+[  12.8-  14.1] to do, almost nothing.
+[  14.1-  18.0] If you happen to be there on a Sunday, head over through the red light district of Kabukicho
+[  18.0-  22.5] to Hanazono Shrine for a small flea market featuring unique Japanese antiques.
+[  22.5-  26.1] It takes place pretty much every week, except if there's a festival or if there's
+[  26.1-  31.1] pretty bad weather and features a couple dozen stalls selling everything from cups to memorabilia
+[  31.1-  32.5] and even samurai swords.
+[  32.5-  35.9] Browsing through here you can find a unique souvenir to bring back home while enjoying
+[  35.9-  39.1] the early morning hours in Tokyo without crowds or win-win.

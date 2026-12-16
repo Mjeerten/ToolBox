@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7443785941459815702
+uploader: thattravelguy_ (7187525638683952134)
+date: 2024-12-02
+duration_s: 147
+views: 13800  likes: 342  comments: 7
+frames: 74, one every 2 s (frames/0001.jpg = second 0); sheets: 5 (12 frames each; 59 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Japan in 2025? Heres where to go 👀 #japan #travel #japantravel #offthebeatenpath

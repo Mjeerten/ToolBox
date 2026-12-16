@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7625634210342014230
+uploader: thattravelguy_ (7187525638683952134)
+date: 2026-04-06
+duration_s: 20
+views: 2490  likes: 60  comments: 2
+frames: 10, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 10 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Sometimes you just noticed you’ve gone a bit too far 💀💀💀

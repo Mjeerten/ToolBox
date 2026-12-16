@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7280527962573720865
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-09-19
+duration_s: 59
+views: 41700  likes: 1346  comments: 12
+frames: 30, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 30 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Another TikTok hyped restaurant in Tokyo, but is it worth it? 👀 Lets find out! #japan #tokyo #travel #japantravel #japantiktok #japantok #japanesefood #foodie #tiktokfamous

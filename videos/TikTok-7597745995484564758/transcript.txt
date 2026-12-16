@@ -1,0 +1,6 @@
+language: en (99%)
+[   0.0-   4.3] Did you know that if you exit Hiroshima Station, walk down across the street into this last
+[   4.3-   9.4] century mall, take the elevator to the 11th floor, you can find Japan's tallest McDonald's
+[   9.4-  10.8] with amazing views over the city?
+[  10.8-  12.6] Well, if you didn't, now you do.
+[  12.6-  14.4] Like and follow for more Japan travel tips.

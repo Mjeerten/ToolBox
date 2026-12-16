@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7597745995484564758
+uploader: thattravelguy_ (7187525638683952134)
+date: 2026-01-21
+duration_s: 14
+views: 11800  likes: 163  comments: 5
+frames: 7, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 7 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+This McDonalds in Japan is unlike anywhere else in the country 👀 📍Located on the 11th floor of Yale Yale A Mall is Japans highest McDonalds. They proudly proclaim it on a sign outside the station so it must be true 😅 The views from the top over the city are quite nice and make for a nice city viewing spot 🙏

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7287557244407860512
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-10-08
+duration_s: 245
+views: 633000  likes: 32800  comments: 506
+frames: 123, one every 2 s (frames/0001.jpg = second 0); sheets: 10 (12 frames each; 116 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Coming to Japan soon? You should watch this 👇 How to get to Tokyo from both Haneda and Narita Airport. #japan #travel #japantravel #tokyo #japantiktok #japantok #japanhacks

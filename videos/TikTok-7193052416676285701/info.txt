@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7193052416676285701
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-01-26
+duration_s: 12
+views: 2901  likes: 84  comments: 4
+frames: 6, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 5 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Breathe and Relax ✨🇯🇵 #calm #photography #minimalism #japan #travel #breathe #minimalistphotography

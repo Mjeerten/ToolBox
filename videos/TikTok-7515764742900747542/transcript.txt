@@ -1,0 +1,11 @@
+language: en (100%)
+[   0.0-   5.0] Did you know that Narita Airport has a creepy secret underground station that almost no one uses?
+[   5.0-  11.3] This small station actually used to be the main Narita station until the 1990s when the current station was opened.
+[  11.3-  15.9] Since then it has faced steady decline and today less than 2000 people use it daily.
+[  15.9-  20.6] To find it you need to find a small unassuming alley and walk and walk and walk.
+[  20.6-  27.0] Yeah, the corridor is actually quite long and also very creepy as most of the time you will be the only person walking through here.
+[  27.0-  33.1] Once you finally make it out on the other side you will be greeted by Higashi Narita Station which looks like it's stuck in time.
+[  33.1-  38.9] The only train you can take from here goes to either Narita Station or Shibayama Station via the Shibayama Line.
+[  38.9-  41.8] Also Japan's shortest privately operated railway.
+[  41.8-  46.2] Yeah, if you are on Narita and you have around 20 minutes to spare you can check the spot out.
+[  46.2-  47.5] Nobody goes there. It's cool.

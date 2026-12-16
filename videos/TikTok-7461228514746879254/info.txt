@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7461228514746879254
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-01-18
+duration_s: 120
+views: 11500  likes: 391  comments: 2
+frames: 60, one every 2 s (frames/0001.jpg = second 0); sheets: 5 (12 frames each; 60 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+The BEST RAMEN in the WORLD; and why you probably won’t be able to eat it 🍜🙅‍♂️ #japan #travel #ramen #japanfood #foodietok

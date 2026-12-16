@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7297564406299315489
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-11-04
+duration_s: 14
+views: 41600  likes: 1454  comments: 13
+frames: 7, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 7 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+One of the best spots to photograph trains in Tokyo, popularized by a certain Shinkai Anime Movie 👀 #japan #travel #photography #animeirl #tenkinoko #tokyo

@@ -1,0 +1,40 @@
+language: en (100%)
+[   0.0-   3.4] Here is how you can buy a bullet train Shinkansen ticket online.
+[   3.4-   7.0] I would particularly recommend this if you have oversized luggage or you're traveling during
+[   7.0-  11.4] a busy holiday period in which case you might have to buy a ticket anyways in advance.
+[  11.4-  15.8] First you want to navigate to this website and there you will have to register for an account.
+[  15.8-  18.5] You can also register your credit card details at this point.
+[  18.5-  22.2] Then once your account is registered you can log in and then search for a train connection
+[  22.2-  25.0] but note that you can only reserve one month in advance.
+[  25.0-  29.3] Now here is an example I'm searching for a train between Tokyo and Kyoto,
+[  29.3-  31.9] popular route around two weeks from now.
+[  31.9-  35.4] You can either choose a one-way or two-hour round trip
+[  35.4-  39.4] but keep in mind that the round trip has to be within one month again as well.
+[  39.4-  43.0] And at the bottom you can actually choose kind of your seat designation.
+[  43.0-  47.5] So they have different seats for oversized luggage either inside or outside the cabin.
+[  47.5-  50.0] You can also choose wheelchair accessibility etc.
+[  50.0-  53.4] Especially if you have a bigger suitcase I would always recommend just searching for
+[  53.4-  55.4] an oversized luggage inside the train.
+[  55.4-  59.3] Now you can select your train and you can either choose between ordinary or green
+[  59.3-  62.2] seat, green seat being the kind of more expensive first class.
+[  62.2-  66.2] Although I have to admit I never really took that one so I'm not exactly sure how much
+[  66.2-  69.7] better it is but the normal machine consent does have enough space for you
+[  69.7-  71.7] and it is a little bit cheaper as you can see.
+[  71.7-  75.7] Then once you have chosen you will have to click here to view seat map
+[  75.7-  79.9] where you will have a seat map of all of the available seats that are still there.
+[  79.9-  83.0] Remember if you're going from Tokyo to Kyoto sit on the right side
+[  83.0-  86.0] or vice versa on the left hand side you just choose your seat.
+[  86.0-  89.8] If you have oversized luggage it's only going to be one row available per car for you.
+[  89.8-  93.8] Sometimes it's worth clicking through the other cars if seats aren't available at that point
+[  93.8-  98.4] and then you basically just go to your payment and then you will receive a QR code.
+[  98.4- 100.2] Now all that's left is on the day of your trip.
+[ 100.2- 102.9] You have your QR code either printed out or on your phone.
+[ 102.9- 106.3] You can go to the smart X ticket gate scan it and you are through.
+[ 106.3- 110.1] Sometimes what might happen is if you have your Suica on your mobile wallet on Apple
+[ 110.6- 114.3] that the Suica will activate in each case this QR code does not work
+[ 114.3- 118.0] but then you can go to the station staff and they will print out a new QR code for you
+[ 118.0- 122.4] like a paper one to use and then when you exit at whatever station you're arriving
+[ 122.4- 125.4] you can then scan the same QR code again and you're through.
+[ 125.4- 129.6] It's pretty simple it's a good way of kind of pre-buying your ticket so
+[ 129.6- 132.3] you don't have to worry on the day you will have a seat guaranteed
+[ 132.3- 135.6] and if you enjoyed this video feel free to like feel free to follow and I'll see you soon.

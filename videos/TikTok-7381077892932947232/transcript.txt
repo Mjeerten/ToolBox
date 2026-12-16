@@ -1,0 +1,6 @@
+language: en (90%)
+[   0.0-   2.5] The Perfect Tokyo Weekend starts here!
+[   2.5-   5.7] 10 minutes walking from Harajuku, Yoyogi Station.
+[   5.7-   8.7] Yoyogi Park always has events going on.
+[   8.7-  15.3] This time it was a flea market and a Cambodian Food Festival.
+[  15.3-  17.5] Yoyogi Park, Tokyo.

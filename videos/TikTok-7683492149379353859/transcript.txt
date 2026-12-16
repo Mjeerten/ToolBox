@@ -1,0 +1,6 @@
+language: en (100%)
+[   0.0-   4.3] Did you know that if you exit Takanawa Gateway Station, get on one of these automatic robot
+[   4.3-   9.1] cars and drive for 5 minutes, you can find this beautiful 5 story building full of stunning
+[   9.1-  14.1] chill out spots, a museum, free open air onsen food path and a perfect rooftop for train
+[  14.1-  15.1] spotting?
+[  15.1-  17.7] Well, if you didn't, now you do, like and follow for more.

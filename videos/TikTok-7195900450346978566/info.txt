@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7195900450346978566
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-02-03
+duration_s: 40
+views: 4340  likes: 72  comments: 0
+frames: 20, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 20 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Day 2 in Japan was spent exploring the suburbs while also celebrating one of Japans weirder traditions. #japan #japanlife #japantiktok #minivlog #travel

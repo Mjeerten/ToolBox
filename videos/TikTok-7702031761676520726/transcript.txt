@@ -1,0 +1,9 @@
+language: en (100%)
+[   0.0-   4.5] Did you know that if you get out at Harajuku Station, walk for 5 minutes and enter this building,
+[   4.5-   7.9] you can create your own custom jeans made from real Japanese denim.
+[   7.9-  13.7] You can pick your own jeans style, white, straight leg, selvage, buttons, rivets, patches and stitching,
+[  13.7-  19.0] attach them yourself and create a custom made pair of jeans that nobody in the world owns just like that.
+[  19.0-  25.5] And the quality is fantastic too with jeans directly imported from Kojima in Okayama, the birthplace of Japanese denim.
+[  25.5-  27.9] Trust me, I went there to check the quality myself.
+[  27.9-  32.9] So if you want a unique, handcrafted souvenir, check out this jeans making workshop over at Klug
+[  32.9-  36.8] and use my code DeadTravelGuy to save some extra money on your booking.

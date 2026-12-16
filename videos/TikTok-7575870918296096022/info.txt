@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7575870918296096022
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-11-23
+duration_s: 47
+views: 132600  likes: 10800  comments: 35
+frames: 24, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 24 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+BREAKING NEWS FROM JAPAN!!! new mofusand collaboration just dropped. And this one’s special 🙏🐈

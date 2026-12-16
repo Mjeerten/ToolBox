@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7582621634595474710
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-12-11
+duration_s: 20
+views: 1455  likes: 103  comments: 0
+frames: 10, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 7 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+When your Japan trip turns into a SOL anime scene 🥹🇯🇵

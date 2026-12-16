@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7492655253540621590
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-04-13
+duration_s: 7
+views: 21400  likes: 1994  comments: 18
+frames: 4, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 4 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Seasons are fleeting, enjoy them while you can ❤️🌸

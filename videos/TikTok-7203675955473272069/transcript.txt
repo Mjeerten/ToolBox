@@ -1,0 +1,14 @@
+language: en (98%)
+[   1.7-   4.7] The night photo spots around Shenyuk's station.
+[   7.2-   8.2] One.
+[   8.2-  10.2] A wide Yoko Show.
+[  10.2-  13.2] Cinematic narrow alleys with big stalls.
+[  13.2-  15.5] Two.
+[  15.5-  19.5] Train tracks above west and east underpass.
+[  20.5-  21.5] Three.
+[  21.5-  22.5] Golden Y.
+[  22.5-  25.5] Narrow alleys with tiny bars.
+[  25.5-  29.1] Four.
+[  29.1-  32.1] Ridge view towards Habukicho.
+[  32.1-  39.5] Habukicho gate.
+[  39.5-  41.5] Extra spot currently under construction.

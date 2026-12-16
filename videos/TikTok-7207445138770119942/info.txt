@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7207445138770119942
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-03-06
+duration_s: 15
+views: 34100  likes: 2272  comments: 12
+frames: 8, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 8 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Rainy Nights in Tokyo > Rainy Nights wherever you live 💅#japan #travel #traveltiktok #japantiktok #tokyo #cinematic #night

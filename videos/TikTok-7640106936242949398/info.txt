@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7640106936242949398
+uploader: thattravelguy_ (7187525638683952134)
+date: 2026-05-15
+duration_s: 19
+views: 5456  likes: 138  comments: 1
+frames: 10, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 10 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Most people who visit Tokyo Station will miss this spot completely 😱 📍The Oedo Antique Market takes place every 2nd saturday at the international Forum right next to Tokyo Station, featuring dozens of stalls selling unique Japanese antiques, clothes and more. A nice spot to check out if you are near Tokyo Station on a weekend! (Note that the flea market does not take place in August due to the heat).

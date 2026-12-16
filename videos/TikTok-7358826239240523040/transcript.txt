@@ -1,0 +1,10 @@
+language: en (97%)
+[   0.0-   4.6] If you are coming to Japan soon, a must-try is a traditional Japanese ryokan stay.
+[   4.6-  10.2] This is what it is like. A ryokan is basically a Japanese inn where you will usually have a tatami
+[  10.2-  15.0] room as well as some hot springs and some delicious food. We went to this one in Shimoda which also
+[  15.0-  19.4] had amazing ocean views. And yeah after you are checked in, you usually slip into your yukata
+[  19.4-  24.5] and then go for a nice dip in the hot spring after which dinner will be served. In our case
+[  24.5-  29.0] it was kind of a buffet style with free flowing alcohol. Everything was super delicious.
+[  29.0-  33.3] In more kind of expensive places it might also be served in your room and then you can also do
+[  33.3-  38.1] some fun activities like karaoke or something. Breakfast is also going to be there and that's
+[  38.1-  38.9] a ryokan stay.
