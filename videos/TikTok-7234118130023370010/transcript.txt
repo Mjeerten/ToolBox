@@ -1,0 +1,26 @@
+language: en (100%)
+[   0.0-   3.9] If you are going to Tokyo this year and you want to find some relief from the sweltering
+[   3.9-   9.1] summer heat of the city, here are some of the best beaches near Tokyo that you can visit.
+[   9.1-  13.3] Number one is Saroshima, which is the only natural island in Tokyo Bay, and especially
+[  13.3-  16.5] during summer becomes a very popular summer destination.
+[  16.5-  20.0] It's only about 15 minutes away by ferry, and once you're there, you can rent a
+[  20.0-  24.6] barbecue set, you can spend the entire day there, and have a quintessential Japanese
+[  24.6-  26.7] summer beach experience.
+[  26.7-  30.8] Next up, we have Kamakura, which is the number one beach-going destination for Tokyo people.
+[  30.8-  35.6] It can be found down on the Shonan Gold Coastline, and it features these beautiful, wide open
+[  35.6-  39.1] beaches with the backdrop of Kamakura and Enoshima.
+[  39.1-  42.8] Even if you're not into swimming, this place is still worth visiting, as Kamakura used
+[  42.8-  46.8] to be the capital of Japan, and as such features some of the oldest temples that
+[  46.8-  50.9] you can find in the country, so even if you do not go beach exploring all day,
+[  50.9-  53.2] you can still explore plenty more.
+[  53.2-  58.2] Next up, Kamakura, we can find Hayama, which has equally great beaches as Kamakura, and on
+[  58.2-  60.8] a clear day you can see all the way to Mount Fuji.
+[  60.8-  64.3] It's a great alternative if Kamakura is a little bit too crowded for you.
+[  64.3-  69.5] Last, but certainly not least, we have Shidahama, down in Shizuoka Prefecture on the Isu Peninsula.
+[  69.5-  74.2] It is easily the most beautiful place that you can swim near Tokyo.
+[  74.2-  78.6] It's around a three hour train ride away, so it is a little bit far, and you would
+[  78.6-  81.9] be a very long day trip, but you can also stay overnight, and the beach is
+[  81.9-  85.0] just stunning, beautifully white, clear sand.
+[  85.0-  88.8] Honestly, I think a lot of people are missing out on this place if they want to go to Japan
+[  88.8-  93.2] and instead fly to Okinawa or something, but this is a great alternative if you just
+[  93.2-  94.2] want to stay near Tokyo.

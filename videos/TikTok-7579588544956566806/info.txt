@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7579588544956566806
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-12-03
+duration_s: 12
+views: 3915  likes: 314  comments: 2
+frames: 6, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 6 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+I would go to work happy every day 🙏😭🇯🇵

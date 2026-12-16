@@ -1,0 +1,11 @@
+language: en (100%)
+[   0.0-   6.5] Sushi Omakase for only $10? Yes please. This small, high class omakase sushi spot in Ginza
+[   6.5-  11.2] is offering an incredible value set for just $10 during lunch hours. It's a bit hidden
+[  11.2-  15.4] in a small side alley, but it is absolutely worth visiting. There was already a small line
+[  15.4-  20.0] before opening hours, but we managed to get in right away and get one of the 8 counterseats.
+[  20.0-  24.6] The daily lunch consists of 7 nigiri sushi as well as a small set of maki rolls. It
+[  24.6-  28.1] might not sound like a lot, but because the nigiri are nicely paced out as they
+[  28.1-  32.8] are being made fresh, it really does perfectly satisfy you. And even though it was only $10,
+[  32.8-  37.8] they didn't skimp out at all on the ingredients, even using real wasabi and the freshest cuts
+[  37.8-  41.8] of fish. They also do have more expensive sets in case you are more hungry with a full
+[  41.8-  45.8] omakase course still at an affordable 8,000 yen. So do you want to try?

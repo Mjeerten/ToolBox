@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7690533145145363715
+uploader: thattravelguy_ (7187525638683952134)
+date: 2026-09-28
+duration_s: 53
+views: 17900  likes: 942  comments: 20
+frames: 27, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 27 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Everybody comes to Japan to find Pokemon Cards; but nobody gets these! 😱 Did you know that Japan has thousands of unique manhole covers all across the country? What started as a campaign in the 70s and 80s to boost public perception for sewage work renovations has turned into another one of the country’s unique charms for locals and visitors alike. And better even; you can take those covers home with you on your next Japan trip!...Well not literally, that would be theft. But hundreds of covers across the country have been turned into collectible cards that you can get completely for free! Most of them can be found at city offices and water work centers but you can also sometimes find them in museums or tourist information centers. To find out where exactly you can find them, go to this website https://www.gk-p.jp/mhcard/ or just search for manhole card map Japan on Google.

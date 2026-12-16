@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7380709708639849760
+uploader: thattravelguy_ (7187525638683952134)
+date: 2024-06-15
+duration_s: 27
+views: 4450  likes: 171  comments: 7
+frames: 14, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 14 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+20 seconds of cinematic street photography on a rainy night in Tokyo, Japan 📸✨🇯🇵

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7500178897783311638
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-05-03
+duration_s: 19
+views: 68600  likes: 3204  comments: 42
+frames: 10, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 10 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+One of the coolest free things you can do in Tokyo is watching the free project mapping light up show on the side of the Shinjuku Metropolitan government building taking place each day 🙏  The light up show takes place each day (weather permitting) starting at 7PM until 9:30PM. While you’re there, make sure to also check out the Metropolitan government observatory with amazing free views over Tokyo 🫶

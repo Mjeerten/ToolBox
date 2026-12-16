@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7289786560331959584
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-10-14
+duration_s: 89
+views: 20400  likes: 455  comments: 15
+frames: 45, one every 2 s (frames/0001.jpg = second 0); sheets: 4 (12 frames each; 45 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Another super hyped TikTok restaurant in Tokyo; is this one worth it? 👀 #japan #travel #japantravel #tokyo #japanhacks #japantiktok #japantok #foodie #foodtok #tempura

@@ -1,0 +1,6 @@
+language: en (92%)
+[   0.0-   6.0] Amazing seafood bowl in Tokyo better than Suji-han. Located 20 minutes walking from Shibuya.
+[   6.0-  12.0] Inside this normal residential house. Is this amazing restaurant?
+[  12.0-  19.0] Nice homely atmosphere with tatami floor. Slightly cheaper than Suji-han, but same volume like Heizendon.
+[  21.0-  24.0] Everything is super fresh and delicious.
+[  26.0-  28.0] Mukai Shibuya

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7515386402402520342
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-06-13
+duration_s: 11
+views: 11500  likes: 492  comments: 11
+frames: 6, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 6 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+It’s for moments like these that I travel around Japan ❤️🇯🇵

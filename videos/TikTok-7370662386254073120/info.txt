@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7370662386254073120
+uploader: thattravelguy_ (7187525638683952134)
+date: 2024-05-19
+duration_s: 116
+views: 8774  likes: 124  comments: 8
+frames: 58, one every 2 s (frames/0001.jpg = second 0); sheets: 5 (12 frames each; 58 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Is this TikTok hyped restaurant in Tokyo worth it? This is Shoudai, a place that has been famous on social media for this bowl of white Udon. But is it actually good? Lets find out 👀 #japan #tokyo #foodie

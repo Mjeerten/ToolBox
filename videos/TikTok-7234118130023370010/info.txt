@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7234118130023370010
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-05-17
+duration_s: 94
+views: 116000  likes: 2871  comments: 55
+frames: 47, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 29 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Going to Tokyo this summer? Many people do not actually know this, but Tokyo has some great beaches to enjoy, here are some of my favorites! #japantravel #japantiktok #traveladvice #japanhacks #beaches #tokyo

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7695723039689821462
+uploader: thattravelguy_ (7187525638683952134)
+date: 2026-10-12
+duration_s: 30
+views: 10200  likes: 452  comments: 10
+frames: 15, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 15 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+🚨GEM ALERT IN TOKYO 🚨 📍Funabori Tower Hall is one of the city’s most underrated and off the beaten path observatories, giving you 360 degrees panoramic views over the whole city in an observatory that almost no one knows about!  With opening hours until 9PM, you can easily stay until sunset and enjoy some beautiful night views as well. There’s also a pretty affordable restaurant inside, allowing you to dine with some views. Make sure to add Funabori Tower Hall to your Tokyo itinerary if you are looking to get away from the crowds at some of the more popular observatories :)

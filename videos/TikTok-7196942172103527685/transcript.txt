@@ -1,0 +1,6 @@
+language: en (80%)
+[   1.5-   3.5] You don't know about it.
+[   3.5-   5.5] Part 1
+[   5.5-   7.5] Ninomiya Aizama Yama
+[  17.5-  19.5] Me waiting to pet
+[  25.0-  27.0] That's your fun way to get down.

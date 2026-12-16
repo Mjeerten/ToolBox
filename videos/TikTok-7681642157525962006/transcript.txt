@@ -1,0 +1,7 @@
+language: en (99%)
+[   0.0-   3.2] Did you know that if you take the train from Shinjuku for 30 minutes, walk through these
+[   3.2-   6.1] calm and local suburbs and find this boat pier?
+[   6.1-   9.6] You can try steering a traditional Japanese wassen wooden boat through the canals of
+[   9.6-  10.6] Tokyo for free.
+[  10.6-  12.8] No, well, if you didn't, now you do.
+[  12.8-  13.8] More info in the description.

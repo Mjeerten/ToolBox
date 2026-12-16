@@ -1,0 +1,23 @@
+language: en (97%)
+[   0.0-   2.4] Here are five misconceptions people have about Japan.
+[   2.4-   4.8] Japan is super futuristic in some aspects.
+[   4.8-   6.0] Yes, in some aspects.
+[   6.0-   9.4] No, it's the only country I still had to use a fax machine to do stuff.
+[   9.4-  12.0] The UI of the website is absolutely abysmal.
+[  12.0-  16.1] Yeah, once you actually live here, you'll see kind of how low tech it is in a lot of cases.
+[  16.1-  17.3] Japan is super expensive.
+[  17.3-  21.7] This kind of stems, I believe, from the past when Japan was really doing well economically.
+[  21.7-  24.6] Right now, Japan, especially with the weekend, is super cheap.
+[  24.6-  27.1] It's cheaper than some countries in Southeast Asia, to be honest.
+[  27.1-  29.2] All Japanese are non-confrontational.
+[  29.2-  32.2] No, it applies from different person to different person.
+[  32.2-  35.2] Some people will tell you to fuck off if you do something bad.
+[  35.2-  37.5] Some people will just kind of be quiet.
+[  37.5-  39.0] They're not all the same.
+[  39.0-  41.0] Which also brings me to point for they're not all the same.
+[  41.0-  43.1] Every kind of person has different interests.
+[  43.1-  44.7] It just varies from person to person.
+[  44.7-  46.3] Japanese people never break rules.
+[  46.3-  47.5] No, they absolutely do.
+[  47.5-  49.2] It's not only foreigners who are breaking rules.
+[  49.2-  51.3] Japanese people do it just as much.

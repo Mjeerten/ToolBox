@@ -1,0 +1,15 @@
+language: en (100%)
+[   0.0-   4.2] Going all the way to Japan to eat a burger sounds crazy, maybe, but this spot has been
+[   4.2-   7.4] crazy hyped on Japanese social media, so I gave it a try.
+[   7.4-  12.1] Their main selling point is a smashed burger for just 500 yen around 3.5 US dollars in
+[  12.1-  13.1] this economy.
+[  13.1-  14.1] Crazy.
+[  14.1-  18.0] Now once you order at the window, you will be seated upstairs in a pretty small minimal
+[  18.0-  19.0] space.
+[  19.0-  20.0] And the burger?
+[  20.0-  21.0] Absolutely delicious.
+[  21.0-  22.0] Bread, sauce and meat.
+[  22.0-  24.2] Worth going out of your way to visit when you're in Japan?
+[  24.2-  25.2] No.
+[  25.2-  28.5] But if you want a good burger, it's a step up from Mos Burger and Lotteria and
+[  28.5-  30.8] again, it is really hyped, so go check it out.

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7571071733982137622
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-11-10
+duration_s: 44
+views: 87400  likes: 4266  comments: 43
+frames: 22, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 22 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Jimbocho has recently been ranked as the no. 1 coolest area in Tokyo. Rightfully so? Well…👀

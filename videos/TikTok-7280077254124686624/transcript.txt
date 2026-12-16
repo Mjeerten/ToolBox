@@ -1,0 +1,5 @@
+language: en (92%)
+[   0.0-   2.6] The best photo spots in Tokyo.
+[   4.1-   7.2] Shinamachi Station North of Ikebukuro.
+[   7.2-  11.8] Walk up on the Overpass Bridge and get this amazing view.
+[  11.8-  15.5] Recommended at Sunset. Shinamachi Station.

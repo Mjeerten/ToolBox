@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7270863322147343649
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-08-24
+duration_s: 31
+views: 19900  likes: 458  comments: 7
+frames: 16, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 16 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+You dont want to miss this summer pop up in Tokyo! The perfect spot to relax and unwind after a day full of exploring. #japan #japantravel #japantiktok #japantok #tokyo #travel #wheretogoinjapan

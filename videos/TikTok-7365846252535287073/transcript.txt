@@ -1,0 +1,15 @@
+language: en (95%)
+[   0.0-   2.0] My favorite walks in Tokyo.
+[   2.0-   3.0] Part 3
+[   3.0-   6.0] Akihabara 2, Tokyo Station.
+[   6.0-   7.0] Start walking through.
+[   7.0-  10.0] The mainstays of Akihabara, then turn right.
+[  10.0-  12.0] Ushima Sato.
+[  12.0-  15.0] Beautiful off the beaten, half-temple.
+[  15.0-  20.3] Next, Hijiribashi, bridge from Suzu.
+[  20.3-  21.3] Continue walking through.
+[  21.3-  25.3] Jumbocho, the world's biggest book town.
+[  25.3-  28.3] Next up, Imperial Palace.
+[  28.3-  32.3] Wide expansive gardens that are free to enter.
+[  32.3-  35.3] Walking to our last stop, Tokyo Station.
+[  35.3-  37.3] Like and follow for more.

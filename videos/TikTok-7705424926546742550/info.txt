@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7705424926546742550
+uploader: thattravelguy_ (7187525638683952134)
+date: 2026-11-07
+duration_s: 15
+views: 13700  likes: 525  comments: 9
+frames: 8, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 8 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Nobody knows about this amazing cafe right next to Tokyo Station?! 😱 📍Cafe 1869 is a completely hidden oasis of peace and tranquility, with stunning views right next to Tokyo station. Located inside the Oazo mall, on the 3rd floor, this cafe is hidden inside a book store, making it pretty empty most of the time. With a good mix of food and drinks at reasonable prices, the main features are certainly the stunning views you can get on the train tracks below. Note however that the seats are limited to 60 minutes per order to allow other customers to enjoy the same views!

@@ -1,0 +1,20 @@
+language: en (100%)
+[   0.0-   4.1] Perhaps you too saw this viral light up in Tokyo on social media recently and wanted
+[   4.1-   8.0] to go see it for yourself, but you are not exactly sure where it is, don't worry, I
+[   8.0-   9.0] got you.
+[   9.0-  12.9] This spot is located in western Tokyo near Tachikawa Station inside Tokyo's biggest
+[  12.9-  15.0] public garden, Showa Kinen Park.
+[  15.0-  18.0] And the word biggest should not be underestimated here.
+[  18.0-  22.4] If you enter from the wrong entrance, just like me, you end up having to walk 40 minutes
+[  22.4-  24.5] to reach the actual light up spot.
+[  24.5-  28.0] So do not get off at Tachikawa Station like Google Maps suggests when you look
+[  28.0-  31.9] up Showa Kinen Park, because that will get you to the main entrance of the park, which
+[  31.9-  35.7] is also nice with lit up ginkgo trees, but not the one we are looking for.
+[  35.7-  40.3] Instead, get off one stop further at Nishitachikawa Station from where it's just 15 minutes
+[  40.3-  41.9] walking to reach this spot.
+[  41.9-  45.7] Once at the alley, you might not immediately see this kind of light up, that only happens
+[  45.7-  47.8] roughly once every 30 minutes.
+[  47.8-  50.8] And while you are there, you can also check out the Japanese Landscape Garden which
+[  50.8-  55.6] also has a light up event, although that won't cost an extra 1600 yen to get it.
+[  55.6-  59.7] Both light ups are taking place until November 30th, so if you are traveling to Tokyo during
+[  59.7-  61.7] that time, make sure to check them out.

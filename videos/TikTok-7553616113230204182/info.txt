@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7553616113230204182
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-09-24
+duration_s: 10
+views: 5060  likes: 138  comments: 3
+frames: 5, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 5 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Sometimes life isn’t as real as it looks like 👀

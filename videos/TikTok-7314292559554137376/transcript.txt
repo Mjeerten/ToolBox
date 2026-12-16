@@ -1,0 +1,97 @@
+language: en (100%)
+[   0.0-   3.8] Here are five things that I hate about living and traveling in Japan.
+[   3.8-   7.0] Japan is a really amazing country to travel and live in.
+[   7.0-  10.1] However, there are a couple of things that really grind my gear.
+[  10.1-  13.3] First up, we have the way that kind of prices are written in stores.
+[  13.3-  15.4] Maybe Americans might be more used to it,
+[  15.4-  18.9] but in Japan they write kind of the pre-text price first
+[  18.9-  22.5] and then in small letters underneath it, they write the after-text price,
+[  22.5-  24.5] which is the price that you are actually paying.
+[  24.5-  27.5] So from a standpoint of the shop,
+[  27.5-  29.6] it's really good because they can write a cheaper price,
+[  29.6-  30.6] attract more customers.
+[  30.6-  33.1] But for me, I don't really care what the pre-text price is.
+[  33.1-  35.1] Like, I have to pay the after-text price.
+[  35.1-  37.2] So that's something that is always really annoying
+[  37.2-  39.0] because I'm looking at something and thinking,
+[  39.0-  40.4] like, hey, this is a great deal.
+[  40.4-  43.0] And then I realize, oh, I have to pay 10% more.
+[  43.0-  44.7] At least they recently changed the law
+[  44.7-  47.8] that they actually have to write the after-text price on here as well,
+[  47.8-  50.3] which before sometimes it was just the pre-text price,
+[  50.3-  51.8] which was really confusing.
+[  51.8-  55.8] And again, in the US, you kind of make sense that you only write the pre-text price
+[  55.8-  58.4] because sales tax is different from state to state.
+[  58.4-  60.3] But in Japan, it's all the same sales tax.
+[  60.3-  63.9] So I don't understand why they don't just write the after-text price on there.
+[  63.9-  67.1] Anyways, I just really hate the way that they write the prices over here.
+[  67.1-  69.8] The second thing is that everybody travels at the same time.
+[  69.8-  73.4] So holiday periods in Japan are generally defined.
+[  73.4-  76.0] Pretty much you have Golden Week, you have the New Year holiday,
+[  76.0-  77.6] you have Bob-Womb during summer,
+[  77.6-  80.0] and you have a couple of odd holidays in between,
+[  80.0-  81.2] and of course the weekends.
+[  81.2-  82.3] And those are really the only times
+[  82.3-  83.9] where Japanese people will get time off
+[  83.9-  86.4] because there's no such thing as like personal time off
+[  86.4-  87.5] or something like that.
+[  87.5-  89.5] So a lot of people will travel at that time
+[  89.5-  91.3] waiting to do this super congested.
+[  91.3-  94.4] Instead, I think it would be a good thing to have it the way that you have it in Europe
+[  94.4-  97.3] where people can freely take their holidays whenever they want.
+[  97.3- 100.8] This would help with, I think, a lot of the issues with over-tourism
+[ 100.8- 102.9] where people are just traveling at the same time.
+[ 102.9- 104.8] One thing that no one really prepares for you
+[ 104.8- 106.4] if you're living in Japan in winter
+[ 106.4- 109.5] is the coldness that you have inside Japanese homes.
+[ 109.5- 113.0] Japanese homes are very poorly insulated, if at all,
+[ 113.0- 115.9] which means that all of the coldness from outside will get inside,
+[ 115.9- 118.5] and the only way to warm up is either to use your air conditioning,
+[ 118.5- 119.5] which is really cold,
+[ 119.5- 121.4] or slip under one of these kotatsu's,
+[ 121.4- 125.1] which again, you will only be warm at this one specific place.
+[ 125.1- 128.1] So Japanese homes in winter are really, really cold.
+[ 128.1- 133.0] In Japan, companies oftentimes don't really seem to understand supply and demand.
+[ 133.0- 136.0] So a lot of times they will have to introduce a lottery system
+[ 136.0- 139.0] because there is a lot more demand that they can supply with.
+[ 139.0- 141.2] Now, I understand if it's something that is limited,
+[ 141.2- 143.2] like maybe concert tickets or something,
+[ 143.2- 146.9] but it's oftentimes just goods that can be produced en masse,
+[ 146.9- 148.3] but they still don't do it.
+[ 148.3- 150.2] A good example would be the Kubokudo,
+[ 150.2- 154.2] which are kind of these lucky bags that they sell at the beginning of the new year,
+[ 154.2- 157.7] which contain certain goods or items from a particular brand,
+[ 157.7- 159.4] like McDonald's or Starbucks.
+[ 159.4- 160.6] And they have these every year,
+[ 160.6- 162.5] and every year there is such a massive demand
+[ 162.5- 164.6] that they have to introduce a lottery system.
+[ 164.6- 167.3] And I don't understand why they can just make more of the products
+[ 167.3- 168.9] so that everybody can get them.
+[ 168.9- 171.4] Instead, there is always kind of this huge demand.
+[ 171.4- 175.3] I just don't understand how these massive corporations cannot keep up with the demand
+[ 175.3- 177.5] and instead kind of keep the supply low,
+[ 177.5- 180.6] where you will have to be lucky to be able to buy something.
+[ 180.6- 183.9] Now, again, maybe I'm a little bit blessed coming from the EU on this,
+[ 183.9- 189.0] but the amount of data that Japanese companies ask for even minor things is insane.
+[ 189.0- 190.7] Like, I want to buy a bus ticket online.
+[ 190.7- 191.9] Why do you need my address?
+[ 191.9- 193.1] Why do you need my passport number?
+[ 193.1- 194.1] Why do you need my email?
+[ 194.1- 195.3] Why do you need my phone number?
+[ 195.3- 199.3] Why do I always have to give you so much data to do minor things?
+[ 199.3- 201.5] It's something that is unthinkable in Europe
+[ 201.5- 205.2] and it just drives me insane that I have to fill out massive forms
+[ 205.2- 207.7] every time for just the simplest of things
+[ 207.7- 211.0] and I have to give some random company so much data
+[ 211.0- 212.7] just to sign up for a simple service.
+[ 212.7- 215.4] So yeah, those were the things that after living in Japan,
+[ 215.4- 216.8] you really start noticing.
+[ 216.8- 220.7] It's nothing major like a lot of people talk about discrimination and racism.
+[ 220.7- 222.0] It's nothing like that,
+[ 222.0- 225.2] but it's just kind of these minor things that really grind my gear.
+[ 225.2- 227.6] And don't worry, I will make a video soon
+[ 227.6- 229.7] where I will talk about five things that I really love
+[ 229.7- 231.7] that you only start noticing after living here.
+[ 231.7- 234.7] And if there's anything that you particularly hate about living in Japan
+[ 234.7- 236.9] or after traveling here, let me know in the comments.
+[ 236.9- 240.9] And as always, if you like the content, feel free to like, follow and I'll see you soon.

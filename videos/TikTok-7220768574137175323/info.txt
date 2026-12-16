@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7220768574137175323
+uploader: thattravelguy_ (7187525638683952134)
+date: 2023-04-11
+duration_s: 104
+views: 20600  likes: 553  comments: 64
+frames: 52, one every 2 s (frames/0001.jpg = second 0); sheets: 5 (12 frames each; 52 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Is a Japan Rail Pass worth it or even necessary? A question I have been getting asked a lot lately from first time Japan travelers, so I wanted to clarify a few things. #traveltipsandhacks #japanhacks #japantravel #japanrailpass

@@ -1,0 +1,9 @@
+language: en (90%)
+[   0.0-   2.6] Free things to do in Tokyo.
+[   2.6-   5.8] Explore the Harajuku of Grandma's.
+[   5.8-   8.4] Located on the Yamano Loop Life,
+[   8.4-  11.2] is one of Tokyo's OG shopping districts,
+[  11.2-  13.9] tons of old school Japanese stores.
+[  13.9-  15.8] Local shrine included.
+[  15.8-  18.2] Explore and time slip into Tokyo
+[  18.2-  21.2] 60 years ago, Sagamo, Tokyo.

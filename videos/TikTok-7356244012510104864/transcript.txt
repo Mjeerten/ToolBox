@@ -1,0 +1,7 @@
+language: en (86%)
+[   0.1-   4.9] My favorite place to shop in Tokyo, a kitchen lover's paradise.
+[   4.9-  10.9] Just 10 minutes walking from Asakusa, named after the famous cafe in Japan.
+[  10.9-  14.7] Tons of high quality plates, knives, etc. for sale.
+[  14.7-  20.5] Got myself a new baby. Only 10,000 yen.
+[  20.5-  24.1] I could spend a whole day just exploring here.
+[  24.1-  26.9] Kababashi Dori. Like and follow for more.

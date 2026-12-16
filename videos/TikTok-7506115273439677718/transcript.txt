@@ -1,0 +1,4 @@
+language: en (99%)
+[   0.0-   6.8] Did you know that if you exit Yurakucho station, walk 30 meters up the staircase and exit into the free rooftop garden,
+[   6.8-  11.1] you can get amazing views out on the bullet train passing through central Tokyo.
+[  11.1-  13.1] Follow for more spots like this.

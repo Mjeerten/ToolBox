@@ -1,0 +1,11 @@
+language: en (99%)
+[   0.0-   5.1] Should you visit Jimbotro the new coolest neighborhood in the world as rated by Timeout Magazine?
+[   5.1-  10.5] Yes and also no. Yes because Jimbotro is a nice area of Tokyo filled with old school charm,
+[  10.5-  15.2] bookstores spilling out on the street and cafes and that for hundreds of years. It is quite fun
+[  15.2-  19.7] to walk around and explore in this area and that's why I also have been recommending it for
+[  19.7-  25.0] years. But also no because while it is a really nice area it is nowhere near being the coolest
+[  25.0-  29.0] in the world yet alone in central Tokyo even. So if you only have a limited amount of time
+[  29.0-  34.1] in Japan or Tokyo going out of your way to visit Jimbotro it's not really that worth it.
+[  34.1-  38.2] But if you have a couple of hours to spend and not sure where to go Jimbotro might be a good
+[  38.2-  42.6] addition just kind of manage your expectations because it is not really that cool. So I hope
+[  42.6-  44.6] that answers the question of

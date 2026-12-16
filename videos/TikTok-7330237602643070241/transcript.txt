@@ -1,0 +1,5 @@
+language: en (85%)
+[   0.0-   6.0] Free things to do in Tokyo, located near Shinbashi station in Ginza.
+[   6.0-  17.3] Museum displaying Japanese advertising history from the first in the 19th century to modern day.
+[  17.3-  25.3] Create your own Yukioid as you explore my finished card.
+[  25.3-  28.3] Tokyo at Museum. Like and follow for more.

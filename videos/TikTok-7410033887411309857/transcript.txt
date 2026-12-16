@@ -1,0 +1,27 @@
+language: en (100%)
+[   0.0-   4.0] Here is a ranking of all of the 7 ways you can get around Tokyo from best to worst.
+[   4.0-   7.2] Number one is walking, it's free, you can see a lot of interesting things in the city
+[   7.2-   9.2] and Tokyo is just very walkable.
+[   9.2-  12.6] At number two we have trains with the Yamanote loop line but also other things like Oda
+[  12.6-  13.7] Kyu or Sable.
+[  13.7-  16.4] Trains are very convenient and easy way to get around the city.
+[  16.4-  20.4] Subways function almost the same way as trains, they are just underground and the train
+[  20.4-  24.4] stations are well connected between subway so you can kind of use them interchangeably
+[  24.4-  25.4] really.
+[  25.4-  28.1] The bicycle is a nice way to get around Tokyo, there are biking paths around
+[  28.1-  32.4] a lot of parts of the city but otherwise it's okay to drive on the pedestrian way, just make
+[  32.4-  33.7] sure to not hit anybody.
+[  33.7-  37.8] I think there are only around three short tram lines around Tokyo, all of them are really
+[  37.8-  42.6] nice but unlike trains you don't really pay by distance, instead it's kind of like a flat
+[  42.6-  44.6] fee that you pay when you get off and on.
+[  44.6-  49.0] I'm just generally not a big fan of buses but buses in Tokyo are pretty reliable and
+[  49.0-  53.0] they get you to those places especially in the western and eastern parts of the city
+[  53.0-  56.2] where trains or trams or subways just do not read.
+[  56.2-  61.3] To get on a bus you usually have to tap your card on like a reader, like right at the entrance
+[  61.3-  65.7] or you can also pull out like a paper ticket and then once you get off you pay kind of
+[  65.7-  68.4] the appropriate amount for the distance that you rode.
+[  68.4-  72.8] And for my least favorite we have taxis, they are really expensive, yeah pretty much
+[  72.8-  75.8] that's the only reason, they are just really expensive but if you want to use
+[  75.8-  80.0] them you can kind of think by now, call them through an Uber as well.
+[  80.0-  82.9] But anyways taxis are really expensive, I'd only use if you really have no other
+[  82.9-  85.6] option or if it's like really late and trains stop running.

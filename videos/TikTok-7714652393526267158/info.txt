@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7714652393526267158
+uploader: thattravelguy_ (7187525638683952134)
+date: 2026-12-02
+duration_s: 19
+views: 1944  likes: 52  comments: 2
+frames: 10, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 10 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Not what I expected to find in Shibuya today tbh 💀

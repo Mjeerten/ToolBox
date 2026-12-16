@@ -1,0 +1,9 @@
+language: en (97%)
+[   0.0-  10.5] My favorite walks in Tokyo, starting at Ueno Park, and of course Ueno Zoo.
+[  10.5-  15.5] Yenizen area is the best place to see old Tokyo.
+[  15.5-  22.3] Yanaka cemetery, famous Sakura spot.
+[  22.3-  27.3] We have small goldfish inside, please have a look.
+[  27.3-  32.3] Small alleys with old buildings make Yenizen so photogenic.
+[  32.3-  35.3] The most famous street, Yanaka Ginza.
+[  35.3-  38.3] Small mom and pop shops from old times.
+[  38.3-  42.3] Try this walk if you want to find traditional Tokyo.

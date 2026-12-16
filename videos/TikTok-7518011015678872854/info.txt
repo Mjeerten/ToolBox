@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7518011015678872854
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-06-20
+duration_s: 30
+views: 332800  likes: 16400  comments: 114
+frames: 15, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 15 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Would you travel all the way to Japan just to try a burger? No? Well maybe you should 👀 📍JB’s Tokyo is located close to Yoyogi station on the Yamanote line and offers classic smash burgers for a very affordable price. Starting at just 500 yen, they offer multiple options and toppings as well as milkshakes and hot dogs. If you’re craving a good smash burger while you’re in Tokyo, definitely give this spot a try! 🍔🇯🇵

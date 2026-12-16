@@ -1,0 +1,4 @@
+language: en (84%)
+[   0.0-   3.7] Places in Japan foreigners don't know about.
+[   3.7-   9.8] Three hours away from Tokyo via train, world-famous empty Fuji and green tea view.
+[   9.8-  14.4] That's time to visit Great to See Snowcap.

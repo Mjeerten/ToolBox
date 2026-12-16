@@ -1,0 +1,8 @@
+language: en (96%)
+[   0.0-   6.0] Tokyo Summer is right in the heart of the city. Open until September 22nd.
+[   6.0-  11.0] Three blocks blocked off for traffic with areas to chill.
+[  11.0-  14.0] Flenty to explore and play.
+[  14.0-  18.9] Run-V Collaboration.
+[  18.9-  23.9] Chill-out area with food and coffee trucks. Perfect napping spot.
+[  23.9-  28.3] Solar-powered phone chargers available.
+[  28.3-  31.3] Murunuchi Street Park

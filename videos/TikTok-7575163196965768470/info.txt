@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7575163196965768470
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-11-21
+duration_s: 61
+views: 62800  likes: 3323  comments: 14
+frames: 31, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 31 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Here’s how to see one of the most hyped spots on social media in Tokyo right now! 👀🇯🇵

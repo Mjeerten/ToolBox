@@ -1,0 +1,7 @@
+language: en (100%)
+[   0.0-   4.2] Did you know that if you exit Tokyo station, walk for 5 minutes, enter this building and
+[   4.2-   8.3] take the escalator to the third floor, you can find this hidden cafe inside a bookstore
+[   8.3-  12.4] with the perfect view out on the train tracks below, the perfect place to chill with scenery
+[  12.4-  13.4] when exploring Tokyo.
+[  13.4-  14.9] If you didn't, now you do.
+[  14.9-  15.9] Like and follow for more.

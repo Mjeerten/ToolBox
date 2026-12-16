@@ -1,0 +1,7 @@
+language: en (92%)
+[   0.0-   6.0] The biggest Muji in the world is in Tokyo, seven floors with even a hotel.
+[   7.0-  15.0] First floor with fresh food and Muji classes, DIY tea blending stations, iconic Muji clothing over to floors.
+[  16.0-  19.0] Third floor with everything for the household.
+[  20.0-  27.0] Fifth floor has furnishing lamps, table even etc.
+[  28.0-  32.0] Changing exhibitions on the top floor, including a cafe and Muji hotel.
+[  33.0-  35.0] Muji Ginza flagship store.
