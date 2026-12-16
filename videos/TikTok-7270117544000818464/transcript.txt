@@ -1,0 +1,10 @@
+language: en (82%)
+[   0.1-   2.1] Three things to do in Tokyo.
+[   3.1-   6.1] Naseb Shrine Park in the heart of Tokyo.
+[   6.1-   9.1] Plenty of greenery all year round.
+[   9.1-  11.1] Famous stick barrels.
+[  13.1-  15.1] The name of the park.
+[  15.1-  20.3] Shrine in the heart of the park.
+[  20.3-  24.8] Whatever this means.
+[  24.8-  25.8] Same words.
+[  25.8-  27.8] Meiji Jingu Harayuku.

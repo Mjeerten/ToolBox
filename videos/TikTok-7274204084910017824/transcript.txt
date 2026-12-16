@@ -1,0 +1,9 @@
+language: en (98%)
+[   0.0-   5.0] The best place to study to chill in Tokyo, in the heart of Shibuya,
+[   6.0-   8.0] go up to the 11th floor.
+[  11.0-  16.0] The views are absolutely worth it, and you get great drinks and snacks.
+[  17.0-  20.0] Cup noodles, soups, bread, etc. Even ice cream.
+[  21.0-  23.0] I could spend all day here just looking at it.
+[  24.0-  25.0] Fast internet of course.
+[  26.0-  28.0] Miyazaki lemon soda.
+[  28.0-  31.0] New launch to Tokyo, Shibuya

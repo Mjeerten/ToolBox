@@ -1,0 +1,4 @@
+language: en (94%)
+[   0.0-   3.0] Free things to do in Tokyo. Part 2.
+[   3.0-  12.4] Gale restaurant and a free observatory.
+[  13.4-  16.4] Also open late at night for night views.

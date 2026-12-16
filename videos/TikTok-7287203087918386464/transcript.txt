@@ -1,0 +1,5 @@
+language: en (88%)
+[   0.0-   5.0] 3 things to do in Tokyo 10 minutes north of Ueno
+[   6.0-  11.0] Take the elevator to the 17th floor A train lover's paradise
+[  13.0-  18.8] Views out on northern Tokyo-ya Downtown Tokyo
+[  20.8-  23.8] Hokutopia Junior Oji Station

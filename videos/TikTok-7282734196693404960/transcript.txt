@@ -1,0 +1,13 @@
+language: en (96%)
+[   0.0-   2.0] Free things to do in Tokyo.
+[   2.0-   3.0] Part 8
+[   4.0-   7.0] Reachable via tram or train in West Tokyo.
+[   7.0-  10.0] 15 minutes walk through a static neighborhood.
+[  11.0-  13.0] Your boy's sweating.
+[  14.0-  15.0] Almost there.
+[  16.0-  19.0] Beautiful temple grounds home to
+[  19.0-  22.0] hundreds of maniki-niko-bakinen cats.
+[  22.0-  25.0] This is actually said to be the birthplace of them.
+[  25.0-  27.0] Very nice calm place to explore
+[  27.0-  29.0] for approximately one hour.
+[  29.0-  31.0] Go to Kuji Temple.

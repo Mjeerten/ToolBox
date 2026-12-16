@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7454932798537829654
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-01-01
+duration_s: 39
+views: 384500  likes: 12600  comments: 123
+frames: 20, one every 2 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 20 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Add this day trip from Osaka to your Japan bucket list! 🇯🇵🙏 #japan #daytrip #osaka

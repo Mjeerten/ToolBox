@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7514645516844846358
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-06-11
+duration_s: 89
+views: 27200  likes: 1225  comments: 12
+frames: 45, one every 2 s (frames/0001.jpg = second 0); sheets: 4 (12 frames each; 44 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+This place in Japan is incredible and so close to Osaka; a must see!

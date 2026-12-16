@@ -1,0 +1,7 @@
+language: en (85%)
+[   0.0-   2.4] Free things to do in Tokyo.
+[   3.6-   5.6] Free views of Shibuya Crossing.
+[   5.6-   8.6] Enter and go up to the 11th floor.
+[   8.6-  11.6] Panorama over Shinyuku and Shibuya.
+[  11.6-  14.4] Watch the famous Shibuya scramble.
+[  14.4-  16.4] Shibuya Hickory.

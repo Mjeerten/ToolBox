@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thattravelguy_/video/7540274244626795798
+uploader: thattravelguy_ (7187525638683952134)
+date: 2025-08-19
+duration_s: 60
+views: 61300  likes: 3697  comments: 40
+frames: 30, one every 2 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 30 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Did you recognize this place from somewhere? 👀 A must see if you are in Asakusa!

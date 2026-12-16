@@ -1,0 +1,10 @@
+language: en (100%)
+[   0.0-   4.9] Kobe is an amazing day trip from Osaka or Kyoto and should be absolutely on your bucket list.
+[   4.9-   9.4] Here's what to do there. First up visit Kobe Chinatown for some delicious Chinese street food
+[   9.4-  13.8] and beautiful atmosphere. Within walking distance from there you can then explore the harbor area
+[  13.8-  18.8] with wide open spaces and views out on the ocean. Makes for a great spot to just chill out and soak
+[  18.8-  23.2] in the sun. From there you can take the city bus to Tutano, Ijin, Kangai in the northern part
+[  23.2-  27.7] of the city. The vibes here speak of Kobe's past as an international harbor city with many
+[  27.7-  32.6] european buildings including an austria house as well as great city views. Finally take a walk to
+[  32.6-  37.7] the harps garden ropeway that takes you up to the hills of the city to soak in the sunset and finish
+[  37.7-  39.1] an amazing day in Kobe.

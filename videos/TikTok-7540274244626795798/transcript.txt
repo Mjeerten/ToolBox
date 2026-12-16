@@ -1,0 +1,14 @@
+language: en (100%)
+[   0.0-   5.4] If you ever find yourself around Asakusa's famous Sensoji shrine and you get sick of the thousands
+[   5.4-  10.2] of people all around you, I have a special spot for you that almost no one knows about.
+[  10.2-  15.2] Just 3 minutes walking away from the famous Sensoji shrine, you can find this mysterious
+[  15.2-  19.8] underground entrance and, if you are brave enough to venture down, discover a hidden part
+[  19.8-  24.9] of Tokyo's history. This underground shopping mall takes you back to Japan of the last century
+[  24.9-  29.7] with its Showa era vibes and atmosphere. Many shops are unfortunately closed down,
+[  29.7-  35.2] but some unique spots like bars, fortune tellers and barbers are still roughing it out down here
+[  35.2-  40.5] among all the dirt and water leaking. And if you have been feeling a strangely familiar feeling
+[  40.5-  44.6] while watching this, like you have seen this before somewhere, perhaps it is because this
+[  44.6-  49.8] arcade was featured in the 2023 movie Perfect Days, as the place where the main character
+[  49.8-  53.8] had drinks and yakisoba. Unfortunately that place was closed on that day but it was
+[  53.8-  58.2] still really fun exploring down here. So yeah, make sure to not miss this if you are in
+[  58.2-  60.2] Tokyo the next time and...

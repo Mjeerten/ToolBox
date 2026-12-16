@@ -1,0 +1,6 @@
+language: en (84%)
+[   0.0-   2.2] Free things to do in Tokyo.
+[   3.7-   6.5] Free rooftop garden in the heart of Shenyuku,
+[   6.5-   9.6] located on the 6th floor of the New Woman Mall.
+[   9.6-  12.9] Plenty of open space to chill out with great views.
+[  14.1-  16.8] New Woman Garden, Shenyuku Station.

@@ -1,0 +1,11 @@
+language: en (90%)
+[   0.0-   2.0] Three things to do in Tokyo.
+[   2.0-   3.0] Part 3
+[   4.0-   7.0] Free observatory near Shinbashi, Ginza
+[   7.0-  10.0] Follow the signs to the 46th floor elevator
+[  10.0-  12.0] Those Tokyo Views
+[  16.0-  18.0] Hamelikyu Gardens
+[  18.0-  20.0] Odebe and Rainbow Bridge
+[  20.0-  22.0] Places landing at Haneda
+[  23.0-  26.0] Open until 11pm for night views
+[  26.0-  28.0] Karate Shioda

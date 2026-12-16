@@ -1,0 +1,7 @@
+language: en (92%)
+[   0.1-   5.1] Free things to do in Tokyo, visit the anime shrine near Akihabara.
+[   5.1-   8.1] Just a short 15 minute walk from Akihabara,
+[   8.1-  12.1] beautiful temple grounds with tons of anime wishing class.
+[  12.1-  15.1] Amazing souvenir shop with local goods.
+[  16.1-  18.1] Would you like to visit?
+[  18.1-  21.1] Hand in Mujin shrine.

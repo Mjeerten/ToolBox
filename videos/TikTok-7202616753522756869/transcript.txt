@@ -1,0 +1,9 @@
+language: en (98%)
+[   0.0-   3.0] I want to get a good picture of Tokyo Station.
+[   3.0-   8.0] There are so many people though, but I have an idea.
+[   8.0-  10.0] Let's go over there.
+[  10.0-  14.0] Kit Mall, former post office turn into Midscale Mall.
+[  14.0-  18.0] Take the elevator to the sixth floor.
+[  18.0-  20.0] Free observation deck.
+[  20.0-  24.9] Perfect photo spot.
+[  24.9-  26.9] Train watching included.
