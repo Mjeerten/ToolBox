@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@tradingelder/video/7704418004762758430?_r=1&_t=ZG-9CJVs1MoP8T
+uploader: tradingelder (7279156135429375022)
+date: 2026-11-04
+duration_s: 56
+views: 33900  likes: 2865  comments: 23
+frames: 57, one every 1 s (frames/0001.jpg = second 0); sheets: 5 (12 frames each; 55 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+The truth
