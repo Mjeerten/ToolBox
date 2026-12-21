@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@trading.calls/video/7716951244379540758
+uploader: trading.calls (7674718397712434198)
+date: 2026-12-08
+duration_s: 26
+views: 301400  likes: 15500  comments: 93
+frames: 26, one every 1 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 15 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Sleep, earn and repeat.  #fyp #viral #daytrading #motivation #business

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@trading.calls/video/7708174696344276246
+uploader: trading.calls (7674718397712434198)
+date: 2026-11-14
+duration_s: 31
+views: 7352  likes: 165  comments: 20
+frames: 31, one every 1 s (frames/0001.jpg = second 0); sheets: 2 (12 frames each; 20 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Very easy guys. #millionairemindset #business #daytrading #fyp #solana

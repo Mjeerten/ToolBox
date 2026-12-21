@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@trading.calls/video/7707995888555232534
+uploader: trading.calls (7674718397712434198)
+date: 2026-11-14
+duration_s: 10
+views: 4729  likes: 46  comments: 0
+frames: 10, one every 1 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 3 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+TikTok video #7707995888555232534

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@trading.calls/video/7708727463685197078
+uploader: trading.calls (7674718397712434198)
+date: 2026-11-16
+duration_s: 11
+views: 7494  likes: 85  comments: 16
+frames: 12, one every 1 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 12 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+#money #insider #money  #trading #xyzbca
