@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@bankarma/video/7721873802493234463?_r=1&_t=ZG-9CRN6XTV9Pz
+uploader: bankarma (7023919274587046918)
+date: 2026-12-21
+duration_s: 38
+views: 63100  likes: 3752  comments: 41
+frames: 39, one every 1 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 32 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+I used reference from tt videos it might look similar but it is a really cool visual. no long prompt needed #fyp #karmacw #claude #ai #tradingbot
