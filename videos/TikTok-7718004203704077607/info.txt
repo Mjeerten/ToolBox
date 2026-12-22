@@ -1,9 +1,9 @@
-url: https://www.tiktok.com/@routeo.jp/video/7718004203704077607
+url: https://www.tiktok.com/@routeo.jp/photo/7718004203704077607
 uploader: routeo.jp (7646370530895283222)
 date: 2026-12-11
-duration_s: 10
-views: 148500  likes: 6536  comments: 53
-frames: 0, one every 2 s (frames/0001.jpg = second 0); sheets: 0 (12 frames each; 0 frames where the picture changes, at least one every 4 s; all frames in frames/)
+type: slideshow (photo post)
+views: 148619  likes: 6539  comments: 53
+slides: 9 of 9 (frames/NNNN.jpg = slide N, full size; all on the sheets; ocr.txt has each slide's text)
 
 title/caption:
 🇯🇵 Japan attractions: Must-do, maybe or skip? 🟢 Shibuya Sky 🟡 Pokémon Café 🟡 Arashiyama Bamboo Forest 🟢 Universal Studios Japan 🔴 Tokyo Skytree 🔴 Osaka Castle Interior 🟢 teamLab Borderless 🟡 Tokyo Disneyland Which attraction would you rate differently? 📌 Save this before planning your Japan trip! #travel #japantrip #japan #tokyo #japantravel

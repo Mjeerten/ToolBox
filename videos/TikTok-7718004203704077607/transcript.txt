@@ -1,2 +1,2 @@
-language: en (46%)
-[   0.9-   7.5] I want to go
+language: en (54%)
+(no speech found: music only? read the frames / ocr.txt)

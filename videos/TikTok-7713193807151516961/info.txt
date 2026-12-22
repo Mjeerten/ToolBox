@@ -1,9 +1,9 @@
-url: https://www.tiktok.com/@ineed_tobe.famous67/video/7713193807151516961
+url: https://www.tiktok.com/@ineed_tobe.famous67/photo/7713193807151516961
 uploader: ineed_tobe.famous67 (7433437517838517281)
 date: 2026-11-28
-duration_s: 48
-views: 786800  likes: 163100  comments: 147
-frames: 0, one every 2 s (frames/0001.jpg = second 0); sheets: 0 (12 frames each; 0 frames where the picture changes, at least one every 4 s; all frames in frames/)
+type: slideshow (photo post)
+views: 787278  likes: 163218  comments: 147
+slides: 9 of 9 (frames/NNNN.jpg = slide N, full size; all on the sheets; ocr.txt has each slide's text)
 
 title/caption:
 Places worth visiting in Japan🇯🇵💴🍜🍣🏯 #fyp #aroundtheworld #travel #japan #kyoto
