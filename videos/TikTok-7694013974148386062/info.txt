@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@countingcountries/video/7694013974148386062
+uploader: countingcountries (6719810474579608581)
+date: 2026-10-07
+duration_s: 86
+views: 160800  likes: 18400  comments: 63
+frames: 43, one every 2 s (frames/0001.jpg = second 0); sheets: 4 (12 frames each; 43 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Coolest temple in Japan? 📍Katsuoji Temple, Osaka #japan #osaka #traveljapan

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@pimnapapach/video/7701541873000729876
+uploader: pimnapapach (7581129773028901909)
+date: 2026-10-28
+duration_s: 17
+views: 1700000  likes: 70900  comments: 265
+frames: 9, one every 2 s (frames/0001.jpg = second 0); sheets: 1 (12 frames each; 9 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+Thickest 24hrs Sous vide pork cutlet with 5 types of Salt. Absolutely amazing experience in Dotonbori 🌟#osakafood #dotonboristreet #tonkatsu
