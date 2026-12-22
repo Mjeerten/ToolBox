@@ -1,0 +1,25 @@
+language: en (100%)
+[   0.0-   2.4] Landing in Osaka, flying out of Tokyo?
+[   2.4-   4.7] Someone asked me for a 12-day plan.
+[   4.7-   5.7] Here it is.
+[   5.7-   7.8] Days one to three, Osaka.
+[   7.8-  11.5] Dotonbori, Osaka Castle, and a Nara day trip for the deer.
+[  11.5-  12.9] Day four, Kyoto.
+[  12.9-  14.6] About 30 minutes by train.
+[  14.6-  16.3] Drop your suitcase at Kyoto Station
+[  16.3-  18.5] and some hotels get it the same day.
+[  18.5-  20.2] Kiyomizuwa and Gion.
+[  20.2-  24.2] Day five, Hoshimi Inari early than Macha in Uji.
+[  24.2-  27.0] Day six, Arashiyama and the Golden Pavilion.
+[  27.0-  28.6] Day seven, The Trick.
+[  28.6-  32.3] Send your big bag ahead to your Tokyo hotel.
+[  32.3-  34.3] Take an overnight bag to Hakone.
+[  34.3-  36.7] On the bullet train, book seat E.
+[  36.7-  38.9] On a clear day, that's the Mount Fuji side.
+[  38.9-  42.7] Sleep in a Ryokan, then ride the romance car to Shinjuku.
+[  42.7-  47.0] Tokyo, Asakusa, the Imperial Palace East Gardens, Shibuya,
+[  47.0-  48.9] and a day trip to Kamakura.
+[  48.9-  50.4] Day 12, fly home.
+[  50.4-  51.5] Screenshot this.
+[  51.5-  52.4] What would you change?
+[  52.4-  55.4] Comment below and follow for the next route.
