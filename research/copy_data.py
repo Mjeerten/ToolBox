@@ -20,8 +20,8 @@ def get(u):
             r = requests.get(u, headers=UA, timeout=120)
             if r.status_code == 200:
                 return r.content
-            print(r.status_code, u, flush=True)
-            if r.status_code == 404:
+            print(r.status_code, u, 'contact set' if os.environ.get('SEC_UA') else 'no contact set', flush=True)
+            if r.status_code in (403, 404):
                 return None
         except requests.RequestException as e:
             print(type(e).__name__, u, flush=True)
@@ -84,7 +84,8 @@ def cot():
                 open(f"{out}/cot_{k}_{y}.zip", "wb").write(b)
 
 
-for fn in (cot, insiders, activists):
+PARTS = sys.argv[2].split(',') if len(sys.argv) > 2 else ['cot', 'insiders', 'activists']
+for fn in [f for f in (cot, insiders, activists) if f.__name__ in PARTS]:
     try:
         fn()
     except Exception as e:  # noqa

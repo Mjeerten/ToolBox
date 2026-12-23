@@ -2,6 +2,9 @@ name: copy-trading public data
 # research/copy_data.py: SEC insider buys, 13D filings, CFTC positions -> branch copy-data
 on:
   workflow_dispatch:
+    inputs:
+      parts: {description: 'cot,insiders,activists', default: 'cot,insiders,activists'}
+      branch: {description: 'result branch', default: 'copy-data'}
 permissions:
   contents: write
 jobs:
@@ -10,10 +13,13 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q requests && mkdir -p out && python3 -m research.copy_data out
+      - run: pip install -q requests && mkdir -p out && python3 -m research.copy_data out "$PARTS"
         env:
+          PARTS: ${{ inputs.parts }}
           SEC_UA: ${{ secrets.SEC_UA }}
       - name: keep the files on branch copy-data
+        env:
+          B: ${{ inputs.branch }}
         run: |
-          ls -la out; cd out && git init -q -b copy-data && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm data
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" copy-data
+          ls -la out; cd out && git init -q -b "$B" && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm data
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$B"
