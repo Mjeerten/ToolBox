@@ -1,0 +1,19 @@
+name: copy-trading public data
+# research/copy_data.py: SEC insider buys, 13D filings, CFTC positions -> branch copy-data
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && mkdir -p out && python3 -m research.copy_data out
+        env:
+          SEC_UA: ${{ secrets.SEC_UA }}
+      - name: keep the files on branch copy-data
+        run: |
+          ls -la out; cd out && git init -q -b copy-data && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm data
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" copy-data
