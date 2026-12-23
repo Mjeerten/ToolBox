@@ -1,0 +1,19 @@
+name: hyperliquid copy test
+# research/hyper_copy.py: public Hyperliquid accounts + copy vaults -> branch hyper-data (compressed json)
+on:
+  workflow_dispatch:
+    inputs:
+      minutes: {description: "minutes of account downloads", default: "25"}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p out && python3 -m research.hyper_copy out ${{ inputs.minutes }}
+      - name: keep the files on branch hyper-data
+        run: |
+          cd out && git init -q -b hyper-data && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm data
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" hyper-data
