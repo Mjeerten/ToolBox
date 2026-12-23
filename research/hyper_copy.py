@@ -10,6 +10,7 @@ import time
 import urllib.request
 
 OUT, MIN = sys.argv[1], float(sys.argv[2]) if len(sys.argv) > 2 else 20
+MINVOL = float(sys.argv[3]) if len(sys.argv) > 3 else 1e6
 
 
 def req(url, body=None, tries=5):
@@ -31,8 +32,8 @@ def main():
     va = req("https://stats-data.hyperliquid.xyz/Mainnet/vaults")
     print("vaults", len(va or []), json.dumps((va or [None])[0])[:700])
     vol = lambda r: float(dict(r["windowPerformances"])["allTime"]["vlm"])
-    pool = [r for r in rows if vol(r) >= 1e6]
-    print("pool with >= $1M volume", len(pool))
+    pool = [r for r in rows if vol(r) >= MINVOL]
+    print("pool", MINVOL, len(pool))
     random.Random(1).shuffle(pool)
     with gzip.open(OUT + "/leaderboard.json.gz", "wt") as f:
         json.dump([[r["ethAddress"], r["accountValue"], r["windowPerformances"]] for r in rows], f)
@@ -46,7 +47,7 @@ def main():
         p = req("https://api.hyperliquid.xyz/info", {"type": "portfolio", "user": a}, 3)
         if p:
             d = dict(p)
-            got[a] = {k: d[k] for k in ("month", "allTime", "perpAllTime") if k in d}
+            got[a] = {k: d[k] for k in ("allTime", "perpAllTime") if k in d}
         if len(got) == 1:
             print(json.dumps(p)[:900])
         time.sleep(1.05)                       # within the API's published limit (1,200 weight a minute, 20 a call)
