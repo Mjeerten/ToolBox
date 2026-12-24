@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@thatonequant/video/7722025792066063630
+uploader: thatonequant (7256705439252251690)
+date: 2026-12-22
+duration_s: 93
+views: 156100  likes: 8674  comments: 749
+frames: 94, one every 1 s (frames/0001.jpg = second 0); sheets: 3 (12 frames each; 36 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+How I Properly Backtest #trading #daytrading #algotrading #futures #options

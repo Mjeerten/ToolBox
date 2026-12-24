@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@jasonjets/video/7721780262597627149
+uploader: jasonjets (6987399019916706822)
+date: 2026-12-21
+duration_s: 81
+views: 10100  likes: 450  comments: 20
+frames: 81, one every 1 s (frames/0001.jpg = second 0); sheets: 7 (12 frames each; 79 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+1st passing algo in a while 📈 #quant #daytrader #tradingeducation #fyp #explore

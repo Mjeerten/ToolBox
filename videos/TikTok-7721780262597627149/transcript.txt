@@ -1,0 +1,17 @@
+language: en (100%)
+[   0.0-   5.0] All right, I just created this algorithm. I've been tweaking it and it just passed my
+[   5.0-  12.1] tradeability test for the first time. Sharp ratio went up to 0.93 and max drawdown is basically
+[  12.1-  16.0] a third of what it was before. So now I'm going to use the trade training stack to test it
+[  16.0-  20.6] against prop challenge rules to see if on real data it would pass a prop challenge.
+[  20.6-  27.4] This challenge has to make $8,000 to pass and the max loss is $3,000. It's looking pretty
+[  27.5-  32.2] promising. After 30 days it's up. It's about halfway through the challenge right now.
+[  32.2-  38.6] And you can see that the loss, this gauge isn't really going up. If one of these gauges hit the max
+[  38.6-  43.8] then I lose the challenge. I went a while without taking any trades. Now we're on day 73. It's
+[  43.8-  49.4] getting pretty close. It looks like it's about to pass and the challenge did pass. This is the
+[  49.4-  54.6] first time I created an algorithm and a while that seems to be able to pass a prop challenge.
+[  54.6-  58.5] I'm going to tell it to review my trades and see what it says about that challenge that just passed.
+[  59.7-  64.4] 36 trades total to pass that challenge. It's saying the good things about it is that my losers are
+[  64.4-  71.0] mostly small but it's describing that my most costly habit is basically entering trades when
+[  71.0-  75.0] the market is choppy and that I should probably stop doing that. I'm documenting a journey on
+[  75.0-  78.9] my YouTube starting to quant fund from absolute scratch and I think I'm going to start forward
+[  78.9-  83.2] testing this algo starting this week. Stay tuned.

@@ -1,0 +1,9 @@
+url: https://www.tiktok.com/@moksnq/video/7695543759785839894
+uploader: moksnq (7671437152936969238)
+date: 2026-10-11
+duration_s: 402
+views: 138800  likes: 16900  comments: 204
+frames: 402, one every 1 s (frames/0001.jpg = second 0); sheets: 13 (12 frames each; 145 frames where the picture changes, at least one every 4 s; all frames in frames/)
+
+title/caption:
+LIVE TRADE - full video on yt #daytrading #educational #nq #tjr

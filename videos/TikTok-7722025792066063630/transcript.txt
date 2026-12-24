@@ -1,0 +1,21 @@
+language: en (100%)
+[   0.0-   6.2] I've tested 100,000 versions of one-day trading strategy and the best one made $154,000 and I'll
+[   6.2-   9.8] actually give you the exact settings, but let's see if you still want them by the end.
+[   9.8-  14.7] First, I walk away the last two years. On Nasdaq, you mark the high and the low of the first 30 minutes
+[  14.7-  18.6] and when it breaks out, you're in. For example, put your stop on the other side in your targets
+[  18.6-  23.9] twice as far if we wait, this trade made $3,400. But why did we choose 30 minutes?
+[  23.9-  27.6] Why twice as far? Well, we have 20 ranges, 20 targets, 10 stops,
+[  27.6-  33.4] 5 exits and 5 filters, which is 100,000 strategies. A genetic algorithm starts with 20 random ones,
+[  33.4-  38.4] keeps the best four, mixes their settings, mutates a few, and the best one climbs until it's stuck
+[  38.4-  45.1] around $130,000. Finally, we wait until a certain mutation, which makes it $154,000.
+[  45.1-  50.5] So here are your settings, 30 minutes range, 2x stop, 2.5x target, and out by 230.
+[  50.5-  54.2] But is it actually good or are we just overfit? Well, three papers actually test for that.
+[  54.2-  59.0] First, we cut the two years into 16 blocks, pick the best one on 8, then grade it on the other 8.
+[  59.0-  63.7] Do that all about 13,000 ways and 17% of the time it lands in the worst half.
+[  63.7-  68.9] The paper's limit is 5%. Second, we take the edge out and re-draw the days 1,000 times.
+[  68.9-  73.0] Luck alone still makes $85,000, but mine beats 98% of those.
+[  73.0-  77.2] Third, after that many tries, Luck gets a sharp before and mine gets 2.2.
+[  77.2-  80.2] It failed two of three, so we try the locked last two years.
+[  80.2-  84.6] And remember, this strategy was number one, and now over 24,000 versions beat it.
+[  84.6-  90.0] And on top steps rules, it passed 20 out of 24 accounts before and blew 14 of 24 after.
+[  90.0-  93.8] Now, do you still want those settings? Always properly back-test as shown, because...
