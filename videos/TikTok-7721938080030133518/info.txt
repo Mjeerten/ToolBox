@@ -1,9 +1,9 @@
-url: https://www.tiktok.com/@codeandcapital2/video/7721938080030133518
+url: https://www.tiktok.com/@codeandcapital2/photo/7721938080030133518
 uploader: codeandcapital2 (7609534457879741453)
 date: 2026-12-22
-duration_s: 15
-views: 26200  likes: 2358  comments: 44
-frames: 0, one every 1 s (frames/0001.jpg = second 0); sheets: 0 (12 frames each; 0 frames where the picture changes, at least one every 4 s; all frames in frames/)
+type: slideshow (photo post)
+views: 26231  likes: 2361  comments: 45
+slides: 9 of 9 (frames/NNNN.jpg = slide N, full size; all on the sheets; ocr.txt has each slide's text)
 
 title/caption:
 What started as a small personal project quickly became something much bigger. I’ve always been interested in finance and computers, and recently I’ve gotten really interested in what’s possible with AI. I’m building Folio while learning along the way. I’ll be sharing development updates, mistakes, experiments and future projects here. I’d love to hear what other people are building and what features you’d want to see added. Free Discord OTW. X — @TheCode_Capital #coding #finance #artificialintelligence #buildinpublic #investing

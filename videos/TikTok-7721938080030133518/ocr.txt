@@ -1,1 +1,244 @@
+--- slide 1
 (no text found)
+--- slide 2
+AXON DISCOVER | = Discover
+ASK IN WORDS
+P/E < 20 INTERPRET
+Interpreted as
++ P/E < 20.0%
+[APPLY ADD TO CRITERIA
+PRESETS
+Potential Multibaggers
+Improving Fundanentals
+Consistent Conpounders
+High Revenue Growth
+Positive Free Cash Flow
+AT Infrastructure
+Semiconductor Ecosystem
+Data Center Infrastructure
+Power Infrastructure
+Strong Balance Sheets Quality PulLbacks
+Undervalued Quality
+CRITERIA
+P/E < 20.0%
+Thene v has v 00
+SAVED SCREENS
+ALL sectors YAU thenes ¥
+csv
+IARKET CAP ¥ REVEKUE GROWT
+$911.78 3338 104%
+$907.98, 138 ry
+$335.38, 4.9% 3.1%
+screener: f eee to discover
+companies based on their...
+financials, growth, profitability
+and potential, = ES
+Then: i got cairied away. =
+coLums
+2%
+368
+9.8%
+7.4%
+8.6%
+26%
+--- slide 3
+Un AXON cove a capita
+Markets Charts
+VRT Vertiv Holdings Co price 191.81 2026-12-18 21:00 UTC sector Technology hardware oot. DCF (FCFF at WACC) Latesr FrLinc 10-Q 2026-10-28
+ASSUMPTIONS.
+OPERATIONS.
+Tax rate (normalized) %
+DSA / revenue %
+Capex / revenue %
+Working capital / Arevenue %
+Stock comp / revenue (cash cost)
+%
+DISCOUNT RATE
+Risk-free (10y Treasury) %
+Beta (Blune-adjusted)
+Equity risk premium *
+Cost of equity ©
+Cost of debt (pre-tax) %
+Debt weight (market) %
+wace %
+TERMINAL
+Terminal growth %
+Exit EV/EBIT (blank = Gordon
+growth)
+EQUITY BRIDGE
+Total debt
+Cash + short-term investments
+‘sa bhavat is asaata M
+RESET ALL
+23.486
+3.487
+2.084
+“7.02
+0.432
+1.7848
+3.814
+12.704
+2928.5
+3512.9
+Discover Research Valuation Watchlists News Ask AXON Midnight Compact v Customize
+inputs fetched 0:24:08 UTC - engine axon-valuation-v1 (2026-12-19)
+RESULT enterprise cash flows at WACC EXPORT REPORT CHALLENGE WY THESIS
+FAIR VALUE / SHARE VS PRICE RANGE (BEAR-BULL) TERMINAL SHARE EXPECTED RETURN (3Y, ANNUAL)
+66.69 65.2% 50.84 - 86.77 67% 20.5%
+REQUIRED (COST OF EQUITY) RESEARCH RATING
+13.0% SELL
+ite oes yars wite OO Huilt'an:avtomated.valvation’ ws :s.:::
+engine. |t.estimates:.whatia
+by of forecast cas» neOMpany Could be worth using —..2
+tv of terminat vave financial models and adjustable °°"
+Enterprise value e 25.108
+= vebt assumptions. 2.938
+-Minorsty interests ANd yes, that VRT valuation is °
+Equity value 5 a 5 25.688
+ore questionable. I'm working onit. 385.1
+Fair value per share 66.69
+Stub: 38 of the first forecast year remains; mid-year discounting; terminal value by Gordon growth on the last
+year's FCFF, discounted fron the horizon end.
+--- slide 4
+NEWS = NVDA ASK AXON
+Better Al Stock for 2027: Nvidia vs. Anthropic gpt-055:20b READY » qven3.5:9 READY » HERMES READY
+company Conduct comprehensive fundamental rah
+Now | Rename oetete
+Here's What Nvidia's Stock Price Could Be by the End of 2027 7 CLEC B°136.16
+como Then'lintegrated my own { mre
+‘As Serious as Four Heart Attacks': John Kennedy Wams US Has Loe* Contra! of Nvidia Chips Reaching China as NUAL
+Crypto Bettors Wager on NVDAs Next Move locally hosted Al. foundin retrieved data: 10, 30, 3
+conpany + CALC~6 = -29.01
+Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes
+coupany
+rreddion Now's te Tao ody wae seco NE GOal is to research — essence wo
+— companies, analyze financial
+Is Nvidia Stock a Steal at $137 Before 20277 Here's #vhat the Valuation 4 How have VRT's margins changed over the last 3 fiscal
+seve statements, explain Pal
+coon COMplicated CONCEpPts ANA =: = we mono so se ese want Hy
+NVIDIA Implements New Export Control Reportins Dscerarmente (a7 Claw Oa
+orm answer questions using nse
+typed inputs not
+US Justice Department Seeks to Question Commerce Vf rif i bl ry r A fennel ~
+ve J erifiable‘sources.
+> FINANCIAL CALCULATOR (e)
+--- slide 5
++
++test('seeded financial checks (quick): every family runs and passes', () => {
++ const r = spawnSync(process.execPath, ['scriots/eval/financial.mjs', '--quick'], {
++cwd: new URL('..', import.meti GettingAl to actually be
+9 + const summary = JSON.parse(r.stdout.sSice( stdout.indexOf('\n}\n') + 2));
+10 + assert.equal(r.status, @, baceuratelisithel hard) partzte:tswithc FAIL')).
++join('\n'));
+11 + assert.deepEqual(Object.keys(summary.byFamily), ['dcf', ‘reverse', ‘statements', ‘t
++erminal', ‘units', ‘periods’ devel » ‘'rating']);
+12 + assert.ok(summary.check|! develo oping:500 « evaluation
+13 + for (const t of ['property *metamoropl: ‘reterence’, ‘'fault']) asse
++rt.ok(summary.byType[t] > @, nquestio! sand 10, 000
+ONO
+14 +});
+L crested eval/financial/failineqyutomated financial checks to
+1 +
+Allowed by auto mode identify mistakes and improve
+Ran 1 shell command reliability.
+@ Phase 8 is committed, and the smoke run is at 18 of 5@ cases with a median of 12.7 s per call, down
+from about 26 s. I'm rereading Phases 10-15 of the master prompt to plan the rest. - summary
+--- slide 6
+AXON charts [@ @arte +] em | symbot-nvoa, SP | sm v (ES) CH AB OD) | gS | SMM ConanE | | APPEARANCE | FOCUS
+BTC-USD Sm Candles \ fx INDICATORS - + [ROTO] Loss FIT o RePLay F
+JH] Bre-Uso Sm 047,073.13 47,095.09 147,064.33 C 47,091.98 +18,85 (40.04%) y NVDA 141.22
+g eee | also wanted everything in®*
+ae one place. « 677.90
+4 0.236 (47,249.37) oe
+Z Stocks, ETFs, crypto, ~"-”
+2 02-107, 10.40) echnical
+-
+T
+a
+ZL
+al
+8
+interactive charts, t
+0.5 (47,052.34)
+0.618 (46,b64.48)
+0.786 (46,38.
+4690.00
+4680.00
+Situsy oS
+financial research::
+High
+Volume
+SIDEBAR
+42.50%
+10.77% x
+42.75% x
+41.57% x
+1.488 x
+43.24% x
+Coinbase
+45,696.65,
+47,437.54
+45,667.02
+6.7K
+Coinbase Exchange
+uve
+--- slide 7
+inp-price.cource } : AUR, unsuppol
+o¥iew, intenelt liree, price: inp.price ? { velues inp.price.valt inp..priee. Cine
+ration! need().neta.generation, goneratedat: new Dete().torsosering() 2)
+verry A lot of trial and error.
+a{res,
+-unsupported 27° nul
+‘/api/vs/outside/ tournament’ && req.method =
+2 “div clas
+<ul class="muted out-Limits*>8(4.1imits.nap((1) => “<1irS(ese(1)}</1i>").join( "))</ul>";
+a ally epueneraion PeUETent mon flue) el.querybelocter(* /out-iinite’)?-ineerta tm'Using:Claud jde: é;*Eodex:and
+Unie registrant ie newsr thon the ecehave! pieced fron ate JO ChTE! aRTGee eo buIate epi 0 eon
+mater and understand how
+0f)${d.inPanel ?
+S(d.rof 7 osctar(t, d.xof.values?.[f])) : '')</tdrcta class=*muted">$(esc(m-unit)? ~ S(ese(m.window))S(d-sca
+o*>${esc(d.generat
+wireTipQ;
+if (eyele’
+10d public/js/pan
+22.04] 2 > + ${d.scelesCf).n)
+companies have it ''}</td></tr>").join(' ')}</tbody></table></details>”; H
+nm 5 everything works.
+23°" Still learning more everyday
+bort?-abort(); ) dy
+'$('.p-foot!, @1).textcon ${4.vorsion) « store built $4
+2“ )8(4. generation? current s0 7” + STALE: $(4-generation
+‘$(*cpefoot’, el) classList.coggle( ‘down’, d.generation? current
+elt
+12. >
+125 return { sotSymbol(k) { if (k 1== key) { prevRanks = nui
+12%},
+iNetreied beaded eda.
+revabel = ‘1; } load(k); }, destroy() { destroyed = true
+--- slide 8
+System health | NVDA
+AXON HEALTH
+seen ifiesong
+38:50:06 (236 99) freviously own 2 as: ‘AXON.
+consolidated tape
+op Future plans include
+PROBE CLEAR
+; Interactive 3D financial modeling
+A searchable financial document UsteIN)
+CONNECTION HISTORY STREAM PRUs
+pace TEx wesocket on Al-powered educational resources
+Coinbase WebSocket ore exchange comnbase- com
+Coinhece tatecht [Eee User accounts and‘community ”
+“discussions”
+“Apt ivate" beta
+‘CONNECTED
+--- slide 9
+| want to build something bigger than
+pil just software.
+tl of people interested in
+finance, technology, business and Al
+who can learn from each other and build
+things together.
+Welcome to Code & Capital.
+Free Discord coming soon.
+Powered by Al. Driven by humans. -
